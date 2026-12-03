@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-02T20:57",
+ "updated": "2026-12-03T17:35",
  "episodes": [
+  {
+   "id": "ssab-2026-12-03",
+   "date": "2026-12-03",
+   "title": "Goodbye, Old Hosting!",
+   "titleRu": "Проща́й, ста́рый хо́стинг!",
+   "description": "Steven describes leaving his web host of 16 years after a $1,300 renewal bill, and how Claude moved his site to Hostinger and built two projects he'd wanted for years: a clickable wall of every episode's cover photo and a drum kit that runs in the browser. He also covers cutting monthly subscriptions, recording his old cymbals in Canada, and a Florida teen who sells ad space on her walls, which inspired him to offer ad space in his own background.",
+   "duration": 534,
+   "words": 908,
+   "hasAudio": true
+  },
   {
    "id": "ssab-2026-12-02",
    "date": "2026-12-02",
