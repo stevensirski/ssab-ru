@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T21:18",
+ "updated": "2026-12-07T16:47",
  "episodes": [
+  {
+   "id": "ssab-2026-12-07",
+   "date": "2026-12-07",
+   "title": "Breakfast, Ice, and an AI Teacher",
+   "titleRu": "Завтрак, лёд и ИИ-учи́тель",
+   "description": "Steven's favorite breakfast spot in Beijing reopens, a surprise snowfall turns the streets to ice, and he talks about building his English-learning website and December Drumming project with AI. He also tries ChatGPT's new voice assistant, dots, as a Chinese tutor to help him prepare for the HSK5 exam.",
+   "duration": 530,
+   "words": 914,
+   "hasAudio": true
+  },
   {
    "id": "ssab-2026-12-04",
    "date": "2026-12-04",
