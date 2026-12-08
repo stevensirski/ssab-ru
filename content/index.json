@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-07T16:47",
+ "updated": "2026-12-08T23:19",
  "episodes": [
+  {
+   "id": "ssab-2026-12-08",
+   "date": "2026-12-08",
+   "title": "Dinner, AI and Noisy Neighbours",
+   "titleRu": "У́жин, ИИ и шу́мные сосе́ди",
+   "description": "Stiven Sirski talks about having dinner with a former colleague at a fancy mall café, where they compare how each of them works with AI, and about friends getting married and having kids. He also says discipline matters, describes the free IELTS video course Claude helped him make and the morning workflow between Muse and Claude, and complains about noisy upstairs neighbours at 2 a.m.",
+   "duration": 466,
+   "words": 861,
+   "hasAudio": true
+  },
   {
    "id": "ssab-2026-12-07",
    "date": "2026-12-07",
