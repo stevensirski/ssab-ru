@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-10T17:42",
+ "updated": "2026-12-12T11:41",
  "episodes": [
+  {
+   "id": "ssab-2026-12-11",
+   "date": "2026-12-11",
+   "title": "Flu, the Wrong Classroom, and the Market",
+   "titleRu": "Грипп, не тот класс и би́ржа",
+   "description": "Stephen, sick with the seasonal flu, tells how he went to the wrong classroom and found only six students there, and how he got his students ready for next week's speaking exams. He also covers his winter break video plans, his YouTube channel strategy, and the recent drop in stock prices, including NVIDIA's fall.",
+   "duration": null,
+   "words": 902,
+   "hasAudio": false
+  },
   {
    "id": "ssab-2026-12-10",
    "date": "2026-12-10",
