@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-14T17:38",
+ "updated": "2026-12-15T19:23",
  "episodes": [
+  {
+   "id": "ssab-2026-12-15",
+   "date": "2026-12-15",
+   "title": "Frosty Beijing, Bikes and AI",
+   "titleRu": "Моро́зный Пеки́н, велосипе́ды и ИИ",
+   "description": "Steven talks about a freezing, windy Beijing winter, getting around on cheap rental bikes, and his students' much-improved speaking exams. He also explains how Google suspended his AI projects, then lifted the block, and introduces the podcast's new MCP server and his plan for a \"Steve AI\" ESL tutor.",
+   "duration": 450,
+   "words": 774,
+   "hasAudio": true
+  },
   {
    "id": "ssab-2026-12-14",
    "date": "2026-12-14",
