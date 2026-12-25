@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-26T07:35",
+ "updated": "2026-12-26T07:37",
  "episodes": [
   {
    "id": "ssab-2026-12-25",
    "date": "2026-12-25",
-   "title": "Steven's Ukrainian Hour",
-   "titleRu": "Украи́нский час Сти́вена",
-   "description": "In this behind-the-scenes Christmas episode, Steven sets up his recording gear, jokes that he looks like Santa, and digs through a pile of old songbooks for Ukrainian carols to sing. He tries out melodies and admits he can barely read Ukrainian, so he picks songs he can actually finish, and then he runs out of time.",
-   "duration": null,
-   "words": 801,
-   "hasAudio": false
+   "title": "Christmas, Trees and a Bitter Wind",
+   "titleRu": "Рождество́, ёлки и злой ве́тер",
+   "description": "On Christmas Day, Steven wraps up his last classes of the semester and deals with a flood of student video uploads that filled up his cloud storage. He also talks about Christmas trees being taken down in China, missing Santa's NORAD launch, the bitter Beijing wind, and his Ukrainian Christmas memories, and he sings a few carols.",
+   "duration": 511,
+   "words": 856,
+   "hasAudio": true
   },
   {
    "id": "ssab-2026-12-24",

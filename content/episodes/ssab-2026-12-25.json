@@ -1,11 +1,13 @@
 {
  "id": "ssab-2026-12-25",
  "date": "2026-12-25",
- "title": "Steven's Ukrainian Hour",
- "titleRu": "Украи́нский час Сти́вена",
- "description": "In this behind-the-scenes Christmas episode, Steven sets up his recording gear, jokes that he looks like Santa, and digs through a pile of old songbooks for Ukrainian carols to sing. He tries out melodies and admits he can barely read Ukrainian, so he picks songs he can actually finish, and then he runs out of time.",
- "duration": null,
- "audio": null,
+ "title": "Christmas, Trees and a Bitter Wind",
+ "titleRu": "Рождество́, ёлки и злой ве́тер",
+ "description": "On Christmas Day, Steven wraps up his last classes of the semester and deals with a flood of student video uploads that filled up his cloud storage. He also talks about Christmas trees being taken down in China, missing Santa's NORAD launch, the bitter Beijing wind, and his Ukrainian Christmas memories, and he sings a few carols.",
+ "duration": 511,
+ "audio": {
+  "src": "audio/ssab-2026-12-25.m4a"
+ },
  "paragraphs": [
   {
    "id": "p1",
@@ -13,15 +15,17 @@
    "sentences": [
     {
      "id": "s001",
-     "zh": "Коротко о гла́вном",
-     "en": "In brief",
+     "zh": "Коро́тко о вы́пуске",
+     "en": "About the episode in brief",
      "segments": [
-      {"zh": "Коротко", "py": "коро́тко", "gl": "briefly"},
+      {"zh": "Коро́тко", "py": "коро́тко", "gl": "briefly"},
       {"zh": " "},
       {"zh": "о", "py": "о", "gl": "about"},
       {"zh": " "},
-      {"zh": "гла́вном", "py": "гла́вное", "gl": "the main thing (prep.)"}
-     ]
+      {"zh": "вы́пуске", "py": "вы́пуск", "gl": "episode (prep.)"}
+     ],
+     "start": 16.63,
+     "end": 18.34
     }
    ]
   },
@@ -31,334 +35,373 @@
    "sentences": [
     {
      "id": "s002",
-     "zh": "Сего́дня Рожде́ство.",
-     "en": "Today is Christmas.",
+     "zh": "В э́том вы́пуске Сти́вен расска́зывает о Рождество́.",
+     "en": "In this episode, Steven talks about Christmas.",
      "segments": [
-      {"zh": "Сего́дня", "py": "сего́дня", "gl": "today"},
+      {"zh": "В", "py": "в", "gl": "in"},
       {"zh": " "},
-      {"zh": "Рожде́ство", "py": "Рождество́", "gl": "Christmas"},
+      {"zh": "э́том", "py": "э́тот", "gl": "this"},
+      {"zh": " "},
+      {"zh": "вы́пуске", "py": "вы́пуск", "gl": "episode (prep.)"},
+      {"zh": " "},
+      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
+      {"zh": " "},
+      {"zh": "расска́зывает", "py": "расска́зывать", "gl": "talks, tells"},
+      {"zh": " "},
+      {"zh": "о", "py": "о", "gl": "about"},
+      {"zh": " "},
+      {"zh": "Рождество́", "py": "Рождество́", "gl": "Christmas"},
       {"zh": "."}
-     ]
+     ],
+     "start": 18.34,
+     "end": 21.89
     },
     {
      "id": "s003",
-     "zh": "Сти́вен запи́сывает необы́чный вы́пуск.",
-     "en": "Steven is recording an unusual episode.",
+     "zh": "В Кита́е 25 декабря́ — обы́чный рабо́чий день.",
+     "en": "In China, December 25 is an ordinary working day.",
      "segments": [
-      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
+      {"zh": "В", "py": "в", "gl": "in"},
       {"zh": " "},
-      {"zh": "запи́сывает", "py": "запи́сывать", "gl": "is recording"},
+      {"zh": "Кита́е", "py": "Кита́й", "gl": "China"},
       {"zh": " "},
-      {"zh": "необы́чный", "py": "необы́чный", "gl": "unusual"},
+      {"zh": "25", "py": "25"},
       {"zh": " "},
-      {"zh": "вы́пуск", "py": "вы́пуск", "gl": "episode"},
+      {"zh": "декабря́", "py": "дека́брь", "gl": "of December (gen.)"},
+      {"zh": " — "},
+      {"zh": "обы́чный", "py": "обы́чный", "gl": "ordinary"},
+      {"zh": " "},
+      {"zh": "рабо́чий", "py": "рабо́чий", "gl": "working"},
+      {"zh": " "},
+      {"zh": "день", "py": "день", "gl": "day"},
       {"zh": "."}
-     ]
+     ],
+     "start": 22.04,
+     "end": 26.34
     },
     {
      "id": "s004",
-     "zh": "Э́то вы́пуск «за кулиса́ми».",
-     "en": "It's a \"behind the scenes\" episode.",
+     "zh": "Э́то бы́ли после́дние уро́ки Сти́вена в э́том полугоди́и.",
+     "en": "These were Steven's last lessons this semester.",
      "segments": [
-      {"zh": "Э́то", "py": "э́то", "gl": "this is"},
+      {"zh": "Э́то", "py": "э́то", "gl": "these"},
       {"zh": " "},
-      {"zh": "вы́пуск", "py": "вы́пуск", "gl": "episode"},
-      {"zh": " «"},
-      {"zh": "за", "py": "за", "gl": "behind"},
+      {"zh": "бы́ли", "py": "быть", "gl": "were (past)"},
       {"zh": " "},
-      {"zh": "кулиса́ми", "py": "кули́са", "gl": "the scenes (instr.)"},
-      {"zh": "»."}
-     ]
-    },
-    {
-     "id": "s005",
-     "zh": "Сти́вен гото́вит те́хнику для за́писи.",
-     "en": "Steven is getting the equipment ready for recording.",
-     "segments": [
-      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
+      {"zh": "после́дние", "py": "после́дний", "gl": "last"},
       {"zh": " "},
-      {"zh": "гото́вит", "py": "гото́вить", "gl": "prepares"},
+      {"zh": "уро́ки", "py": "уро́к", "gl": "lessons"},
       {"zh": " "},
-      {"zh": "те́хнику", "py": "те́хника", "gl": "equipment"},
-      {"zh": " "},
-      {"zh": "для", "py": "для", "gl": "for"},
-      {"zh": " "},
-      {"zh": "за́писи", "py": "за́пись", "gl": "recording (gen.)"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s006",
-     "zh": "Пото́м он пробу́ет петь украи́нские коля́дки.",
-     "en": "Then he tries to sing Ukrainian Christmas carols.",
-     "segments": [
-      {"zh": "Пото́м", "py": "пото́м", "gl": "then"},
-      {"zh": " "},
-      {"zh": "он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "пробу́ет", "py": "про́бовать", "gl": "tries"},
-      {"zh": " "},
-      {"zh": "петь", "py": "петь", "gl": "to sing"},
-      {"zh": " "},
-      {"zh": "украи́нские", "py": "украи́нский", "gl": "Ukrainian"},
-      {"zh": " "},
-      {"zh": "коля́дки", "py": "коля́дка", "gl": "carols"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s007",
-     "zh": "Коля́дка — э́то ста́рая рожде́ственская пе́сня.",
-     "en": "A koliadka is an old Christmas song.",
-     "segments": [
-      {"zh": "Коля́дка", "py": "коля́дка", "gl": "Christmas carol"},
-      {"zh": " — "},
-      {"zh": "э́то", "py": "э́то", "gl": "is"},
-      {"zh": " "},
-      {"zh": "ста́рая", "py": "ста́рый", "gl": "old"},
-      {"zh": " "},
-      {"zh": "рожде́ственская", "py": "рожде́ственский", "gl": "Christmas"},
-      {"zh": " "},
-      {"zh": "пе́сня", "py": "пе́сня", "gl": "song"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s008",
-     "zh": "Сти́вен шу́тит, что он похо́ж на Са́нта-Кла́уса.",
-     "en": "Steven jokes that he looks like Santa Claus.",
-     "segments": [
-      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
-      {"zh": " "},
-      {"zh": "шу́тит", "py": "шути́ть", "gl": "jokes"},
-      {"zh": ", "},
-      {"zh": "что", "py": "что", "gl": "that"},
-      {"zh": " "},
-      {"zh": "он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "похо́ж", "py": "похо́жий", "gl": "looks like"},
-      {"zh": " "},
-      {"zh": "на", "py": "на", "gl": "like"},
-      {"zh": " "},
-      {"zh": "Са́нта-Кла́уса", "py": "Са́нта-Кла́ус", "gl": "Santa Claus (acc.)"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s009",
-     "zh": "Пото́м он до́лго и́щет нужные пе́сни в ку́че книг.",
-     "en": "Then he spends a long time looking for the right songs in a pile of books.",
-     "segments": [
-      {"zh": "Пото́м", "py": "пото́м", "gl": "then"},
-      {"zh": " "},
-      {"zh": "он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "до́лго", "py": "до́лго", "gl": "for a long time"},
-      {"zh": " "},
-      {"zh": "и́щет", "py": "иска́ть", "gl": "searches for"},
-      {"zh": " "},
-      {"zh": "нужные", "py": "ну́жный", "gl": "the right"},
-      {"zh": " "},
-      {"zh": "пе́сни", "py": "пе́сня", "gl": "songs"},
+      {"zh": "Сти́вена", "py": "Сти́вен", "gl": "Steven's (gen.)"},
       {"zh": " "},
       {"zh": "в", "py": "в", "gl": "in"},
       {"zh": " "},
-      {"zh": "ку́че", "py": "ку́ча", "gl": "pile (prep.)"},
+      {"zh": "э́том", "py": "э́тот", "gl": "this"},
       {"zh": " "},
-      {"zh": "книг", "py": "кни́га", "gl": "of books (gen. pl.)"},
+      {"zh": "полугоди́и", "py": "полуго́дие", "gl": "semester, half-year"},
       {"zh": "."}
+     ],
+     "start": 26.34,
+     "end": 31.19
+    },
+    {
+     "id": "s005",
+     "zh": "Ещё он говори́т о ёлках, кото́рые в Кита́е убира́ют.",
+     "en": "He also talks about the Christmas trees that are being taken down in China.",
+     "segments": [
+      {"zh": "Ещё", "py": "ещё", "gl": "also"},
+      {"zh": " "},
+      {"zh": "он", "py": "он", "gl": "he"},
+      {"zh": " "},
+      {"zh": "говори́т", "py": "говори́ть", "gl": "talks"},
+      {"zh": " "},
+      {"zh": "о", "py": "о", "gl": "about"},
+      {"zh": " "},
+      {"zh": "ёлках", "py": "ёлка", "gl": "Christmas trees (prep.)"},
+      {"zh": ", "},
+      {"zh": "кото́рые", "py": "кото́рый", "gl": "which, that"},
+      {"zh": " "},
+      {"zh": "в", "py": "в", "gl": "in"},
+      {"zh": " "},
+      {"zh": "Кита́е", "py": "Кита́й", "gl": "China"},
+      {"zh": " "},
+      {"zh": "убира́ют", "py": "убира́ть", "gl": "take down, remove"},
+      {"zh": "."}
+     ],
+     "start": 31.66,
+     "end": 35.25
+    },
+    {
+     "id": "s006",
+     "zh": "Он не уви́дел, как Са́нта вы́летел в путь.",
+     "en": "He didn't see Santa set off on his journey.",
+     "segments": [
+      {"zh": "Он", "py": "он", "gl": "he"},
+      {"zh": " "},
+      {"zh": "не", "py": "не", "gl": "not"},
+      {"zh": " "},
+      {"zh": "уви́дел", "py": "уви́деть", "gl": "saw (past)"},
+      {"zh": ", "},
+      {"zh": "как", "py": "как", "gl": "how"},
+      {"zh": " "},
+      {"zh": "Са́нта", "py": "Са́нта", "gl": "Santa"},
+      {"zh": " "},
+      {"zh": "вы́летел", "py": "вы́лететь", "gl": "flew off (past)"},
+      {"zh": " "},
+      {"zh": "в", "py": "в", "gl": "on, into"},
+      {"zh": " "},
+      {"zh": "путь", "py": "путь", "gl": "journey, way"},
+      {"zh": "."}
+     ],
+     "start": 35.36,
+     "end": 38.15
+    },
+    {
+     "id": "s007",
+     "zh": "В конце́ — пекинский ве́тер, украи́нское Рождество́ и ко́лядки.",
+     "en": "At the end: the Beijing wind, Ukrainian Christmas and carols.",
+     "segments": [
+      {"zh": "В", "py": "в", "gl": "at"},
+      {"zh": " "},
+      {"zh": "конце́", "py": "коне́ц", "gl": "end (prep.)"},
+      {"zh": " — "},
+      {"zh": "пекинский", "py": "пеки́нский", "gl": "Beijing (adj.)"},
+      {"zh": " "},
+      {"zh": "ве́тер", "py": "ве́тер", "gl": "wind"},
+      {"zh": ", "},
+      {"zh": "украи́нское", "py": "украи́нский", "gl": "Ukrainian"},
+      {"zh": " "},
+      {"zh": "Рождество́", "py": "Рождество́", "gl": "Christmas"},
+      {"zh": " "},
+      {"zh": "и", "py": "и", "gl": "and"},
+      {"zh": " "},
+      {"zh": "ко́лядки", "py": "коля́дка", "gl": "carols (pl.)"},
+      {"zh": "."}
+     ],
+     "start": 38.2,
+     "end": 43.45
+    },
+    {
+     "id": "s008",
+     "zh": "Сти́вен пои́т о́чень плохо́.",
+     "en": "Steven sings very badly.",
+     "segments": [
+      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
+      {"zh": " "},
+      {"zh": "пои́т", "py": "петь", "gl": "sings"},
+      {"zh": " "},
+      {"zh": "о́чень", "py": "о́чень", "gl": "very"},
+      {"zh": " "},
+      {"zh": "плохо́", "py": "пло́хо", "gl": "badly"},
+      {"zh": "."}
+     ],
+     "start": 43.7,
+     "end": 45.66
+    },
+    {
+     "id": "s009",
+     "zh": "С Рождество́м!",
+     "en": "Merry Christmas!",
+     "segments": [
+      {"zh": "С", "py": "с", "gl": "with"},
+      {"zh": " "},
+      {"zh": "Рождество́м", "py": "Рождество́", "gl": "Christmas (instr.)"},
+      {"zh": "!"}
      ]
     }
    ]
   },
   {
    "id": "p3",
-   "type": "para",
+   "type": "heading",
    "sentences": [
     {
      "id": "s010",
-     "zh": "Всё э́то немно́го смешно́ и нело́вко.",
-     "en": "It's all a bit funny and awkward.",
+     "zh": "Поздравле́ние и спор",
+     "en": "Greetings and an argument",
      "segments": [
-      {"zh": "Всё", "py": "всё", "gl": "all"},
-      {"zh": " "},
-      {"zh": "э́то", "py": "э́то", "gl": "this"},
-      {"zh": " "},
-      {"zh": "немно́го", "py": "немно́го", "gl": "a bit"},
-      {"zh": " "},
-      {"zh": "смешно́", "py": "смешно́", "gl": "funny"},
+      {"zh": "Поздравле́ние", "py": "поздравле́ние", "gl": "greeting"},
       {"zh": " "},
       {"zh": "и", "py": "и", "gl": "and"},
       {"zh": " "},
-      {"zh": "нело́вко", "py": "нело́вко", "gl": "awkward"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s011",
-     "zh": "Но Сти́вен говори́т че́стно.",
-     "en": "But Steven speaks honestly.",
-     "segments": [
-      {"zh": "Но", "py": "но", "gl": "but"},
-      {"zh": " "},
-      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
-      {"zh": " "},
-      {"zh": "говори́т", "py": "говори́ть", "gl": "speaks"},
-      {"zh": " "},
-      {"zh": "че́стно", "py": "че́стно", "gl": "honestly"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s012",
-     "zh": "Он вспомина́ет пе́сни, кото́рые давно́ не пел.",
-     "en": "He recalls songs he hasn't sung in a long time.",
-     "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "вспомина́ет", "py": "вспомина́ть", "gl": "recalls"},
-      {"zh": " "},
-      {"zh": "пе́сни", "py": "пе́сня", "gl": "songs"},
-      {"zh": ", "},
-      {"zh": "кото́рые", "py": "кото́рый", "gl": "that"},
-      {"zh": " "},
-      {"zh": "давно́", "py": "давно́", "gl": "for a long time"},
-      {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "not"},
-      {"zh": " "},
-      {"zh": "пел", "py": "петь", "gl": "sang (past)"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s013",
-     "zh": "Он не прячет свои ошибки.",
-     "en": "He doesn't hide his mistakes.",
-     "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "not"},
-      {"zh": " "},
-      {"zh": "прячет", "py": "пря́тать", "gl": "hides"},
-      {"zh": " "},
-      {"zh": "свои", "py": "свой", "gl": "his"},
-      {"zh": " "},
-      {"zh": "ошибки", "py": "оши́бка", "gl": "mistakes"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s014",
-     "zh": "Он про́сто пока́зывает всё, как есть.",
-     "en": "He simply shows everything as it is.",
-     "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "про́сто", "py": "про́сто", "gl": "simply"},
-      {"zh": " "},
-      {"zh": "пока́зывает", "py": "пока́зывать", "gl": "shows"},
-      {"zh": " "},
-      {"zh": "всё", "py": "всё", "gl": "everything"},
-      {"zh": ", "},
-      {"zh": "как", "py": "как", "gl": "as"},
-      {"zh": " "},
-      {"zh": "есть", "py": "быть", "gl": "is (as it is)"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s015",
-     "zh": "Так вы́пуск получа́ется живы́м и настоя́щим.",
-     "en": "That way the episode turns out lively and genuine.",
-     "segments": [
-      {"zh": "Так", "py": "так", "gl": "this way"},
-      {"zh": " "},
-      {"zh": "вы́пуск", "py": "вы́пуск", "gl": "episode"},
-      {"zh": " "},
-      {"zh": "получа́ется", "py": "получа́ться", "gl": "turns out"},
-      {"zh": " "},
-      {"zh": "живы́м", "py": "живо́й", "gl": "lively (instr.)"},
-      {"zh": " "},
-      {"zh": "и", "py": "и", "gl": "and"},
-      {"zh": " "},
-      {"zh": "настоя́щим", "py": "настоя́щий", "gl": "genuine (instr.)"},
-      {"zh": "."}
-     ]
+      {"zh": "спор", "py": "спор", "gl": "argument"}
+     ],
+     "start": 45.66,
+     "end": 48.0
     }
    ]
   },
   {
    "id": "p4",
-   "type": "heading",
+   "type": "para",
    "sentences": [
     {
-     "id": "s016",
-     "zh": "Как Сти́вен гото́вит за́пись",
-     "en": "How Steven prepares a recording",
+     "id": "s011",
+     "zh": "Сего́дня пя́тница, 25 декабря́.",
+     "en": "Today is Friday, December 25.",
      "segments": [
-      {"zh": "Как", "py": "как", "gl": "how"},
+      {"zh": "Сего́дня", "py": "сего́дня", "gl": "today"},
       {"zh": " "},
-      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven (name)"},
+      {"zh": "пя́тница", "py": "пя́тница", "gl": "Friday"},
+      {"zh": ", "},
+      {"zh": "25", "py": "25"},
       {"zh": " "},
-      {"zh": "гото́вит", "py": "гото́вить", "gl": "prepares"},
+      {"zh": "декабря́", "py": "дека́брь", "gl": "of December (gen.)"},
+      {"zh": "."}
+     ],
+     "start": 48.0,
+     "end": 51.52
+    },
+    {
+     "id": "s012",
+     "zh": "Рождество́ ра́дуются во всём ми́ре.",
+     "en": "People all over the world celebrate Christmas.",
+     "segments": [
+      {"zh": "Рождество́", "py": "Рождество́", "gl": "Christmas"},
       {"zh": " "},
-      {"zh": "за́пись", "py": "за́пись", "gl": "recording"}
-     ]
+      {"zh": "ра́дуются", "py": "ра́доваться", "gl": "rejoice, celebrate"},
+      {"zh": " "},
+      {"zh": "во", "py": "в", "gl": "in"},
+      {"zh": " "},
+      {"zh": "всём", "py": "весь", "gl": "whole, all"},
+      {"zh": " "},
+      {"zh": "ми́ре", "py": "мир", "gl": "world (prep.)"},
+      {"zh": "."}
+     ],
+     "start": 51.52,
+     "end": 54.3
+    },
+    {
+     "id": "s013",
+     "zh": "В о́фисе не́сколько челове́к сказа́ли: «Рождество́ — языческий пра́здник».",
+     "en": "At the office, several people said: \"Christmas is a pagan holiday.\"",
+     "segments": [
+      {"zh": "В", "py": "в", "gl": "in, at"},
+      {"zh": " "},
+      {"zh": "о́фисе", "py": "о́фис", "gl": "office (prep.)"},
+      {"zh": " "},
+      {"zh": "не́сколько", "py": "не́сколько", "gl": "several"},
+      {"zh": " "},
+      {"zh": "челове́к", "py": "челове́к", "gl": "people (gen. pl.)"},
+      {"zh": " "},
+      {"zh": "сказа́ли", "py": "сказа́ть", "gl": "said (past)"},
+      {"zh": ": «"},
+      {"zh": "Рождество́", "py": "Рождество́", "gl": "Christmas"},
+      {"zh": " — "},
+      {"zh": "языческий", "py": "язы́ческий", "gl": "pagan"},
+      {"zh": " "},
+      {"zh": "пра́здник", "py": "пра́здник", "gl": "holiday"},
+      {"zh": "»."}
+     ],
+     "start": 54.3,
+     "end": 59.52
+    },
+    {
+     "id": "s014",
+     "zh": "Сти́вен не согла́сен.",
+     "en": "Steven disagrees.",
+     "segments": [
+      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
+      {"zh": " "},
+      {"zh": "не", "py": "не", "gl": "not"},
+      {"zh": " "},
+      {"zh": "согла́сен", "py": "согла́сный", "gl": "agreeing, in agreement"},
+      {"zh": "."}
+     ],
+     "start": 59.52,
+     "end": 61.42
+    },
+    {
+     "id": "s015",
+     "zh": "Языческий пра́здник — э́то Сатурна́лии.",
+     "en": "The pagan holiday is Saturnalia.",
+     "segments": [
+      {"zh": "Языческий", "py": "язы́ческий", "gl": "pagan"},
+      {"zh": " "},
+      {"zh": "пра́здник", "py": "пра́здник", "gl": "holiday"},
+      {"zh": " — "},
+      {"zh": "э́то", "py": "э́то", "gl": "is, this is"},
+      {"zh": " "},
+      {"zh": "Сатурна́лии", "py": "Сатурна́лии", "gl": "Saturnalia"},
+      {"zh": "."}
+     ],
+     "start": 61.42,
+     "end": 64.52
+    },
+    {
+     "id": "s016",
+     "zh": "А Рождество́ — нет.",
+     "en": "But Christmas is not.",
+     "segments": [
+      {"zh": "А", "py": "а", "gl": "but"},
+      {"zh": " "},
+      {"zh": "Рождество́", "py": "Рождество́", "gl": "Christmas"},
+      {"zh": " — "},
+      {"zh": "нет", "py": "нет", "gl": "not, no"},
+      {"zh": "."}
+     ],
+     "start": 64.52,
+     "end": 66.38
+    },
+    {
+     "id": "s017",
+     "zh": "Смотри́те на назва́ние: Рождество́ Христо́во.",
+     "en": "Look at the name: Рождество Христово, \"the Nativity of Christ.\"",
+     "segments": [
+      {"zh": "Смотри́те", "py": "смотре́ть", "gl": "look (imper.)"},
+      {"zh": " "},
+      {"zh": "на", "py": "на", "gl": "at"},
+      {"zh": " "},
+      {"zh": "назва́ние", "py": "назва́ние", "gl": "name"},
+      {"zh": ": "},
+      {"zh": "Рождество́", "py": "Рождество́", "gl": "Nativity, Christmas"},
+      {"zh": " "},
+      {"zh": "Христо́во", "py": "Христо́в", "gl": "of Christ"},
+      {"zh": "."}
+     ],
+     "start": 66.38,
+     "end": 70.32
+    },
+    {
+     "id": "s018",
+     "zh": "Оно́ идёт от сло́ва «Христо́с».",
+     "en": "It comes from the word \"Christ.\"",
+     "segments": [
+      {"zh": "Оно́", "py": "оно́", "gl": "it"},
+      {"zh": " "},
+      {"zh": "идёт", "py": "идти́", "gl": "comes, goes"},
+      {"zh": " "},
+      {"zh": "от", "py": "от", "gl": "from"},
+      {"zh": " "},
+      {"zh": "сло́ва", "py": "сло́во", "gl": "word (gen.)"},
+      {"zh": " «"},
+      {"zh": "Христо́с", "py": "Христо́с", "gl": "Christ"},
+      {"zh": "»."}
+     ],
+     "start": 70.32,
+     "end": 72.95
     }
    ]
   },
   {
    "id": "p5",
-   "type": "para",
+   "type": "heading",
    "sentences": [
     {
-     "id": "s017",
-     "zh": "Вы́пуск начина́ется, как обы́чно.",
-     "en": "The episode begins as usual.",
-     "segments": [
-      {"zh": "Вы́пуск", "py": "вы́пуск", "gl": "episode"},
-      {"zh": " "},
-      {"zh": "начина́ется", "py": "начина́ться", "gl": "begins"},
-      {"zh": ", "},
-      {"zh": "как", "py": "как", "gl": "as"},
-      {"zh": " "},
-      {"zh": "обы́чно", "py": "обы́чно", "gl": "usually"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s018",
-     "zh": "Сти́вен чита́ет спи́сок вслух.",
-     "en": "Steven reads the list out loud.",
-     "segments": [
-      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven (name)"},
-      {"zh": " "},
-      {"zh": "чита́ет", "py": "чита́ть", "gl": "reads"},
-      {"zh": " "},
-      {"zh": "спи́сок", "py": "спи́сок", "gl": "list"},
-      {"zh": " "},
-      {"zh": "вслух", "py": "вслух", "gl": "out loud"},
-      {"zh": "."}
-     ]
-    },
-    {
      "id": "s019",
-     "zh": "Он говори́т: «Blackmagic. Logic. Мои́ заме́тки».",
-     "en": "He says: \"Blackmagic. Logic. My notes.\"",
+     "zh": "После́дние уро́ки и ви́део",
+     "en": "The last lessons and the video",
      "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
+      {"zh": "После́дние", "py": "после́дний", "gl": "last"},
       {"zh": " "},
-      {"zh": "говори́т", "py": "говори́ть", "gl": "says"},
-      {"zh": ": «"},
-      {"zh": "Blackmagic", "py": "Blackmagic", "gl": "Blackmagic (software)"},
-      {"zh": ". "},
-      {"zh": "Logic", "py": "Logic", "gl": "Logic (software)"},
-      {"zh": ". "},
-      {"zh": "Мои́", "py": "мой", "gl": "my"},
+      {"zh": "уро́ки", "py": "уро́к", "gl": "lessons"},
       {"zh": " "},
-      {"zh": "заме́тки", "py": "заме́тка", "gl": "notes"},
-      {"zh": "»."}
-     ]
+      {"zh": "и", "py": "и", "gl": "and"},
+      {"zh": " "},
+      {"zh": "ви́део", "py": "ви́део", "gl": "video"}
+     ],
+     "start": 73.86,
+     "end": 76.06
     }
    ]
   },
@@ -368,107 +411,83 @@
    "sentences": [
     {
      "id": "s020",
-     "zh": "Blackmagic — э́то програ́мма для ви́део.",
-     "en": "Blackmagic is a program for video.",
+     "zh": "Пя́тница — са́мый дли́нный рабо́чий день Сти́вена.",
+     "en": "Friday is Steven's longest workday.",
      "segments": [
-      {"zh": "Blackmagic", "py": "Blackmagic", "gl": "Blackmagic (software)"},
+      {"zh": "Пя́тница", "py": "пя́тница", "gl": "Friday"},
       {"zh": " — "},
-      {"zh": "э́то", "py": "э́то", "gl": "is / this is"},
+      {"zh": "са́мый", "py": "са́мый", "gl": "the most"},
       {"zh": " "},
-      {"zh": "програ́мма", "py": "програ́мма", "gl": "program"},
+      {"zh": "дли́нный", "py": "дли́нный", "gl": "long"},
       {"zh": " "},
-      {"zh": "для", "py": "для", "gl": "for"},
+      {"zh": "рабо́чий", "py": "рабо́чий", "gl": "working"},
       {"zh": " "},
-      {"zh": "ви́део", "py": "ви́део", "gl": "video"},
+      {"zh": "день", "py": "день", "gl": "day"},
+      {"zh": " "},
+      {"zh": "Сти́вена", "py": "Сти́вен", "gl": "Steven (gen.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 76.06,
+     "end": 79.66
     },
     {
      "id": "s021",
-     "zh": "Logic — програ́мма для зву́ка.",
-     "en": "Logic is a program for sound.",
+     "zh": "Уро́ки шли до пяти́ часо́в.",
+     "en": "Lessons went on until five o'clock.",
      "segments": [
-      {"zh": "Logic", "py": "Logic", "gl": "Logic (software)"},
-      {"zh": " — "},
-      {"zh": "програ́мма", "py": "програ́мма", "gl": "program"},
+      {"zh": "Уро́ки", "py": "уро́к", "gl": "lessons"},
       {"zh": " "},
-      {"zh": "для", "py": "для", "gl": "for"},
+      {"zh": "шли", "py": "идти́", "gl": "went (past)"},
       {"zh": " "},
-      {"zh": "зву́ка", "py": "звук", "gl": "sound (gen.)"},
+      {"zh": "до", "py": "до", "gl": "until"},
+      {"zh": " "},
+      {"zh": "пяти́", "py": "пять", "gl": "five (gen.)"},
+      {"zh": " "},
+      {"zh": "часо́в", "py": "час", "gl": "o'clock (gen. pl.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 79.66,
+     "end": 82.38
     },
     {
      "id": "s022",
-     "zh": "Заме́тки нужны́, что́бы ничего́ не забы́ть.",
-     "en": "The notes are there so he doesn't forget anything.",
-     "segments": [
-      {"zh": "Заме́тки", "py": "заме́тка", "gl": "notes"},
-      {"zh": " "},
-      {"zh": "нужны́", "py": "ну́жный", "gl": "needed"},
-      {"zh": ", "},
-      {"zh": "что́бы", "py": "что́бы", "gl": "so that"},
-      {"zh": " "},
-      {"zh": "ничего́", "py": "ничто́", "gl": "nothing (gen.)"},
-      {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "not"},
-      {"zh": " "},
-      {"zh": "забы́ть", "py": "забы́ть", "gl": "to forget"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s023",
-     "zh": "Сти́вен проверя́ет всё по спи́ску, одно́ за други́м.",
-     "en": "Steven checks everything on the list, one thing after another.",
-     "segments": [
-      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven (name)"},
-      {"zh": " "},
-      {"zh": "проверя́ет", "py": "проверя́ть", "gl": "checks"},
-      {"zh": " "},
-      {"zh": "всё", "py": "всё", "gl": "everything"},
-      {"zh": " "},
-      {"zh": "по", "py": "по", "gl": "according to"},
-      {"zh": " "},
-      {"zh": "спи́ску", "py": "спи́сок", "gl": "list (dat.)"},
-      {"zh": ", "},
-      {"zh": "одно́", "py": "оди́н", "gl": "one"},
-      {"zh": " "},
-      {"zh": "за", "py": "за", "gl": "after"},
-      {"zh": " "},
-      {"zh": "други́м", "py": "друго́й", "gl": "another (instr.)"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s024",
-     "zh": "Он не спешит.",
-     "en": "He doesn't rush.",
+     "zh": "Он не сде́лал фо́то со студе́нтами.",
+     "en": "He didn't take a photo with his students.",
      "segments": [
       {"zh": "Он", "py": "он", "gl": "he"},
       {"zh": " "},
       {"zh": "не", "py": "не", "gl": "not"},
       {"zh": " "},
-      {"zh": "спешит", "py": "спеши́ть", "gl": "rushes"},
+      {"zh": "сде́лал", "py": "сде́лать", "gl": "took (past)"},
+      {"zh": " "},
+      {"zh": "фо́то", "py": "фо́то", "gl": "photo"},
+      {"zh": " "},
+      {"zh": "со", "py": "со", "gl": "with"},
+      {"zh": " "},
+      {"zh": "студе́нтами", "py": "студе́нт", "gl": "with students (instr.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 82.38,
+     "end": 85.32
     },
     {
-     "id": "s025",
-     "zh": "Ему́ ва́жно, что́бы всё рабо́тало.",
-     "en": "It's important to him that everything works.",
+     "id": "s023",
+     "zh": "Тепе́рь он жале́ет об э́том.",
+     "en": "Now he regrets it.",
      "segments": [
-      {"zh": "Ему́", "py": "он", "gl": "to him (dat.)"},
+      {"zh": "Тепе́рь", "py": "тепе́рь", "gl": "now"},
       {"zh": " "},
-      {"zh": "ва́жно", "py": "ва́жный", "gl": "important"},
-      {"zh": ", "},
-      {"zh": "что́бы", "py": "что́бы", "gl": "that"},
+      {"zh": "он", "py": "он", "gl": "he"},
       {"zh": " "},
-      {"zh": "всё", "py": "всё", "gl": "everything"},
+      {"zh": "жале́ет", "py": "жале́ть", "gl": "regrets"},
       {"zh": " "},
-      {"zh": "рабо́тало", "py": "рабо́тать", "gl": "works"},
+      {"zh": "об", "py": "об", "gl": "about"},
+      {"zh": " "},
+      {"zh": "э́том", "py": "э́то", "gl": "this (prep.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 85.32,
+     "end": 87.36
     }
    ]
   },
@@ -477,248 +496,157 @@
    "type": "para",
    "sentences": [
     {
-     "id": "s026",
-     "zh": "Пото́м Сти́вен хо́дит по ко́мнате.",
-     "en": "Then Steven walks around the room.",
+     "id": "s024",
+     "zh": "На уро́ке студе́нты сде́лали три де́ла:",
+     "en": "In the lesson the students did three things:",
      "segments": [
-      {"zh": "Пото́м", "py": "пото́м", "gl": "then"},
+      {"zh": "На", "py": "на", "gl": "in, at"},
       {"zh": " "},
-      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven (name)"},
+      {"zh": "уро́ке", "py": "уро́к", "gl": "lesson (prep.)"},
       {"zh": " "},
-      {"zh": "хо́дит", "py": "ходи́ть", "gl": "walks"},
+      {"zh": "студе́нты", "py": "студе́нт", "gl": "students"},
       {"zh": " "},
-      {"zh": "по", "py": "по", "gl": "around"},
+      {"zh": "сде́лали", "py": "сде́лать", "gl": "did (past)"},
       {"zh": " "},
-      {"zh": "ко́мнате", "py": "ко́мната", "gl": "room (prep.)"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s027",
-     "zh": "Он ста́вит диктофо́ны на ме́сто.",
-     "en": "He puts the recorders in place.",
-     "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
+      {"zh": "три", "py": "три", "gl": "three"},
       {"zh": " "},
-      {"zh": "ста́вит", "py": "ста́вить", "gl": "puts"},
-      {"zh": " "},
-      {"zh": "диктофо́ны", "py": "диктофо́н", "gl": "recorders"},
-      {"zh": " "},
-      {"zh": "на", "py": "на", "gl": "in / on"},
-      {"zh": " "},
-      {"zh": "ме́сто", "py": "ме́сто", "gl": "place"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s028",
-     "zh": "Он говори́т: «Э́тот положу́ вон туда́. Э́ти два уже́ гото́вы».",
-     "en": "He says: \"I'll put this one over there. These two are already ready.\"",
-     "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "говори́т", "py": "говори́ть", "gl": "says"},
-      {"zh": ": «"},
-      {"zh": "Э́тот", "py": "э́тот", "gl": "this one"},
-      {"zh": " "},
-      {"zh": "положу́", "py": "положи́ть", "gl": "I'll put"},
-      {"zh": " "},
-      {"zh": "вон", "py": "вон", "gl": "over (there)"},
-      {"zh": " "},
-      {"zh": "туда́", "py": "туда́", "gl": "there (direction)"},
-      {"zh": ". "},
-      {"zh": "Э́ти", "py": "э́тот", "gl": "these"},
-      {"zh": " "},
-      {"zh": "два", "py": "два", "gl": "two"},
-      {"zh": " "},
-      {"zh": "уже́", "py": "уже́", "gl": "already"},
-      {"zh": " "},
-      {"zh": "гото́вы", "py": "гото́вый", "gl": "ready"},
-      {"zh": "»."}
-     ]
+      {"zh": "де́ла", "py": "де́ло", "gl": "things, tasks"},
+      {"zh": ":"}
+     ],
+     "start": 87.36,
+     "end": 90.56
     }
    ]
   },
   {
    "id": "p8",
-   "type": "para",
+   "type": "item",
    "sentences": [
     {
-     "id": "s029",
-     "zh": "Мно́гие не зна́ют, ско́лько рабо́ты быва́ет до за́писи.",
-     "en": "Many people don't know how much work happens before a recording.",
+     "id": "s025",
+     "zh": "Рабо́тали с лист на четы́ре страни́цы.",
+     "en": "They worked with a four-page worksheet.",
      "segments": [
-      {"zh": "Мно́гие", "py": "мно́гие", "gl": "many people"},
-      {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "not"},
-      {"zh": " "},
-      {"zh": "зна́ют", "py": "знать", "gl": "know"},
-      {"zh": ", "},
-      {"zh": "ско́лько", "py": "ско́лько", "gl": "how much"},
-      {"zh": " "},
-      {"zh": "рабо́ты", "py": "рабо́та", "gl": "work (gen.)"},
-      {"zh": " "},
-      {"zh": "быва́ет", "py": "быва́ть", "gl": "happens"},
-      {"zh": " "},
-      {"zh": "до", "py": "до", "gl": "before"},
-      {"zh": " "},
-      {"zh": "за́писи", "py": "за́пись", "gl": "recording (gen.)"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s030",
-     "zh": "Зри́тель ви́дит то́лько гото́вый вы́пуск.",
-     "en": "The viewer only sees the finished episode.",
-     "segments": [
-      {"zh": "Зри́тель", "py": "зри́тель", "gl": "viewer"},
-      {"zh": " "},
-      {"zh": "ви́дит", "py": "ви́деть", "gl": "sees"},
-      {"zh": " "},
-      {"zh": "то́лько", "py": "то́лько", "gl": "only"},
-      {"zh": " "},
-      {"zh": "гото́вый", "py": "гото́вый", "gl": "finished"},
-      {"zh": " "},
-      {"zh": "вы́пуск", "py": "вы́пуск", "gl": "episode"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s031",
-     "zh": "Сего́дня э́ту рабо́ту мо́жно услы́шать.",
-     "en": "Today you can hear this work.",
-     "segments": [
-      {"zh": "Сего́дня", "py": "сего́дня", "gl": "today"},
-      {"zh": " "},
-      {"zh": "э́ту", "py": "э́тот", "gl": "this"},
-      {"zh": " "},
-      {"zh": "рабо́ту", "py": "рабо́та", "gl": "work (acc.)"},
-      {"zh": " "},
-      {"zh": "мо́жно", "py": "мо́жно", "gl": "one can"},
-      {"zh": " "},
-      {"zh": "услы́шать", "py": "услы́шать", "gl": "to hear"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s032",
-     "zh": "Мо́жно услы́шать и шаги́ Сти́вена, и то, как он говори́т сам с собо́й.",
-     "en": "You can hear both Steven's footsteps and him talking to himself.",
-     "segments": [
-      {"zh": "Мо́жно", "py": "мо́жно", "gl": "one can"},
-      {"zh": " "},
-      {"zh": "услы́шать", "py": "услы́шать", "gl": "to hear"},
-      {"zh": " "},
-      {"zh": "и", "py": "и", "gl": "both"},
-      {"zh": " "},
-      {"zh": "шаги́", "py": "шаг", "gl": "footsteps"},
-      {"zh": " "},
-      {"zh": "Сти́вена", "py": "Сти́вен", "gl": "Steven's (gen.)"},
-      {"zh": ", "},
-      {"zh": "и", "py": "и", "gl": "and"},
-      {"zh": " "},
-      {"zh": "то", "py": "то", "gl": "that"},
-      {"zh": ", "},
-      {"zh": "как", "py": "как", "gl": "how"},
-      {"zh": " "},
-      {"zh": "он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "говори́т", "py": "говори́ть", "gl": "talks"},
-      {"zh": " "},
-      {"zh": "сам", "py": "сам", "gl": "himself"},
+      {"zh": "Рабо́тали", "py": "рабо́тать", "gl": "worked (past)"},
       {"zh": " "},
       {"zh": "с", "py": "с", "gl": "with"},
       {"zh": " "},
-      {"zh": "собо́й", "py": "себя́", "gl": "himself (instr.)"},
+      {"zh": "лист", "py": "лист", "gl": "sheet"},
+      {"zh": " "},
+      {"zh": "на", "py": "на", "gl": "of (size)"},
+      {"zh": " "},
+      {"zh": "четы́ре", "py": "четы́ре", "gl": "four"},
+      {"zh": " "},
+      {"zh": "страни́цы", "py": "страни́ца", "gl": "pages"},
       {"zh": "."}
-     ]
+     ],
+     "start": 90.56,
+     "end": 93.4
+    },
+    {
+     "id": "s026",
+     "zh": "Там учи́лись писа́ть, откуда взята́ мысль.",
+     "en": "There they learned to write where an idea is taken from.",
+     "segments": [
+      {"zh": "Там", "py": "там", "gl": "there"},
+      {"zh": " "},
+      {"zh": "учи́лись", "py": "учи́ться", "gl": "learned (past)"},
+      {"zh": " "},
+      {"zh": "писа́ть", "py": "писа́ть", "gl": "to write"},
+      {"zh": ", "},
+      {"zh": "откуда", "py": "отку́да", "gl": "where from"},
+      {"zh": " "},
+      {"zh": "взята́", "py": "взя́тый", "gl": "taken"},
+      {"zh": " "},
+      {"zh": "мысль", "py": "мысль", "gl": "idea, thought"},
+      {"zh": "."}
+     ],
+     "start": 93.4,
+     "end": 96.8
+    },
+    {
+     "id": "s027",
+     "zh": "Дома э́то сде́лали то́лько три челове́ка.",
+     "en": "Only three people did it at home.",
+     "segments": [
+      {"zh": "Дома", "py": "до́ма", "gl": "at home"},
+      {"zh": " "},
+      {"zh": "э́то", "py": "э́то", "gl": "this, it"},
+      {"zh": " "},
+      {"zh": "сде́лали", "py": "сде́лать", "gl": "did (past)"},
+      {"zh": " "},
+      {"zh": "то́лько", "py": "то́лько", "gl": "only"},
+      {"zh": " "},
+      {"zh": "три", "py": "три", "gl": "three"},
+      {"zh": " "},
+      {"zh": "челове́ка", "py": "челове́к", "gl": "people"},
+      {"zh": "."}
+     ],
+     "start": 96.8,
+     "end": 99.86
     }
    ]
   },
   {
    "id": "p9",
-   "type": "heading",
+   "type": "item",
    "sentences": [
     {
-     "id": "s033",
-     "zh": "Пе́рвые коля́дки",
-     "en": "The first carols",
+     "id": "s028",
+     "zh": "Писа́ли сочине́ние в кома́нде.",
+     "en": "They wrote an essay in a team.",
      "segments": [
-      {"zh": "Пе́рвые", "py": "пе́рвый", "gl": "first"},
+      {"zh": "Писа́ли", "py": "писа́ть", "gl": "wrote (past)"},
       {"zh": " "},
-      {"zh": "коля́дки", "py": "коля́дка", "gl": "carols"}
-     ]
+      {"zh": "сочине́ние", "py": "сочине́ние", "gl": "essay"},
+      {"zh": " "},
+      {"zh": "в", "py": "в", "gl": "in"},
+      {"zh": " "},
+      {"zh": "кома́нде", "py": "кома́нда", "gl": "team (prep.)"},
+      {"zh": "."}
+     ],
+     "start": 99.86,
+     "end": 102.59
     }
    ]
   },
   {
    "id": "p10",
-   "type": "para",
+   "type": "item",
    "sentences": [
     {
-     "id": "s034",
-     "zh": "Снача́ла всё идёт не о́чень хорошо́.",
-     "en": "At first, things don't go very well.",
+     "id": "s029",
+     "zh": "Сни́мали после́днее ви́део.",
+     "en": "They filmed the last video.",
      "segments": [
-      {"zh": "Снача́ла", "py": "снача́ла", "gl": "at first"},
+      {"zh": "Сни́мали", "py": "снима́ть", "gl": "filmed (past)"},
       {"zh": " "},
-      {"zh": "всё", "py": "всё", "gl": "everything"},
+      {"zh": "после́днее", "py": "после́дний", "gl": "last"},
       {"zh": " "},
-      {"zh": "идёт", "py": "идти́", "gl": "goes"},
-      {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "not"},
-      {"zh": " "},
-      {"zh": "о́чень", "py": "о́чень", "gl": "very"},
-      {"zh": " "},
-      {"zh": "хорошо́", "py": "хорошо́", "gl": "well"},
+      {"zh": "ви́део", "py": "ви́део", "gl": "video"},
       {"zh": "."}
-     ]
+     ],
+     "start": 103.12,
+     "end": 104.91
     },
     {
-     "id": "s035",
-     "zh": "Сти́вен пробу́ет не́сколько пе́сен.",
-     "en": "Steven tries several songs.",
+     "id": "s030",
+     "zh": "За него́ дава́ли три ба́лла.",
+     "en": "It was worth three points.",
      "segments": [
-      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
+      {"zh": "За", "py": "за", "gl": "for"},
       {"zh": " "},
-      {"zh": "пробу́ет", "py": "про́бовать", "gl": "tries"},
+      {"zh": "него́", "py": "он", "gl": "it"},
       {"zh": " "},
-      {"zh": "не́сколько", "py": "не́сколько", "gl": "several"},
+      {"zh": "дава́ли", "py": "дава́ть", "gl": "gave (past)"},
       {"zh": " "},
-      {"zh": "пе́сен", "py": "пе́сня", "gl": "songs (gen. pl.)"},
+      {"zh": "три", "py": "три", "gl": "three"},
+      {"zh": " "},
+      {"zh": "ба́лла", "py": "балл", "gl": "points"},
       {"zh": "."}
-     ]
-    },
-    {
-     "id": "s036",
-     "zh": "Он говори́т: «Э́ту пе́сню я не зна́ю. И э́ту то́же не зна́ю».",
-     "en": "He says: \"I don't know this song. And I don't know this one either.\"",
-     "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "говори́т", "py": "говори́ть", "gl": "says"},
-      {"zh": ": «"},
-      {"zh": "Э́ту", "py": "э́тот", "gl": "this (acc.)"},
-      {"zh": " "},
-      {"zh": "пе́сню", "py": "пе́сня", "gl": "song (acc.)"},
-      {"zh": " "},
-      {"zh": "я", "py": "я", "gl": "I"},
-      {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "not"},
-      {"zh": " "},
-      {"zh": "зна́ю", "py": "знать", "gl": "know"},
-      {"zh": ". "},
-      {"zh": "И", "py": "и", "gl": "and"},
-      {"zh": " "},
-      {"zh": "э́ту", "py": "э́тот", "gl": "this one (acc.)"},
-      {"zh": " "},
-      {"zh": "то́же", "py": "то́же", "gl": "either"},
-      {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "not"},
-      {"zh": " "},
-      {"zh": "зна́ю", "py": "знать", "gl": "know"},
-      {"zh": "»."}
-     ]
+     ],
+     "start": 105.18,
+     "end": 107.27
     }
    ]
   },
@@ -727,290 +655,294 @@
    "type": "para",
    "sentences": [
     {
-     "id": "s037",
-     "zh": "Пото́м он нахо́дит знако́мую коля́дку.",
-     "en": "Then he finds a familiar carol.",
+     "id": "s031",
+     "zh": "Для ви́део мо́жно бы́ло взять по́мощь у иску́сственного интелле́кта.",
+     "en": "For the video you could get help from artificial intelligence.",
      "segments": [
-      {"zh": "Пото́м", "py": "пото́м", "gl": "then"},
+      {"zh": "Для", "py": "для", "gl": "for"},
       {"zh": " "},
-      {"zh": "он", "py": "он", "gl": "he"},
+      {"zh": "ви́део", "py": "ви́део", "gl": "video"},
       {"zh": " "},
-      {"zh": "нахо́дит", "py": "находи́ть", "gl": "finds"},
+      {"zh": "мо́жно", "py": "мо́жно", "gl": "one can"},
       {"zh": " "},
-      {"zh": "знако́мую", "py": "знако́мый", "gl": "familiar"},
+      {"zh": "бы́ло", "py": "быть", "gl": "was"},
       {"zh": " "},
-      {"zh": "коля́дку", "py": "коля́дка", "gl": "carol (acc.)"},
+      {"zh": "взять", "py": "взять", "gl": "to get, take"},
+      {"zh": " "},
+      {"zh": "по́мощь", "py": "по́мощь", "gl": "help"},
+      {"zh": " "},
+      {"zh": "у", "py": "у", "gl": "from"},
+      {"zh": " "},
+      {"zh": "иску́сственного", "py": "иску́сственный", "gl": "artificial"},
+      {"zh": " "},
+      {"zh": "интелле́кта", "py": "интелле́кт", "gl": "intelligence"},
       {"zh": "."}
-     ]
+     ],
+     "start": 107.82,
+     "end": 111.61
     },
     {
-     "id": "s038",
-     "zh": "В ней поётся, что роди́лся Христо́с.",
-     "en": "It is about the birth of Christ.",
+     "id": "s032",
+     "zh": "Но чита́ть текст на́до свои́м го́лосом.",
+     "en": "But you have to read the text in your own voice.",
      "segments": [
-      {"zh": "В", "py": "в", "gl": "in"},
+      {"zh": "Но", "py": "но", "gl": "but"},
       {"zh": " "},
-      {"zh": "ней", "py": "она́", "gl": "it (prep.)"},
+      {"zh": "чита́ть", "py": "чита́ть", "gl": "to read"},
       {"zh": " "},
-      {"zh": "поётся", "py": "пе́ться", "gl": "is sung"},
+      {"zh": "текст", "py": "текст", "gl": "text"},
+      {"zh": " "},
+      {"zh": "на́до", "py": "на́до", "gl": "must, need to"},
+      {"zh": " "},
+      {"zh": "свои́м", "py": "свой", "gl": "one's own"},
+      {"zh": " "},
+      {"zh": "го́лосом", "py": "го́лос", "gl": "voice (instr.)"},
+      {"zh": "."}
+     ],
+     "start": 111.7,
+     "end": 114.49
+    },
+    {
+     "id": "s033",
+     "zh": "Студе́нты вздыха́ли: «Ой, ну заче́м э́то?»",
+     "en": "The students sighed: \"Oh, why on earth this?\"",
+     "segments": [
+      {"zh": "Студе́нты", "py": "студе́нт", "gl": "students"},
+      {"zh": " "},
+      {"zh": "вздыха́ли", "py": "вздыха́ть", "gl": "sighed (past)"},
+      {"zh": ": «"},
+      {"zh": "Ой", "py": "ой", "gl": "oh"},
       {"zh": ", "},
-      {"zh": "что", "py": "что", "gl": "that"},
+      {"zh": "ну", "py": "ну", "gl": "well"},
       {"zh": " "},
-      {"zh": "роди́лся", "py": "роди́ться", "gl": "was born"},
+      {"zh": "заче́м", "py": "заче́м", "gl": "why"},
       {"zh": " "},
-      {"zh": "Христо́с", "py": "Христо́с", "gl": "Christ"},
-      {"zh": "."}
-     ]
+      {"zh": "э́то", "py": "э́то", "gl": "this"},
+      {"zh": "?»"}
+     ],
+     "start": 114.82,
+     "end": 118.05
     },
     {
-     "id": "s039",
-     "zh": "А́нгелы в ней то́же пою́т.",
-     "en": "Angels sing in it too.",
+     "id": "s034",
+     "zh": "А други́е учителя́ уже́ сиде́ли в ба́ре.",
+     "en": "And the other teachers were already sitting in a bar.",
      "segments": [
-      {"zh": "А́нгелы", "py": "а́нгел", "gl": "angels"},
+      {"zh": "А", "py": "а", "gl": "and, while"},
+      {"zh": " "},
+      {"zh": "други́е", "py": "друго́й", "gl": "other"},
+      {"zh": " "},
+      {"zh": "учителя́", "py": "учи́тель", "gl": "teachers"},
+      {"zh": " "},
+      {"zh": "уже́", "py": "уже́", "gl": "already"},
+      {"zh": " "},
+      {"zh": "сиде́ли", "py": "сиде́ть", "gl": "were sitting"},
       {"zh": " "},
       {"zh": "в", "py": "в", "gl": "in"},
       {"zh": " "},
-      {"zh": "ней", "py": "она́", "gl": "it (prep.)"},
-      {"zh": " "},
-      {"zh": "то́же", "py": "то́же", "gl": "too"},
-      {"zh": " "},
-      {"zh": "пою́т", "py": "петь", "gl": "sing"},
+      {"zh": "ба́ре", "py": "бар", "gl": "bar (prep.)"},
       {"zh": "."}
-     ]
-    },
-    {
-     "id": "s040",
-     "zh": "Сти́вен поёт часть по-украи́нски, а часть по-англи́йски.",
-     "en": "Steven sings part of it in Ukrainian and part in English.",
-     "segments": [
-      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
-      {"zh": " "},
-      {"zh": "поёт", "py": "петь", "gl": "sings"},
-      {"zh": " "},
-      {"zh": "часть", "py": "часть", "gl": "part"},
-      {"zh": " "},
-      {"zh": "по-украи́нски", "py": "по-украи́нски", "gl": "in Ukrainian"},
-      {"zh": ", "},
-      {"zh": "а", "py": "а", "gl": "and"},
-      {"zh": " "},
-      {"zh": "часть", "py": "часть", "gl": "part"},
-      {"zh": " "},
-      {"zh": "по-англи́йски", "py": "по-англи́йски", "gl": "in English"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s041",
-     "zh": "Не́которые слова́ повторя́ются мно́го раз.",
-     "en": "Some words are repeated many times.",
-     "segments": [
-      {"zh": "Не́которые", "py": "не́который", "gl": "some"},
-      {"zh": " "},
-      {"zh": "слова́", "py": "сло́во", "gl": "words"},
-      {"zh": " "},
-      {"zh": "повторя́ются", "py": "повторя́ться", "gl": "are repeated"},
-      {"zh": " "},
-      {"zh": "мно́го", "py": "мно́го", "gl": "many"},
-      {"zh": " "},
-      {"zh": "раз", "py": "раз", "gl": "times (gen. pl.)"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s042",
-     "zh": "Он ещё не уве́рен в мело́дии.",
-     "en": "He isn't sure of the melody yet.",
-     "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "ещё", "py": "ещё", "gl": "yet"},
-      {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "not"},
-      {"zh": " "},
-      {"zh": "уве́рен", "py": "уве́ренный", "gl": "sure"},
-      {"zh": " "},
-      {"zh": "в", "py": "в", "gl": "of"},
-      {"zh": " "},
-      {"zh": "мело́дии", "py": "мело́дия", "gl": "melody (prep.)"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s043",
-     "zh": "Он про́сто ищет её.",
-     "en": "He is just looking for it.",
-     "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "про́сто", "py": "про́сто", "gl": "just"},
-      {"zh": " "},
-      {"zh": "ищет", "py": "иска́ть", "gl": "is looking for"},
-      {"zh": " "},
-      {"zh": "её", "py": "она́", "gl": "it (acc.)"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s044",
-     "zh": "Мело́дия — э́то то, как звучи́т пе́сня без слов.",
-     "en": "A melody is how a song sounds without words.",
-     "segments": [
-      {"zh": "Мело́дия", "py": "мело́дия", "gl": "melody"},
-      {"zh": " — "},
-      {"zh": "э́то", "py": "э́то", "gl": "is"},
-      {"zh": " "},
-      {"zh": "то", "py": "то", "gl": "that"},
-      {"zh": ", "},
-      {"zh": "как", "py": "как", "gl": "how"},
-      {"zh": " "},
-      {"zh": "звучи́т", "py": "звуча́ть", "gl": "sounds"},
-      {"zh": " "},
-      {"zh": "пе́сня", "py": "пе́сня", "gl": "song"},
-      {"zh": " "},
-      {"zh": "без", "py": "без", "gl": "without"},
-      {"zh": " "},
-      {"zh": "слов", "py": "сло́во", "gl": "words (gen. pl.)"},
-      {"zh": "."}
-     ]
+     ],
+     "start": 118.12,
+     "end": 121.59
     }
    ]
   },
   {
    "id": "p12",
-   "type": "para",
+   "type": "heading",
    "sentences": [
     {
-     "id": "s045",
-     "zh": "Пото́м Сти́вен хо́чет найти́ «настоя́щую» пе́сню.",
-     "en": "Then Steven wants to find a \"real\" song.",
+     "id": "s035",
+     "zh": "Оце́нки и по́лное «о́блако»",
+     "en": "Grades and a full \"cloud\"",
      "segments": [
-      {"zh": "Пото́м", "py": "пото́м", "gl": "then"},
+      {"zh": "Оце́нки", "py": "оце́нка", "gl": "grades"},
       {"zh": " "},
-      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
+      {"zh": "и", "py": "и", "gl": "and"},
       {"zh": " "},
-      {"zh": "хо́чет", "py": "хоте́ть", "gl": "wants"},
-      {"zh": " "},
-      {"zh": "найти́", "py": "найти́", "gl": "to find"},
+      {"zh": "по́лное", "py": "по́лный", "gl": "full"},
       {"zh": " «"},
-      {"zh": "настоя́щую", "py": "настоя́щий", "gl": "real"},
-      {"zh": "» "},
-      {"zh": "пе́сню", "py": "пе́сня", "gl": "song (acc.)"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s046",
-     "zh": "Он до́лго её и́щет.",
-     "en": "He searches for it for a long time.",
-     "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "до́лго", "py": "до́лго", "gl": "for a long time"},
-      {"zh": " "},
-      {"zh": "её", "py": "она́", "gl": "it (acc.)"},
-      {"zh": " "},
-      {"zh": "и́щет", "py": "иска́ть", "gl": "searches for"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s047",
-     "zh": "Он переверну́л уже́ мно́го страни́ц.",
-     "en": "He has already turned many pages.",
-     "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "переверну́л", "py": "переверну́ть", "gl": "turned (past)"},
-      {"zh": " "},
-      {"zh": "уже́", "py": "уже́", "gl": "already"},
-      {"zh": " "},
-      {"zh": "мно́го", "py": "мно́го", "gl": "many"},
-      {"zh": " "},
-      {"zh": "страни́ц", "py": "страни́ца", "gl": "pages (gen. pl.)"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s048",
-     "zh": "В конце́ он маха́ет руко́й и говори́т: «И так да́лее, и так да́лее».",
-     "en": "In the end, he waves his hand and says: \"And so on, and so on.\"",
-     "segments": [
-      {"zh": "В", "py": "в", "gl": "in"},
-      {"zh": " "},
-      {"zh": "конце́", "py": "коне́ц", "gl": "end (prep.)"},
-      {"zh": " "},
-      {"zh": "он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "маха́ет", "py": "маха́ть", "gl": "waves"},
-      {"zh": " "},
-      {"zh": "руко́й", "py": "рука́", "gl": "hand (instr.)"},
-      {"zh": " "},
-      {"zh": "и", "py": "и", "gl": "and"},
-      {"zh": " "},
-      {"zh": "говори́т", "py": "говори́ть", "gl": "says"},
-      {"zh": ": «"},
-      {"zh": "И", "py": "и", "gl": "and"},
-      {"zh": " "},
-      {"zh": "так", "py": "так", "gl": "so"},
-      {"zh": " "},
-      {"zh": "да́лее", "py": "да́лее", "gl": "on, further"},
-      {"zh": ", "},
-      {"zh": "и", "py": "и", "gl": "and"},
-      {"zh": " "},
-      {"zh": "так", "py": "так", "gl": "so"},
-      {"zh": " "},
-      {"zh": "да́лее", "py": "да́лее", "gl": "on, further"},
-      {"zh": "»."}
-     ]
-    },
-    {
-     "id": "s049",
-     "zh": "Он не злится.",
-     "en": "He isn't angry.",
-     "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "not"},
-      {"zh": " "},
-      {"zh": "злится", "py": "зли́ться", "gl": "is angry"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s050",
-     "zh": "Он про́сто смеётся над собо́й.",
-     "en": "He's just laughing at himself.",
-     "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "про́сто", "py": "про́сто", "gl": "just"},
-      {"zh": " "},
-      {"zh": "смеётся", "py": "смея́ться", "gl": "is laughing"},
-      {"zh": " "},
-      {"zh": "над", "py": "над", "gl": "at"},
-      {"zh": " "},
-      {"zh": "собо́й", "py": "себя́", "gl": "himself (instr.)"},
-      {"zh": "."}
-     ]
+      {"zh": "о́блако", "py": "о́блако", "gl": "cloud (storage)"},
+      {"zh": "»"}
+     ],
+     "start": 122.32,
+     "end": 124.91
     }
    ]
   },
   {
    "id": "p13",
-   "type": "heading",
+   "type": "para",
    "sentences": [
     {
-     "id": "s051",
-     "zh": "Шу́тка про Са́нту",
-     "en": "A joke about Santa",
+     "id": "s036",
+     "zh": "Сти́вен ставит оце́нки че́стно, по пра́вилам.",
+     "en": "Steven grades honestly, by the rules.",
      "segments": [
-      {"zh": "Шу́тка", "py": "шу́тка", "gl": "joke"},
+      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
       {"zh": " "},
-      {"zh": "про", "py": "про", "gl": "about"},
+      {"zh": "ставит", "py": "ста́вить", "gl": "gives (grades)"},
       {"zh": " "},
-      {"zh": "Са́нту", "py": "Са́нта", "gl": "Santa (acc.)"}
-     ]
+      {"zh": "оце́нки", "py": "оце́нка", "gl": "grades"},
+      {"zh": " "},
+      {"zh": "че́стно", "py": "че́стно", "gl": "honestly"},
+      {"zh": ", "},
+      {"zh": "по", "py": "по", "gl": "by, according to"},
+      {"zh": " "},
+      {"zh": "пра́вилам", "py": "пра́вило", "gl": "rules (dat.)"},
+      {"zh": "."}
+     ],
+     "start": 125.06,
+     "end": 128.43
+    },
+    {
+     "id": "s037",
+     "zh": "Он говори́т: «Я прочита́л. Всё гото́во».",
+     "en": "He says: \"I've read it. It's all done.\"",
+     "segments": [
+      {"zh": "Он", "py": "он", "gl": "he"},
+      {"zh": " "},
+      {"zh": "говори́т", "py": "говори́ть", "gl": "says"},
+      {"zh": ": «"},
+      {"zh": "Я", "py": "я", "gl": "I"},
+      {"zh": " "},
+      {"zh": "прочита́л", "py": "прочита́ть", "gl": "read (past)"},
+      {"zh": ". "},
+      {"zh": "Всё", "py": "всё", "gl": "everything"},
+      {"zh": " "},
+      {"zh": "гото́во", "py": "гото́вый", "gl": "ready, done"},
+      {"zh": "»."}
+     ],
+     "start": 128.44,
+     "end": 132.17
+    },
+    {
+     "id": "s038",
+     "zh": "Е́сли студе́нт на уро́ке игра́л в игры́ в наушника́х, оце́нка бу́дет таки́я же.",
+     "en": "If a student played games in class with headphones on, the grade will be the same.",
+     "segments": [
+      {"zh": "Е́сли", "py": "е́сли", "gl": "if"},
+      {"zh": " "},
+      {"zh": "студе́нт", "py": "студе́нт", "gl": "student"},
+      {"zh": " "},
+      {"zh": "на", "py": "на", "gl": "in, at"},
+      {"zh": " "},
+      {"zh": "уро́ке", "py": "уро́к", "gl": "class (prep.)"},
+      {"zh": " "},
+      {"zh": "игра́л", "py": "игра́ть", "gl": "played"},
+      {"zh": " "},
+      {"zh": "в", "py": "в", "gl": "(play) at"},
+      {"zh": " "},
+      {"zh": "игры́", "py": "игра́", "gl": "games"},
+      {"zh": " "},
+      {"zh": "в", "py": "в", "gl": "in, with"},
+      {"zh": " "},
+      {"zh": "наушника́х", "py": "нау́шники", "gl": "headphones (prep.)"},
+      {"zh": ", "},
+      {"zh": "оце́нка", "py": "оце́нка", "gl": "grade"},
+      {"zh": " "},
+      {"zh": "бу́дет", "py": "быть", "gl": "will be"},
+      {"zh": " "},
+      {"zh": "таки́я", "py": "тако́й", "gl": "such, the same"},
+      {"zh": " "},
+      {"zh": "же", "py": "же", "gl": "(emphasis) same"},
+      {"zh": "."}
+     ],
+     "start": 132.34,
+     "end": 137.57
+    },
+    {
+     "id": "s039",
+     "zh": "Полови́ну оце́нки даёт Сти́вен.",
+     "en": "Steven gives half of the grade.",
+     "segments": [
+      {"zh": "Полови́ну", "py": "полови́на", "gl": "half (acc.)"},
+      {"zh": " "},
+      {"zh": "оце́нки", "py": "оце́нка", "gl": "of the grade"},
+      {"zh": " "},
+      {"zh": "даёт", "py": "дава́ть", "gl": "gives"},
+      {"zh": " "},
+      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
+      {"zh": "."}
+     ],
+     "start": 138.02,
+     "end": 140.13
+    },
+    {
+     "id": "s040",
+     "zh": "Говоре́ние — 20 проце́нтов, письмо́ — 20, рабо́та на уро́ках — 10.",
+     "en": "Speaking is 20 percent, writing 20, classwork 10.",
+     "segments": [
+      {"zh": "Говоре́ние", "py": "говоре́ние", "gl": "speaking"},
+      {"zh": " — "},
+      {"zh": "20", "py": "20"},
+      {"zh": " "},
+      {"zh": "проце́нтов", "py": "проце́нт", "gl": "percent (gen. pl.)"},
+      {"zh": ", "},
+      {"zh": "письмо́", "py": "письмо́", "gl": "writing"},
+      {"zh": " — "},
+      {"zh": "20", "py": "20"},
+      {"zh": ", "},
+      {"zh": "рабо́та", "py": "рабо́та", "gl": "work"},
+      {"zh": " "},
+      {"zh": "на", "py": "на", "gl": "in, at"},
+      {"zh": " "},
+      {"zh": "уро́ках", "py": "уро́к", "gl": "classes (prep.)"},
+      {"zh": " — "},
+      {"zh": "10", "py": "10"},
+      {"zh": "."}
+     ],
+     "start": 140.3,
+     "end": 146.52
+    },
+    {
+     "id": "s041",
+     "zh": "Тепе́рь он ду́мает: за ви́део на́до бы́ло дать оди́н балл.",
+     "en": "Now he thinks he should have given one point for the video.",
+     "segments": [
+      {"zh": "Тепе́рь", "py": "тепе́рь", "gl": "now"},
+      {"zh": " "},
+      {"zh": "он", "py": "он", "gl": "he"},
+      {"zh": " "},
+      {"zh": "ду́мает", "py": "ду́мать", "gl": "thinks"},
+      {"zh": ": "},
+      {"zh": "за", "py": "за", "gl": "for"},
+      {"zh": " "},
+      {"zh": "ви́део", "py": "ви́део", "gl": "video"},
+      {"zh": " "},
+      {"zh": "на́до", "py": "на́до", "gl": "should, necessary"},
+      {"zh": " "},
+      {"zh": "бы́ло", "py": "быть", "gl": "was (past)"},
+      {"zh": " "},
+      {"zh": "дать", "py": "дать", "gl": "to give"},
+      {"zh": " "},
+      {"zh": "оди́н", "py": "оди́н", "gl": "one"},
+      {"zh": " "},
+      {"zh": "балл", "py": "балл", "gl": "point"},
+      {"zh": "."}
+     ],
+     "start": 146.52,
+     "end": 150.49
+    },
+    {
+     "id": "s042",
+     "zh": "Не́которые студе́нты сде́лали его́ кое-как.",
+     "en": "Some students did it any old way.",
+     "segments": [
+      {"zh": "Не́которые", "py": "не́который", "gl": "some"},
+      {"zh": " "},
+      {"zh": "студе́нты", "py": "студе́нт", "gl": "students"},
+      {"zh": " "},
+      {"zh": "сде́лали", "py": "сде́лать", "gl": "did, made"},
+      {"zh": " "},
+      {"zh": "его́", "py": "он", "gl": "it (acc.)"},
+      {"zh": " "},
+      {"zh": "кое-как", "py": "ко́е-как", "gl": "carelessly, sloppily"},
+      {"zh": "."}
+     ],
+     "start": 150.7,
+     "end": 153.49
     }
    ]
   },
@@ -1019,103 +951,222 @@
    "type": "para",
    "sentences": [
     {
-     "id": "s052",
-     "zh": "Тепе́рь са́мое весёлое.",
-     "en": "Now for the most fun part.",
+     "id": "s043",
+     "zh": "В 5:10 студе́нты на́чали писа́ть: «Не загружа́ется!»",
+     "en": "At 5:10 the students started writing: \"It won't upload!\"",
      "segments": [
-      {"zh": "Тепе́рь", "py": "тепе́рь", "gl": "now"},
+      {"zh": "В", "py": "в", "gl": "at"},
       {"zh": " "},
-      {"zh": "са́мое", "py": "са́мый", "gl": "the most"},
+      {"zh": "5", "py": "5"},
+      {"zh": ":"},
+      {"zh": "10", "py": "10"},
       {"zh": " "},
-      {"zh": "весёлое", "py": "весёлый", "gl": "fun"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s053",
-     "zh": "Сти́вен ви́дит себя́ в ка́мере.",
-     "en": "Steven sees himself on camera.",
-     "segments": [
-      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
+      {"zh": "студе́нты", "py": "студе́нт", "gl": "students"},
       {"zh": " "},
-      {"zh": "ви́дит", "py": "ви́деть", "gl": "sees"},
+      {"zh": "на́чали", "py": "нача́ть", "gl": "began"},
       {"zh": " "},
-      {"zh": "себя́", "py": "себя́", "gl": "himself"},
-      {"zh": " "},
-      {"zh": "в", "py": "в", "gl": "on"},
-      {"zh": " "},
-      {"zh": "ка́мере", "py": "ка́мера", "gl": "camera (prep.)"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s054",
-     "zh": "Он говори́т: «Ого́! Я похо́ж на Са́нту!»",
-     "en": "He says: \"Wow! I look like Santa!\"",
-     "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "говори́т", "py": "говори́ть", "gl": "says"},
+      {"zh": "писа́ть", "py": "писа́ть", "gl": "to write"},
       {"zh": ": «"},
-      {"zh": "Ого́", "py": "ого́", "gl": "wow"},
-      {"zh": "! "},
-      {"zh": "Я", "py": "я", "gl": "I"},
+      {"zh": "Не", "py": "не", "gl": "not"},
       {"zh": " "},
-      {"zh": "похо́ж", "py": "похо́жий", "gl": "look like"},
-      {"zh": " "},
-      {"zh": "на", "py": "на", "gl": "like (with похож)"},
-      {"zh": " "},
-      {"zh": "Са́нту", "py": "Са́нта", "gl": "Santa (acc.)"},
+      {"zh": "загружа́ется", "py": "загружа́ться", "gl": "uploads, loads"},
       {"zh": "!»"}
-     ]
-    }
-   ]
-  },
-  {
-   "id": "p15",
-   "type": "para",
-   "sentences": [
+     ],
+     "start": 153.7,
+     "end": 158.2
+    },
     {
-     "id": "s055",
-     "zh": "Он не оди́н так ду́мает.",
-     "en": "He's not the only one who thinks so.",
+     "id": "s044",
+     "zh": "Фа́йлов бы́ло 50.",
+     "en": "There were 50 files.",
+     "segments": [
+      {"zh": "Фа́йлов", "py": "файл", "gl": "files (gen. pl.)"},
+      {"zh": " "},
+      {"zh": "бы́ло", "py": "быть", "gl": "there were"},
+      {"zh": " "},
+      {"zh": "50", "py": "50"},
+      {"zh": "."}
+     ],
+     "start": 158.2,
+     "end": 159.74
+    },
+    {
+     "id": "s045",
+     "zh": "Ка́ждый — от 50 до 200 мегабайт.",
+     "en": "Each one was from 50 to 200 megabytes.",
+     "segments": [
+      {"zh": "Ка́ждый", "py": "ка́ждый", "gl": "each"},
+      {"zh": " — "},
+      {"zh": "от", "py": "от", "gl": "from"},
+      {"zh": " "},
+      {"zh": "50", "py": "50"},
+      {"zh": " "},
+      {"zh": "до", "py": "до", "gl": "to"},
+      {"zh": " "},
+      {"zh": "200", "py": "200"},
+      {"zh": " "},
+      {"zh": "мегабайт", "py": "мегаба́йт", "gl": "megabytes (gen. pl.)"},
+      {"zh": "."}
+     ],
+     "start": 159.74,
+     "end": 163.42
+    },
+    {
+     "id": "s046",
+     "zh": "А в бесплатном «о́блаке» Сти́вена то́лько 1 гигабайт.",
+     "en": "But Steven's free \"cloud\" has only 1 gigabyte.",
+     "segments": [
+      {"zh": "А", "py": "а", "gl": "but"},
+      {"zh": " "},
+      {"zh": "в", "py": "в", "gl": "in"},
+      {"zh": " "},
+      {"zh": "бесплатном", "py": "беспла́тный", "gl": "free"},
+      {"zh": " «"},
+      {"zh": "о́блаке", "py": "о́блако", "gl": "cloud (prep.)"},
+      {"zh": "» "},
+      {"zh": "Сти́вена", "py": "Сти́вен", "gl": "Steven's (gen.)"},
+      {"zh": " "},
+      {"zh": "то́лько", "py": "то́лько", "gl": "only"},
+      {"zh": " "},
+      {"zh": "1", "py": "1"},
+      {"zh": " "},
+      {"zh": "гигабайт", "py": "гигаба́йт", "gl": "gigabyte"},
+      {"zh": "."}
+     ],
+     "start": 163.42,
+     "end": 167.66
+    },
+    {
+     "id": "s047",
+     "zh": "Он не ждал э́того.",
+     "en": "He didn't expect this.",
      "segments": [
       {"zh": "Он", "py": "он", "gl": "he"},
       {"zh": " "},
       {"zh": "не", "py": "не", "gl": "not"},
       {"zh": " "},
-      {"zh": "оди́н", "py": "оди́н", "gl": "the only one"},
+      {"zh": "ждал", "py": "ждать", "gl": "expected"},
       {"zh": " "},
-      {"zh": "так", "py": "так", "gl": "so"},
-      {"zh": " "},
-      {"zh": "ду́мает", "py": "ду́мать", "gl": "thinks"},
+      {"zh": "э́того", "py": "э́то", "gl": "this (gen.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 167.66,
+     "end": 169.28
     },
     {
-     "id": "s056",
-     "zh": "Он говори́т: «Мне э́то говоря́т весь день. Че́стное сло́во».",
-     "en": "He says: \"People have been telling me that all day. Honestly.\"",
+     "id": "s048",
+     "zh": "Ой!",
+     "en": "Oops!",
      "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
+      {"zh": "Ой", "py": "ой", "gl": "oh, oops"},
+      {"zh": "!"}
+     ],
+     "start": 169.28,
+     "end": 170.28
+    },
+    {
+     "id": "s049",
+     "zh": "Це́лый час он скачивал фа́йлы и осво́бождал ме́сто.",
+     "en": "For a whole hour he downloaded files and freed up space.",
+     "segments": [
+      {"zh": "Це́лый", "py": "це́лый", "gl": "whole"},
       {"zh": " "},
-      {"zh": "говори́т", "py": "говори́ть", "gl": "says"},
-      {"zh": ": «"},
-      {"zh": "Мне", "py": "я", "gl": "to me (dat.)"},
+      {"zh": "час", "py": "час", "gl": "hour"},
       {"zh": " "},
-      {"zh": "э́то", "py": "э́то", "gl": "that"},
+      {"zh": "он", "py": "он", "gl": "he"},
       {"zh": " "},
-      {"zh": "говоря́т", "py": "говори́ть", "gl": "they tell"},
+      {"zh": "скачивал", "py": "ска́чивать", "gl": "downloaded"},
       {"zh": " "},
-      {"zh": "весь", "py": "весь", "gl": "all"},
+      {"zh": "фа́йлы", "py": "файл", "gl": "files"},
       {"zh": " "},
-      {"zh": "день", "py": "день", "gl": "day"},
-      {"zh": ". "},
-      {"zh": "Че́стное", "py": "че́стный", "gl": "honest"},
+      {"zh": "и", "py": "и", "gl": "and"},
       {"zh": " "},
-      {"zh": "сло́во", "py": "сло́во", "gl": "word"},
-      {"zh": "»."}
-     ]
+      {"zh": "осво́бождал", "py": "освобожда́ть", "gl": "freed up"},
+      {"zh": " "},
+      {"zh": "ме́сто", "py": "ме́сто", "gl": "space"},
+      {"zh": "."}
+     ],
+     "start": 170.28,
+     "end": 174.02
+    },
+    {
+     "id": "s050",
+     "zh": "Не́которые взял по AirDrop.",
+     "en": "He got some of them via AirDrop.",
+     "segments": [
+      {"zh": "Не́которые", "py": "не́который", "gl": "some"},
+      {"zh": " "},
+      {"zh": "взял", "py": "взять", "gl": "took, got"},
+      {"zh": " "},
+      {"zh": "по", "py": "по", "gl": "via"},
+      {"zh": " "},
+      {"zh": "AirDrop", "py": "AirDrop", "gl": "AirDrop (Apple file sharing)"},
+      {"zh": "."}
+     ],
+     "start": 174.02,
+     "end": 176.26
+    },
+    {
+     "id": "s051",
+     "zh": "Па́пка была́ откры́та до 6:18.",
+     "en": "The folder was open until 6:18.",
+     "segments": [
+      {"zh": "Па́пка", "py": "па́пка", "gl": "folder"},
+      {"zh": " "},
+      {"zh": "была́", "py": "быть", "gl": "was"},
+      {"zh": " "},
+      {"zh": "откры́та", "py": "откры́тый", "gl": "open"},
+      {"zh": " "},
+      {"zh": "до", "py": "до", "gl": "until"},
+      {"zh": " "},
+      {"zh": "6", "py": "6"},
+      {"zh": ":"},
+      {"zh": "18", "py": "18"},
+      {"zh": "."}
+     ],
+     "start": 176.26,
+     "end": 179.12
+    },
+    {
+     "id": "s052",
+     "zh": "В ито́ге пришло́ 48 или 49 ви́део.",
+     "en": "In the end, 48 or 49 videos came in.",
+     "segments": [
+      {"zh": "В", "py": "в", "gl": "in"},
+      {"zh": " "},
+      {"zh": "ито́ге", "py": "ито́г", "gl": "the end (prep.)"},
+      {"zh": " "},
+      {"zh": "пришло́", "py": "прийти́", "gl": "came in, arrived"},
+      {"zh": " "},
+      {"zh": "48", "py": "48"},
+      {"zh": " "},
+      {"zh": "или", "py": "и́ли", "gl": "or"},
+      {"zh": " "},
+      {"zh": "49", "py": "49"},
+      {"zh": " "},
+      {"zh": "ви́део", "py": "ви́део", "gl": "videos"},
+      {"zh": "."}
+     ],
+     "start": 179.12,
+     "end": 183.6
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "type": "heading",
+   "sentences": [
+    {
+     "id": "s053",
+     "zh": "Сле́дующее полугоди́е",
+     "en": "The next semester",
+     "segments": [
+      {"zh": "Сле́дующее", "py": "сле́дующий", "gl": "next"},
+      {"zh": " "},
+      {"zh": "полугоди́е", "py": "полугоди́е", "gl": "semester"}
+     ],
+     "start": 183.6,
+     "end": 186.28
     }
    ]
   },
@@ -1124,276 +1175,281 @@
    "type": "para",
    "sentences": [
     {
-     "id": "s057",
-     "zh": "Пото́м Сти́вен прове́ряет, где настоя́щий Са́нта.",
-     "en": "Then Steven checks where the real Santa is.",
+     "id": "s054",
+     "zh": "Оди́н колле́га ско́ро уйдёт, потому́ что его́ контра́кт конча́ется.",
+     "en": "One colleague will leave soon because his contract is ending.",
      "segments": [
-      {"zh": "Пото́м", "py": "пото́м", "gl": "then"},
+      {"zh": "Оди́н", "py": "оди́н", "gl": "one"},
       {"zh": " "},
-      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
+      {"zh": "колле́га", "py": "колле́га", "gl": "colleague"},
       {"zh": " "},
-      {"zh": "прове́ряет", "py": "проверя́ть", "gl": "checks"},
+      {"zh": "ско́ро", "py": "ско́ро", "gl": "soon"},
+      {"zh": " "},
+      {"zh": "уйдёт", "py": "уйти́", "gl": "will leave"},
       {"zh": ", "},
-      {"zh": "где", "py": "где", "gl": "where"},
+      {"zh": "потому́", "py": "потому́", "gl": "because"},
       {"zh": " "},
-      {"zh": "настоя́щий", "py": "настоя́щий", "gl": "real"},
+      {"zh": "что", "py": "что", "gl": "(because)"},
       {"zh": " "},
-      {"zh": "Са́нта", "py": "Са́нта", "gl": "Santa"},
+      {"zh": "его́", "py": "его́", "gl": "his"},
+      {"zh": " "},
+      {"zh": "контра́кт", "py": "контра́кт", "gl": "contract"},
+      {"zh": " "},
+      {"zh": "конча́ется", "py": "конча́ться", "gl": "is ending"},
       {"zh": "."}
-     ]
+     ],
+     "start": 186.28,
+     "end": 191.0
     },
     {
-     "id": "s058",
-     "zh": "Есть сайт NORAD.",
-     "en": "There is a NORAD website.",
+     "id": "s055",
+     "zh": "Ещё оди́н учи́тель, мо́жет быть, не вернётся.",
+     "en": "Another teacher may not come back.",
      "segments": [
-      {"zh": "Есть", "py": "есть", "gl": "there is"},
+      {"zh": "Ещё", "py": "ещё", "gl": "another"},
       {"zh": " "},
-      {"zh": "сайт", "py": "сайт", "gl": "website"},
+      {"zh": "оди́н", "py": "оди́н", "gl": "one"},
       {"zh": " "},
-      {"zh": "NORAD", "py": "NORAD", "gl": "NORAD (US air defense command)"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s059",
-     "zh": "Он пока́зывает, где лети́т Са́нта.",
-     "en": "It shows where Santa is flying.",
-     "segments": [
-      {"zh": "Он", "py": "он", "gl": "it"},
-      {"zh": " "},
-      {"zh": "пока́зывает", "py": "пока́зывать", "gl": "shows"},
+      {"zh": "учи́тель", "py": "учи́тель", "gl": "teacher"},
       {"zh": ", "},
-      {"zh": "где", "py": "где", "gl": "where"},
+      {"zh": "мо́жет", "py": "мочь", "gl": "may (maybe)"},
       {"zh": " "},
-      {"zh": "лети́т", "py": "лете́ть", "gl": "is flying"},
-      {"zh": " "},
-      {"zh": "Са́нта", "py": "Са́нта", "gl": "Santa"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s060",
-     "zh": "Сти́вен чита́ет: Са́нта то́лько что верну́лся домо́й, на Се́верный по́люс.",
-     "en": "Steven reads: Santa has just returned home, to the North Pole.",
-     "segments": [
-      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
-      {"zh": " "},
-      {"zh": "чита́ет", "py": "чита́ть", "gl": "reads"},
-      {"zh": ": "},
-      {"zh": "Са́нта", "py": "Са́нта", "gl": "Santa"},
-      {"zh": " "},
-      {"zh": "то́лько", "py": "то́лько", "gl": "just"},
-      {"zh": " "},
-      {"zh": "что", "py": "что", "gl": "(то́лько что) just"},
-      {"zh": " "},
-      {"zh": "верну́лся", "py": "верну́ться", "gl": "returned"},
-      {"zh": " "},
-      {"zh": "домо́й", "py": "домо́й", "gl": "home"},
+      {"zh": "быть", "py": "быть", "gl": "be (maybe)"},
       {"zh": ", "},
-      {"zh": "на", "py": "на", "gl": "to"},
-      {"zh": " "},
-      {"zh": "Се́верный", "py": "се́верный", "gl": "North"},
-      {"zh": " "},
-      {"zh": "по́люс", "py": "по́люс", "gl": "pole"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s061",
-     "zh": "Зна́чит, Сти́вен — не Са́нта!",
-     "en": "So Steven is not Santa!",
-     "segments": [
-      {"zh": "Зна́чит", "py": "зна́чит", "gl": "so"},
-      {"zh": ", "},
-      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
-      {"zh": " — "},
       {"zh": "не", "py": "не", "gl": "not"},
       {"zh": " "},
-      {"zh": "Са́нта", "py": "Са́нта", "gl": "Santa"},
-      {"zh": "!"}
-     ]
-    },
-    {
-     "id": "s062",
-     "zh": "Э́то ма́ленькая шу́тка.",
-     "en": "It's a little joke.",
-     "segments": [
-      {"zh": "Э́то", "py": "э́то", "gl": "it, this"},
-      {"zh": " "},
-      {"zh": "ма́ленькая", "py": "ма́ленький", "gl": "little"},
-      {"zh": " "},
-      {"zh": "шу́тка", "py": "шу́тка", "gl": "joke"},
+      {"zh": "вернётся", "py": "верну́ться", "gl": "will come back"},
       {"zh": "."}
-     ]
+     ],
+     "start": 191.0,
+     "end": 194.27
     },
     {
-     "id": "s063",
-     "zh": "Но она́ даёт праздни́чное настрое́ние.",
-     "en": "But it creates a festive mood.",
+     "id": "s056",
+     "zh": "Студе́нты спроси́ли: «Вы бу́дете у нас сно́ва?»",
+     "en": "The students asked: \"Will you teach us again?\"",
      "segments": [
-      {"zh": "Но", "py": "но", "gl": "but"},
+      {"zh": "Студе́нты", "py": "студе́нт", "gl": "students"},
       {"zh": " "},
-      {"zh": "она́", "py": "она́", "gl": "it"},
+      {"zh": "спроси́ли", "py": "спроси́ть", "gl": "asked"},
+      {"zh": ": «"},
+      {"zh": "Вы", "py": "вы", "gl": "you"},
       {"zh": " "},
-      {"zh": "даёт", "py": "дава́ть", "gl": "gives"},
+      {"zh": "бу́дете", "py": "быть", "gl": "will be"},
       {"zh": " "},
-      {"zh": "праздни́чное", "py": "праздни́чный", "gl": "festive"},
+      {"zh": "у", "py": "у", "gl": "with"},
       {"zh": " "},
-      {"zh": "настрое́ние", "py": "настрое́ние", "gl": "mood"},
-      {"zh": "."}
-     ]
+      {"zh": "нас", "py": "мы", "gl": "us (gen.)"},
+      {"zh": " "},
+      {"zh": "сно́ва", "py": "сно́ва", "gl": "again"},
+      {"zh": "?»"}
+     ],
+     "start": 194.42,
+     "end": 197.59
     },
     {
-     "id": "s064",
-     "zh": "В Пеки́не сего́дня то́же Рожде́ство, и Сти́вен улыба́ется.",
-     "en": "It's Christmas in Beijing today too, and Steven smiles.",
+     "id": "s057",
+     "zh": "Сти́вен че́стно хо́чет но́вых студе́нтов.",
+     "en": "Honestly, Steven wants new students.",
      "segments": [
-      {"zh": "В", "py": "в", "gl": "in"},
-      {"zh": " "},
-      {"zh": "Пеки́не", "py": "Пеки́н", "gl": "Beijing (prep.)"},
-      {"zh": " "},
-      {"zh": "сего́дня", "py": "сего́дня", "gl": "today"},
-      {"zh": " "},
-      {"zh": "то́же", "py": "то́же", "gl": "also"},
-      {"zh": " "},
-      {"zh": "Рожде́ство", "py": "Рождество́", "gl": "Christmas"},
-      {"zh": ", "},
-      {"zh": "и", "py": "и", "gl": "and"},
-      {"zh": " "},
       {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
       {"zh": " "},
-      {"zh": "улыба́ется", "py": "улыба́ться", "gl": "smiles"},
+      {"zh": "че́стно", "py": "че́стно", "gl": "honestly"},
+      {"zh": " "},
+      {"zh": "хо́чет", "py": "хоте́ть", "gl": "wants"},
+      {"zh": " "},
+      {"zh": "но́вых", "py": "но́вый", "gl": "new (gen. pl.)"},
+      {"zh": " "},
+      {"zh": "студе́нтов", "py": "студе́нт", "gl": "students (gen. pl.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 197.72,
+     "end": 200.27
     }
    ]
   },
   {
    "id": "p17",
-   "type": "heading",
+   "type": "para",
    "sentences": [
     {
-     "id": "s065",
-     "zh": "Ку́ча ста́рых книг",
-     "en": "A pile of old books",
+     "id": "s058",
+     "zh": "Э́то бы́ло одно́ из лу́чших полугоди́й.",
+     "en": "It was one of the best semesters.",
      "segments": [
-      {"zh": "Ку́ча", "py": "ку́ча", "gl": "pile, heap"},
+      {"zh": "Э́то", "py": "э́то", "gl": "it"},
       {"zh": " "},
-      {"zh": "ста́рых", "py": "ста́рый", "gl": "old (gen. pl.)"},
+      {"zh": "бы́ло", "py": "быть", "gl": "was"},
       {"zh": " "},
-      {"zh": "книг", "py": "кни́га", "gl": "of books (gen. pl.)"}
-     ]
+      {"zh": "одно́", "py": "оди́н", "gl": "one"},
+      {"zh": " "},
+      {"zh": "из", "py": "из", "gl": "of"},
+      {"zh": " "},
+      {"zh": "лу́чших", "py": "лу́чший", "gl": "best"},
+      {"zh": " "},
+      {"zh": "полугоди́й", "py": "полугоди́е", "gl": "semesters (gen. pl.)"},
+      {"zh": "."}
+     ],
+     "start": 200.32,
+     "end": 202.73
+    },
+    {
+     "id": "s059",
+     "zh": "В кла́ссе бы́ло не бо́лее 17 студе́нтов, а не 40.",
+     "en": "There were no more than 17 students in the class, not 40.",
+     "segments": [
+      {"zh": "В", "py": "в", "gl": "in"},
+      {"zh": " "},
+      {"zh": "кла́ссе", "py": "класс", "gl": "class (prep.)"},
+      {"zh": " "},
+      {"zh": "бы́ло", "py": "быть", "gl": "were"},
+      {"zh": " "},
+      {"zh": "не", "py": "не", "gl": "not"},
+      {"zh": " "},
+      {"zh": "бо́лее", "py": "бо́лее", "gl": "more than"},
+      {"zh": " "},
+      {"zh": "17", "py": "17"},
+      {"zh": " "},
+      {"zh": "студе́нтов", "py": "студе́нт", "gl": "students (gen. pl.)"},
+      {"zh": ", "},
+      {"zh": "а", "py": "а", "gl": "and"},
+      {"zh": " "},
+      {"zh": "не", "py": "не", "gl": "not"},
+      {"zh": " "},
+      {"zh": "40", "py": "40"},
+      {"zh": "."}
+     ],
+     "start": 202.86,
+     "end": 206.73
+    },
+    {
+     "id": "s060",
+     "zh": "Но есть опа́сность.",
+     "en": "But there is a danger.",
+     "segments": [
+      {"zh": "Но", "py": "но", "gl": "but"},
+      {"zh": " "},
+      {"zh": "есть", "py": "есть", "gl": "there is"},
+      {"zh": " "},
+      {"zh": "опа́сность", "py": "опа́сность", "gl": "danger"},
+      {"zh": "."}
+     ],
+     "start": 206.86,
+     "end": 208.81
+    },
+    {
+     "id": "s061",
+     "zh": "Университе́т мо́жет поду́мать: «У него́ хорошо́ идёт с 17. Дади́м ему́ 34!»",
+     "en": "The university might think: \"He's doing well with 17. Let's give him 34!\"",
+     "segments": [
+      {"zh": "Университе́т", "py": "университе́т", "gl": "university"},
+      {"zh": " "},
+      {"zh": "мо́жет", "py": "мочь", "gl": "may"},
+      {"zh": " "},
+      {"zh": "поду́мать", "py": "поду́мать", "gl": "think"},
+      {"zh": ": «"},
+      {"zh": "У", "py": "у", "gl": "(he has)"},
+      {"zh": " "},
+      {"zh": "него́", "py": "он", "gl": "him (gen.)"},
+      {"zh": " "},
+      {"zh": "хорошо́", "py": "хорошо́", "gl": "well"},
+      {"zh": " "},
+      {"zh": "идёт", "py": "идти́", "gl": "goes"},
+      {"zh": " "},
+      {"zh": "с", "py": "с", "gl": "with"},
+      {"zh": " "},
+      {"zh": "17", "py": "17"},
+      {"zh": ". "},
+      {"zh": "Дади́м", "py": "дать", "gl": "let's give"},
+      {"zh": " "},
+      {"zh": "ему́", "py": "он", "gl": "him (dat.)"},
+      {"zh": " "},
+      {"zh": "34", "py": "34"},
+      {"zh": "!»"}
+     ],
+     "start": 209.12,
+     "end": 214.89
+    },
+    {
+     "id": "s062",
+     "zh": "Ещё помогло́, что э́то пе́рвый курс.",
+     "en": "It also helped that this is a first-year class.",
+     "segments": [
+      {"zh": "Ещё", "py": "ещё", "gl": "also"},
+      {"zh": " "},
+      {"zh": "помогло́", "py": "помо́чь", "gl": "helped"},
+      {"zh": ", "},
+      {"zh": "что", "py": "что", "gl": "that"},
+      {"zh": " "},
+      {"zh": "э́то", "py": "э́то", "gl": "this"},
+      {"zh": " "},
+      {"zh": "пе́рвый", "py": "пе́рвый", "gl": "first"},
+      {"zh": " "},
+      {"zh": "курс", "py": "курс", "gl": "year (of study)"},
+      {"zh": "."}
+     ],
+     "start": 215.28,
+     "end": 217.78
+    },
+    {
+     "id": "s063",
+     "zh": "У них пока́ «медо́вый ме́сяц».",
+     "en": "For now they are in their \"honeymoon\".",
+     "segments": [
+      {"zh": "У", "py": "у", "gl": "(they have)"},
+      {"zh": " "},
+      {"zh": "них", "py": "они́", "gl": "them (gen.)"},
+      {"zh": " "},
+      {"zh": "пока́", "py": "пока́", "gl": "for now"},
+      {"zh": " «"},
+      {"zh": "медо́вый", "py": "медо́вый", "gl": "honey"},
+      {"zh": " "},
+      {"zh": "ме́сяц", "py": "ме́сяц", "gl": "month"},
+      {"zh": "»."}
+     ],
+     "start": 217.78,
+     "end": 220.05
+    },
+    {
+     "id": "s064",
+     "zh": "Подожди́те три-четы́ре неде́ли, пока́ придут их оце́нки.",
+     "en": "Wait three or four weeks, until their grades come in.",
+     "segments": [
+      {"zh": "Подожди́те", "py": "подожда́ть", "gl": "wait"},
+      {"zh": " "},
+      {"zh": "три-четы́ре", "py": "три-четы́ре", "gl": "three or four"},
+      {"zh": " "},
+      {"zh": "неде́ли", "py": "неде́ля", "gl": "weeks"},
+      {"zh": ", "},
+      {"zh": "пока́", "py": "пока́", "gl": "until"},
+      {"zh": " "},
+      {"zh": "придут", "py": "прийти́", "gl": "come in"},
+      {"zh": " "},
+      {"zh": "их", "py": "их", "gl": "their"},
+      {"zh": " "},
+      {"zh": "оце́нки", "py": "оце́нка", "gl": "grades"},
+      {"zh": "."}
+     ],
+     "start": 220.08,
+     "end": 223.79
     }
    ]
   },
   {
    "id": "p18",
-   "type": "para",
+   "type": "heading",
    "sentences": [
     {
-     "id": "s066",
-     "zh": "Бо́льшая часть вы́пуска — про кни́ги.",
-     "en": "Most of the episode is about books.",
+     "id": "s065",
+     "zh": "Ёлки убира́ют",
+     "en": "Christmas trees are being taken down",
      "segments": [
-      {"zh": "Бо́льшая", "py": "бо́льший", "gl": "greater (most)"},
+      {"zh": "Ёлки", "py": "ёлка", "gl": "Christmas trees"},
       {"zh": " "},
-      {"zh": "часть", "py": "часть", "gl": "part"},
-      {"zh": " "},
-      {"zh": "вы́пуска", "py": "вы́пуск", "gl": "of the episode (gen.)"},
-      {"zh": " — "},
-      {"zh": "про", "py": "про", "gl": "about"},
-      {"zh": " "},
-      {"zh": "кни́ги", "py": "кни́га", "gl": "books"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s067",
-     "zh": "У Сти́вена их це́лая стопа́.",
-     "en": "Steven has a whole stack of them.",
-     "segments": [
-      {"zh": "У", "py": "у", "gl": "at (has)"},
-      {"zh": " "},
-      {"zh": "Сти́вена", "py": "Сти́вен", "gl": "Steven (gen.)"},
-      {"zh": " "},
-      {"zh": "их", "py": "они́", "gl": "them"},
-      {"zh": " "},
-      {"zh": "це́лая", "py": "це́лый", "gl": "whole"},
-      {"zh": " "},
-      {"zh": "стопа́", "py": "стопа́", "gl": "stack"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s068",
-     "zh": "Там есть церко́вные пе́сни.",
-     "en": "There are church songs.",
-     "segments": [
-      {"zh": "Там", "py": "там", "gl": "there"},
-      {"zh": " "},
-      {"zh": "есть", "py": "есть", "gl": "there is/are"},
-      {"zh": " "},
-      {"zh": "церко́вные", "py": "церко́вный", "gl": "church"},
-      {"zh": " "},
-      {"zh": "пе́сни", "py": "пе́сня", "gl": "songs"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s069",
-     "zh": "Там есть сбо́рники коля́док.",
-     "en": "There are collections of carols.",
-     "segments": [
-      {"zh": "Там", "py": "там", "gl": "there"},
-      {"zh": " "},
-      {"zh": "есть", "py": "есть", "gl": "there are"},
-      {"zh": " "},
-      {"zh": "сбо́рники", "py": "сбо́рник", "gl": "collections"},
-      {"zh": " "},
-      {"zh": "коля́док", "py": "коля́дка", "gl": "of carols (gen. pl.)"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s070",
-     "zh": "Сбо́рник — э́то кни́га, где собра́ны мно́гие пе́сни.",
-     "en": "A collection is a book where many songs are gathered.",
-     "segments": [
-      {"zh": "Сбо́рник", "py": "сбо́рник", "gl": "collection"},
-      {"zh": " — "},
-      {"zh": "э́то", "py": "э́то", "gl": "is (this is)"},
-      {"zh": " "},
-      {"zh": "кни́га", "py": "кни́га", "gl": "book"},
-      {"zh": ", "},
-      {"zh": "где", "py": "где", "gl": "where"},
-      {"zh": " "},
-      {"zh": "собра́ны", "py": "собра́ть", "gl": "are gathered"},
-      {"zh": " "},
-      {"zh": "мно́гие", "py": "мно́гие", "gl": "many"},
-      {"zh": " "},
-      {"zh": "пе́сни", "py": "пе́сня", "gl": "songs"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s071",
-     "zh": "А ещё там есть кни́га «Яросла́вна».",
-     "en": "And there's also a book called \"Yaroslavna\".",
-     "segments": [
-      {"zh": "А", "py": "а", "gl": "and"},
-      {"zh": " "},
-      {"zh": "ещё", "py": "ещё", "gl": "also"},
-      {"zh": " "},
-      {"zh": "там", "py": "там", "gl": "there"},
-      {"zh": " "},
-      {"zh": "есть", "py": "есть", "gl": "there is"},
-      {"zh": " "},
-      {"zh": "кни́га", "py": "кни́га", "gl": "book"},
-      {"zh": " «"},
-      {"zh": "Яросла́вна", "py": "Яросла́вна", "gl": "Yaroslavna (title)"},
-      {"zh": "»."}
-     ]
+      {"zh": "убира́ют", "py": "убира́ть", "gl": "they remove, take down"}
+     ],
+     "start": 224.68,
+     "end": 226.86
     }
    ]
   },
@@ -1402,236 +1458,724 @@
    "type": "para",
    "sentences": [
     {
+     "id": "s066",
+     "zh": "Вчера́ Сти́вен расска́зывал про ирла́ндский паб Paddy O'Shea's ря́дом с кана́дским посо́льством.",
+     "en": "Yesterday Steven talked about the Irish pub Paddy O'Shea's next to the Canadian embassy.",
+     "segments": [
+      {"zh": "Вчера́", "py": "вчера́", "gl": "yesterday"},
+      {"zh": " "},
+      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
+      {"zh": " "},
+      {"zh": "расска́зывал", "py": "расска́зывать", "gl": "talked, told (past)"},
+      {"zh": " "},
+      {"zh": "про", "py": "про", "gl": "about"},
+      {"zh": " "},
+      {"zh": "ирла́ндский", "py": "ирла́ндский", "gl": "Irish"},
+      {"zh": " "},
+      {"zh": "паб", "py": "паб", "gl": "pub"},
+      {"zh": " "},
+      {"zh": "Paddy", "py": "Paddy", "gl": "part of the pub name"},
+      {"zh": " "},
+      {"zh": "O'Shea's", "py": "O'Shea's", "gl": "part of the pub name"},
+      {"zh": " "},
+      {"zh": "ря́дом", "py": "ря́дом", "gl": "next to"},
+      {"zh": " "},
+      {"zh": "с", "py": "с", "gl": "with (next to)"},
+      {"zh": " "},
+      {"zh": "кана́дским", "py": "кана́дский", "gl": "Canadian (instr.)"},
+      {"zh": " "},
+      {"zh": "посо́льством", "py": "посо́льство", "gl": "embassy (instr.)"},
+      {"zh": "."}
+     ],
+     "start": 226.86,
+     "end": 233.07
+    },
+    {
+     "id": "s067",
+     "zh": "Там поли́ция унесла́ ёлку.",
+     "en": "The police took the tree away there.",
+     "segments": [
+      {"zh": "Там", "py": "там", "gl": "there"},
+      {"zh": " "},
+      {"zh": "поли́ция", "py": "поли́ция", "gl": "police"},
+      {"zh": " "},
+      {"zh": "унесла́", "py": "унести́", "gl": "took away (past)"},
+      {"zh": " "},
+      {"zh": "ёлку", "py": "ёлка", "gl": "Christmas tree (acc.)"},
+      {"zh": "."}
+     ],
+     "start": 233.18,
+     "end": 235.55
+    },
+    {
+     "id": "s068",
+     "zh": "Её да́же не называ́ли рожде́ственской.",
+     "en": "It wasn't even called a Christmas tree.",
+     "segments": [
+      {"zh": "Её", "py": "она́", "gl": "it, her (acc.)"},
+      {"zh": " "},
+      {"zh": "да́же", "py": "да́же", "gl": "even"},
+      {"zh": " "},
+      {"zh": "не", "py": "не", "gl": "not"},
+      {"zh": " "},
+      {"zh": "называ́ли", "py": "называ́ть", "gl": "called (past)"},
+      {"zh": " "},
+      {"zh": "рожде́ственской", "py": "рожде́ственский", "gl": "Christmas (instr.)"},
+      {"zh": "."}
+     ],
+     "start": 235.68,
+     "end": 238.25
+    },
+    {
+     "id": "s069",
+     "zh": "Её называ́ли «звёздное дерево жела́ний».",
+     "en": "It was called the \"starry wishing tree\".",
+     "segments": [
+      {"zh": "Её", "py": "она́", "gl": "it, her (acc.)"},
+      {"zh": " "},
+      {"zh": "называ́ли", "py": "называ́ть", "gl": "called (past)"},
+      {"zh": " «"},
+      {"zh": "звёздное", "py": "звёздный", "gl": "starry"},
+      {"zh": " "},
+      {"zh": "дерево", "py": "де́рево", "gl": "tree"},
+      {"zh": " "},
+      {"zh": "жела́ний", "py": "жела́ние", "gl": "of wishes (gen. pl.)"},
+      {"zh": "»."}
+     ],
+     "start": 238.3,
+     "end": 241.28
+    },
+    {
+     "id": "s070",
+     "zh": "В го́роде Чунцин убра́ли огро́мную хруста́льную ёлку в торго́вом це́нтре.",
+     "en": "In the city of Chongqing, a huge crystal Christmas tree was removed from a shopping mall.",
+     "segments": [
+      {"zh": "В", "py": "в", "gl": "in"},
+      {"zh": " "},
+      {"zh": "го́роде", "py": "го́род", "gl": "city (prep.)"},
+      {"zh": " "},
+      {"zh": "Чунцин", "py": "Чунцин", "gl": "Chongqing"},
+      {"zh": " "},
+      {"zh": "убра́ли", "py": "убра́ть", "gl": "removed (past)"},
+      {"zh": " "},
+      {"zh": "огро́мную", "py": "огро́мный", "gl": "huge"},
+      {"zh": " "},
+      {"zh": "хруста́льную", "py": "хруста́льный", "gl": "crystal"},
+      {"zh": " "},
+      {"zh": "ёлку", "py": "ёлка", "gl": "Christmas tree (acc.)"},
+      {"zh": " "},
+      {"zh": "в", "py": "в", "gl": "in"},
+      {"zh": " "},
+      {"zh": "торго́вом", "py": "торго́вый", "gl": "shopping"},
+      {"zh": " "},
+      {"zh": "це́нтре", "py": "центр", "gl": "center, mall (prep.)"},
+      {"zh": "."}
+     ],
+     "start": 241.28,
+     "end": 247.53
+    },
+    {
+     "id": "s071",
+     "zh": "Магази́н сказа́л: «Из-за безопа́сности».",
+     "en": "The store said: \"For safety reasons.\"",
+     "segments": [
+      {"zh": "Магази́н", "py": "магази́н", "gl": "store"},
+      {"zh": " "},
+      {"zh": "сказа́л", "py": "сказа́ть", "gl": "said"},
+      {"zh": ": «"},
+      {"zh": "Из-за", "py": "из-за", "gl": "because of"},
+      {"zh": " "},
+      {"zh": "безопа́сности", "py": "безопа́сность", "gl": "safety (gen.)"},
+      {"zh": "»."}
+     ],
+     "start": 247.76,
+     "end": 250.83
+    },
+    {
      "id": "s072",
-     "zh": "Сти́вен листа́ет страни́цы.",
-     "en": "Steven leafs through the pages.",
+     "zh": "Сти́вен шу́тит: что опа́снее — ёлка или запертые на ключ запасные выходы?",
+     "en": "Steven jokes: what is more dangerous — a Christmas tree or locked emergency exits?",
      "segments": [
       {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
       {"zh": " "},
-      {"zh": "листа́ет", "py": "листа́ть", "gl": "leafs through"},
+      {"zh": "шу́тит", "py": "шути́ть", "gl": "jokes"},
+      {"zh": ": "},
+      {"zh": "что", "py": "что", "gl": "what"},
       {"zh": " "},
-      {"zh": "страни́цы", "py": "страни́ца", "gl": "pages"},
-      {"zh": "."}
-     ]
+      {"zh": "опа́снее", "py": "опа́сный", "gl": "more dangerous"},
+      {"zh": " — "},
+      {"zh": "ёлка", "py": "ёлка", "gl": "Christmas tree"},
+      {"zh": " "},
+      {"zh": "или", "py": "и́ли", "gl": "or"},
+      {"zh": " "},
+      {"zh": "запертые", "py": "за́пертый", "gl": "locked"},
+      {"zh": " "},
+      {"zh": "на", "py": "на", "gl": "on, with"},
+      {"zh": " "},
+      {"zh": "ключ", "py": "ключ", "gl": "key"},
+      {"zh": " "},
+      {"zh": "запасные", "py": "запасно́й", "gl": "emergency, spare"},
+      {"zh": " "},
+      {"zh": "выходы", "py": "вы́ход", "gl": "exits"},
+      {"zh": "?"}
+     ],
+     "start": 251.26,
+     "end": 257.43
     },
     {
      "id": "s073",
-     "zh": "Иногда́ он удивля́ется: «Ого́. Ну, ла́дно».",
-     "en": "Sometimes he's surprised: \"Whoa. Well, okay.\"",
+     "zh": "В э́том году́ запрети́ли и Хэллоуин.",
+     "en": "This year Halloween was banned too.",
      "segments": [
-      {"zh": "Иногда́", "py": "иногда́", "gl": "sometimes"},
+      {"zh": "В", "py": "в", "gl": "in"},
+      {"zh": " "},
+      {"zh": "э́том", "py": "э́тот", "gl": "this"},
+      {"zh": " "},
+      {"zh": "году́", "py": "год", "gl": "year (prep.)"},
+      {"zh": " "},
+      {"zh": "запрети́ли", "py": "запрети́ть", "gl": "banned (past)"},
+      {"zh": " "},
+      {"zh": "и", "py": "и", "gl": "also, too"},
+      {"zh": " "},
+      {"zh": "Хэллоуин", "py": "Хэллоуи́н", "gl": "Halloween"},
+      {"zh": "."}
+     ],
+     "start": 257.46,
+     "end": 260.27
+    },
+    {
+     "id": "s074",
+     "zh": "С э́тим он ещё мо́жет согласи́ться.",
+     "en": "He can still agree with that.",
+     "segments": [
+      {"zh": "С", "py": "с", "gl": "with"},
+      {"zh": " "},
+      {"zh": "э́тим", "py": "э́то", "gl": "this, that (instr.)"},
       {"zh": " "},
       {"zh": "он", "py": "он", "gl": "he"},
       {"zh": " "},
-      {"zh": "удивля́ется", "py": "удивля́ться", "gl": "is surprised"},
-      {"zh": ": «"},
-      {"zh": "Ого́", "py": "ого́", "gl": "whoa"},
-      {"zh": ". "},
-      {"zh": "Ну", "py": "ну", "gl": "well"},
-      {"zh": ", "},
-      {"zh": "ла́дно", "py": "ла́дно", "gl": "okay"},
-      {"zh": "»."}
+      {"zh": "ещё", "py": "ещё", "gl": "still"},
+      {"zh": " "},
+      {"zh": "мо́жет", "py": "мочь", "gl": "can"},
+      {"zh": " "},
+      {"zh": "согласи́ться", "py": "согласи́ться", "gl": "to agree"},
+      {"zh": "."}
+     ],
+     "start": 260.42,
+     "end": 262.69
+    },
+    {
+     "id": "s075",
+     "zh": "Но Рождество́ — не то же са́мое.",
+     "en": "But Christmas is not the same thing.",
+     "segments": [
+      {"zh": "Но", "py": "но", "gl": "but"},
+      {"zh": " "},
+      {"zh": "Рождество́", "py": "Рождество́", "gl": "Christmas"},
+      {"zh": " — "},
+      {"zh": "не", "py": "не", "gl": "not"},
+      {"zh": " "},
+      {"zh": "то", "py": "тот", "gl": "the (same)"},
+      {"zh": " "},
+      {"zh": "же", "py": "же", "gl": "(emphatic) same"},
+      {"zh": " "},
+      {"zh": "са́мое", "py": "са́мый", "gl": "same"},
+      {"zh": "."}
      ]
     }
    ]
   },
   {
    "id": "p20",
-   "type": "para",
+   "type": "heading",
    "sentences": [
     {
-     "id": "s074",
-     "zh": "В одной кни́ге есть ра́здел «Наро́дные пе́сни».",
-     "en": "One book has a section called \"Folk Songs\".",
-     "segments": [
-      {"zh": "В", "py": "в", "gl": "in"},
-      {"zh": " "},
-      {"zh": "одной", "py": "оди́н", "gl": "one"},
-      {"zh": " "},
-      {"zh": "кни́ге", "py": "кни́га", "gl": "book (prep.)"},
-      {"zh": " "},
-      {"zh": "есть", "py": "есть", "gl": "there is"},
-      {"zh": " "},
-      {"zh": "ра́здел", "py": "ра́здел", "gl": "section"},
-      {"zh": " «"},
-      {"zh": "Наро́дные", "py": "наро́дный", "gl": "folk"},
-      {"zh": " "},
-      {"zh": "пе́сни", "py": "пе́сня", "gl": "songs"},
-      {"zh": "»."}
-     ]
-    },
-    {
-     "id": "s075",
-     "zh": "Сти́вен и́щет одну́ осо́бую кни́гу.",
-     "en": "Steven is looking for one particular book.",
-     "segments": [
-      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
-      {"zh": " "},
-      {"zh": "и́щет", "py": "иска́ть", "gl": "is looking for"},
-      {"zh": " "},
-      {"zh": "одну́", "py": "оди́н", "gl": "one"},
-      {"zh": " "},
-      {"zh": "осо́бую", "py": "осо́бый", "gl": "particular"},
-      {"zh": " "},
-      {"zh": "кни́гу", "py": "кни́га", "gl": "book (acc.)"},
-      {"zh": "."}
-     ]
-    },
-    {
      "id": "s076",
-     "zh": "Он говори́т вслух, что ви́дит:",
-     "en": "He says out loud what he sees:",
+     "zh": "Тре́вога о бу́дущем го́де",
+     "en": "Worry about next year",
      "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
+      {"zh": "Тре́вога", "py": "трево́га", "gl": "worry"},
       {"zh": " "},
-      {"zh": "говори́т", "py": "говори́ть", "gl": "says"},
+      {"zh": "о", "py": "о", "gl": "about"},
       {"zh": " "},
-      {"zh": "вслух", "py": "вслух", "gl": "out loud"},
-      {"zh": ", "},
-      {"zh": "что", "py": "что", "gl": "what"},
+      {"zh": "бу́дущем", "py": "бу́дущий", "gl": "next (prep.)"},
       {"zh": " "},
-      {"zh": "ви́дит", "py": "ви́деть", "gl": "sees"},
-      {"zh": ":"}
-     ]
+      {"zh": "го́де", "py": "год", "gl": "year (prep.)"}
+     ],
+     "start": 263.4,
+     "end": 265.74
     }
    ]
   },
   {
    "id": "p21",
-   "type": "item",
+   "type": "para",
    "sentences": [
     {
      "id": "s077",
-     "zh": "«Нет».",
-     "en": "\"No.\"",
+     "zh": "Сти́вен сказа́л колле́гам: «Я беспоко́юсь о бу́дущем го́де».",
+     "en": "Steven told his colleagues: \"I'm worried about next year.\"",
      "segments": [
-      {"zh": "«"},
-      {"zh": "Нет", "py": "нет", "gl": "no"},
+      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
+      {"zh": " "},
+      {"zh": "сказа́л", "py": "сказа́ть", "gl": "said"},
+      {"zh": " "},
+      {"zh": "колле́гам", "py": "колле́га", "gl": "to colleagues (dat.)"},
+      {"zh": ": «"},
+      {"zh": "Я", "py": "я", "gl": "I"},
+      {"zh": " "},
+      {"zh": "беспоко́юсь", "py": "беспоко́иться", "gl": "am worried"},
+      {"zh": " "},
+      {"zh": "о", "py": "о", "gl": "about"},
+      {"zh": " "},
+      {"zh": "бу́дущем", "py": "бу́дущий", "gl": "next (prep.)"},
+      {"zh": " "},
+      {"zh": "го́де", "py": "год", "gl": "year (prep.)"},
       {"zh": "»."}
-     ]
+     ],
+     "start": 265.74,
+     "end": 270.39
+    },
+    {
+     "id": "s078",
+     "zh": "Они поду́мали, что он говори́т об Аме́рике.",
+     "en": "They thought he was talking about America.",
+     "segments": [
+      {"zh": "Они", "py": "они́", "gl": "they"},
+      {"zh": " "},
+      {"zh": "поду́мали", "py": "поду́мать", "gl": "thought"},
+      {"zh": ", "},
+      {"zh": "что", "py": "что", "gl": "that"},
+      {"zh": " "},
+      {"zh": "он", "py": "он", "gl": "he"},
+      {"zh": " "},
+      {"zh": "говори́т", "py": "говори́ть", "gl": "is talking"},
+      {"zh": " "},
+      {"zh": "об", "py": "об", "gl": "about"},
+      {"zh": " "},
+      {"zh": "Аме́рике", "py": "Аме́рика", "gl": "America (prep.)"},
+      {"zh": "."}
+     ],
+     "start": 270.6,
+     "end": 273.42
+    },
+    {
+     "id": "s079",
+     "zh": "Нет!",
+     "en": "No!",
+     "segments": [
+      {"zh": "Нет", "py": "нет", "gl": "no"},
+      {"zh": "!"}
+     ],
+     "start": 273.42,
+     "end": 274.33
+    },
+    {
+     "id": "s080",
+     "zh": "Он говори́л о Кита́е, о 2027 го́де.",
+     "en": "He was talking about China, about 2027.",
+     "segments": [
+      {"zh": "Он", "py": "он", "gl": "he"},
+      {"zh": " "},
+      {"zh": "говори́л", "py": "говори́ть", "gl": "was talking"},
+      {"zh": " "},
+      {"zh": "о", "py": "о", "gl": "about"},
+      {"zh": " "},
+      {"zh": "Кита́е", "py": "Кита́й", "gl": "China (prep.)"},
+      {"zh": ", "},
+      {"zh": "о", "py": "о", "gl": "about"},
+      {"zh": " "},
+      {"zh": "2027", "py": "2027"},
+      {"zh": " "},
+      {"zh": "го́де", "py": "год", "gl": "year (prep.)"},
+      {"zh": "."}
+     ],
+     "start": 274.34,
+     "end": 278.17
+    },
+    {
+     "id": "s081",
+     "zh": "Здесь об э́том никто́ не говори́т.",
+     "en": "Nobody here talks about it.",
+     "segments": [
+      {"zh": "Здесь", "py": "здесь", "gl": "here"},
+      {"zh": " "},
+      {"zh": "об", "py": "об", "gl": "about"},
+      {"zh": " "},
+      {"zh": "э́том", "py": "э́то", "gl": "this (prep.)"},
+      {"zh": " "},
+      {"zh": "никто́", "py": "никто́", "gl": "nobody"},
+      {"zh": " "},
+      {"zh": "не", "py": "не", "gl": "not"},
+      {"zh": " "},
+      {"zh": "говори́т", "py": "говори́ть", "gl": "talks"},
+      {"zh": "."}
+     ],
+     "start": 278.24,
+     "end": 280.49
+    },
+    {
+     "id": "s082",
+     "zh": "В про́шлый раз газе́ты писа́ли: хорошо́, е́сли руководи́тель оста́нется до́льше.",
+     "en": "Last time the newspapers wrote: it's good if the leader stays longer.",
+     "segments": [
+      {"zh": "В", "py": "в", "gl": "(at)"},
+      {"zh": " "},
+      {"zh": "про́шлый", "py": "про́шлый", "gl": "last"},
+      {"zh": " "},
+      {"zh": "раз", "py": "раз", "gl": "time"},
+      {"zh": " "},
+      {"zh": "газе́ты", "py": "газе́та", "gl": "newspapers"},
+      {"zh": " "},
+      {"zh": "писа́ли", "py": "писа́ть", "gl": "wrote"},
+      {"zh": ": "},
+      {"zh": "хорошо́", "py": "хорошо́", "gl": "good"},
+      {"zh": ", "},
+      {"zh": "е́сли", "py": "е́сли", "gl": "if"},
+      {"zh": " "},
+      {"zh": "руководи́тель", "py": "руководи́тель", "gl": "leader"},
+      {"zh": " "},
+      {"zh": "оста́нется", "py": "оста́ться", "gl": "stays (fut.)"},
+      {"zh": " "},
+      {"zh": "до́льше", "py": "до́льше", "gl": "longer"},
+      {"zh": "."}
+     ],
+     "start": 280.68,
+     "end": 286.16
+    },
+    {
+     "id": "s083",
+     "zh": "Пото́м пра́вила измени́ли.",
+     "en": "Then the rules were changed.",
+     "segments": [
+      {"zh": "Пото́м", "py": "пото́м", "gl": "then"},
+      {"zh": " "},
+      {"zh": "пра́вила", "py": "пра́вило", "gl": "rules"},
+      {"zh": " "},
+      {"zh": "измени́ли", "py": "измени́ть", "gl": "changed"},
+      {"zh": "."}
+     ],
+     "start": 286.16,
+     "end": 288.03
+    },
+    {
+     "id": "s084",
+     "zh": "Сти́вен не говори́т, что что-то слу́чится.",
+     "en": "Steven isn't saying that something will happen.",
+     "segments": [
+      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
+      {"zh": " "},
+      {"zh": "не", "py": "не", "gl": "not"},
+      {"zh": " "},
+      {"zh": "говори́т", "py": "говори́ть", "gl": "says"},
+      {"zh": ", "},
+      {"zh": "что", "py": "что", "gl": "that"},
+      {"zh": " "},
+      {"zh": "что-то", "py": "что́-то", "gl": "something"},
+      {"zh": " "},
+      {"zh": "слу́чится", "py": "случи́ться", "gl": "will happen"},
+      {"zh": "."}
+     ],
+     "start": 288.32,
+     "end": 290.93
+    },
+    {
+     "id": "s085",
+     "zh": "Но он ду́мает: «А где я бу́ду, е́сли слу́чится?»",
+     "en": "But he thinks: \"And where will I be if it happens?\"",
+     "segments": [
+      {"zh": "Но", "py": "но", "gl": "but"},
+      {"zh": " "},
+      {"zh": "он", "py": "он", "gl": "he"},
+      {"zh": " "},
+      {"zh": "ду́мает", "py": "ду́мать", "gl": "thinks"},
+      {"zh": ": «"},
+      {"zh": "А", "py": "а", "gl": "and"},
+      {"zh": " "},
+      {"zh": "где", "py": "где", "gl": "where"},
+      {"zh": " "},
+      {"zh": "я", "py": "я", "gl": "I"},
+      {"zh": " "},
+      {"zh": "бу́ду", "py": "быть", "gl": "will be"},
+      {"zh": ", "},
+      {"zh": "е́сли", "py": "е́сли", "gl": "if"},
+      {"zh": " "},
+      {"zh": "слу́чится", "py": "случи́ться", "gl": "it happens"},
+      {"zh": "?»"}
+     ],
+     "start": 290.96,
+     "end": 294.41
+    },
+    {
+     "id": "s086",
+     "zh": "Ёлки — не знак беды́.",
+     "en": "Christmas trees aren't a sign of disaster.",
+     "segments": [
+      {"zh": "Ёлки", "py": "ёлка", "gl": "Christmas trees"},
+      {"zh": " — "},
+      {"zh": "не", "py": "не", "gl": "not"},
+      {"zh": " "},
+      {"zh": "знак", "py": "знак", "gl": "sign"},
+      {"zh": " "},
+      {"zh": "беды́", "py": "беда́", "gl": "of disaster (gen.)"},
+      {"zh": "."}
+     ],
+     "start": 295.02,
+     "end": 296.8
+    },
+    {
+     "id": "s087",
+     "zh": "Но э́то трево́жный знак.",
+     "en": "But it is a worrying sign.",
+     "segments": [
+      {"zh": "Но", "py": "но", "gl": "but"},
+      {"zh": " "},
+      {"zh": "э́то", "py": "э́то", "gl": "it, this"},
+      {"zh": " "},
+      {"zh": "трево́жный", "py": "трево́жный", "gl": "worrying"},
+      {"zh": " "},
+      {"zh": "знак", "py": "знак", "gl": "sign"},
+      {"zh": "."}
+     ],
+     "start": 296.8,
+     "end": 298.75
+    },
+    {
+     "id": "s088",
+     "zh": "На́до быть гото́вым.",
+     "en": "You have to be prepared.",
+     "segments": [
+      {"zh": "На́до", "py": "на́до", "gl": "it's necessary"},
+      {"zh": " "},
+      {"zh": "быть", "py": "быть", "gl": "to be"},
+      {"zh": " "},
+      {"zh": "гото́вым", "py": "гото́вый", "gl": "prepared (instr.)"},
+      {"zh": "."}
+     ],
+     "start": 299.14,
+     "end": 300.53
     }
    ]
   },
   {
    "id": "p22",
-   "type": "item",
+   "type": "heading",
    "sentences": [
     {
-     "id": "s078",
-     "zh": "«Не́а, э́то не она́».",
-     "en": "\"Nope, that's not it.\"",
+     "id": "s089",
+     "zh": "Са́нта на экра́не",
+     "en": "Santa on the screen",
      "segments": [
-      {"zh": "«"},
-      {"zh": "Не́а", "py": "не́а", "gl": "nope"},
-      {"zh": ", "},
-      {"zh": "э́то", "py": "э́то", "gl": "that"},
+      {"zh": "Са́нта", "py": "Са́нта", "gl": "Santa"},
       {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "not"},
+      {"zh": "на", "py": "на", "gl": "on"},
       {"zh": " "},
-      {"zh": "она́", "py": "она́", "gl": "it (fem.)"},
-      {"zh": "»."}
-     ]
+      {"zh": "экра́не", "py": "экра́н", "gl": "screen (prep.)"}
+     ],
+     "start": 300.92,
+     "end": 302.72
     }
    ]
   },
   {
    "id": "p23",
-   "type": "item",
+   "type": "para",
    "sentences": [
     {
-     "id": "s079",
-     "zh": "«Э́то не та, кото́рая мне нужна́».",
-     "en": "\"This isn't the one I need.\"",
+     "id": "s090",
+     "zh": "Вчера́ Сти́вен прочита́л «Ночь пе́ред Рождество́м» и Евангелие от Луки́.",
+     "en": "Yesterday Steven read \"The Night Before Christmas\" and the Gospel of Luke.",
      "segments": [
-      {"zh": "«"},
-      {"zh": "Э́то", "py": "э́то", "gl": "this"},
+      {"zh": "Вчера́", "py": "вчера́", "gl": "yesterday"},
+      {"zh": " "},
+      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
+      {"zh": " "},
+      {"zh": "прочита́л", "py": "прочита́ть", "gl": "read (past)"},
+      {"zh": " «"},
+      {"zh": "Ночь", "py": "ночь", "gl": "night"},
+      {"zh": " "},
+      {"zh": "пе́ред", "py": "пе́ред", "gl": "before"},
+      {"zh": " "},
+      {"zh": "Рождество́м", "py": "Рождество́", "gl": "Christmas (instr.)"},
+      {"zh": "» "},
+      {"zh": "и", "py": "и", "gl": "and"},
+      {"zh": " "},
+      {"zh": "Евангелие", "py": "Ева́нгелие", "gl": "Gospel"},
+      {"zh": " "},
+      {"zh": "от", "py": "от", "gl": "of / according to"},
+      {"zh": " "},
+      {"zh": "Луки́", "py": "Лука́", "gl": "Luke (gen.)"},
+      {"zh": "."}
+     ],
+     "start": 302.72,
+     "end": 307.98
+    },
+    {
+     "id": "s091",
+     "zh": "Пото́м он откры́л noradsanta.org.",
+     "en": "Then he opened noradsanta.org.",
+     "segments": [
+      {"zh": "Пото́м", "py": "пото́м", "gl": "then"},
+      {"zh": " "},
+      {"zh": "он", "py": "он", "gl": "he"},
+      {"zh": " "},
+      {"zh": "откры́л", "py": "откры́ть", "gl": "opened"},
+      {"zh": " "},
+      {"zh": "noradsanta", "py": "noradsanta", "gl": "the NORAD Santa website"},
+      {"zh": "."},
+      {"zh": "org", "py": "org", "gl": "website domain .org"},
+      {"zh": "."}
+     ],
+     "start": 307.98,
+     "end": 311.39
+    },
+    {
+     "id": "s092",
+     "zh": "Там идёт обра́тный отсчёт до пяти́ часо́в.",
+     "en": "There's a countdown running there until five o'clock.",
+     "segments": [
+      {"zh": "Там", "py": "там", "gl": "there"},
+      {"zh": " "},
+      {"zh": "идёт", "py": "идти́", "gl": "is running"},
+      {"zh": " "},
+      {"zh": "обра́тный", "py": "обра́тный", "gl": "reverse"},
+      {"zh": " "},
+      {"zh": "отсчёт", "py": "отсчёт", "gl": "count (countdown)"},
+      {"zh": " "},
+      {"zh": "до", "py": "до", "gl": "until"},
+      {"zh": " "},
+      {"zh": "пяти́", "py": "пять", "gl": "five (gen.)"},
+      {"zh": " "},
+      {"zh": "часо́в", "py": "час", "gl": "o'clock (gen. pl.)"},
+      {"zh": "."}
+     ],
+     "start": 311.68,
+     "end": 314.47
+    },
+    {
+     "id": "s093",
+     "zh": "Отсчёт ко́нчился, и страни́ца замерла́.",
+     "en": "The countdown ended, and the page froze.",
+     "segments": [
+      {"zh": "Отсчёт", "py": "отсчёт", "gl": "countdown"},
+      {"zh": " "},
+      {"zh": "ко́нчился", "py": "ко́нчиться", "gl": "ended"},
+      {"zh": ", "},
+      {"zh": "и", "py": "и", "gl": "and"},
+      {"zh": " "},
+      {"zh": "страни́ца", "py": "страни́ца", "gl": "page"},
+      {"zh": " "},
+      {"zh": "замерла́", "py": "замере́ть", "gl": "froze"},
+      {"zh": "."}
+     ],
+     "start": 314.84,
+     "end": 317.67
+    },
+    {
+     "id": "s094",
+     "zh": "Оказа́лось: пе́ред вы́летом есть час, о кото́ром ничего́ не сказа́но.",
+     "en": "It turned out that before takeoff there's an hour nobody says anything about.",
+     "segments": [
+      {"zh": "Оказа́лось", "py": "оказа́ться", "gl": "it turned out"},
+      {"zh": ": "},
+      {"zh": "пе́ред", "py": "пе́ред", "gl": "before"},
+      {"zh": " "},
+      {"zh": "вы́летом", "py": "вы́лет", "gl": "takeoff (instr.)"},
+      {"zh": " "},
+      {"zh": "есть", "py": "есть", "gl": "there is"},
+      {"zh": " "},
+      {"zh": "час", "py": "час", "gl": "hour"},
+      {"zh": ", "},
+      {"zh": "о", "py": "о", "gl": "about"},
+      {"zh": " "},
+      {"zh": "кото́ром", "py": "кото́рый", "gl": "which (prep.)"},
+      {"zh": " "},
+      {"zh": "ничего́", "py": "ничто́", "gl": "nothing"},
       {"zh": " "},
       {"zh": "не", "py": "не", "gl": "not"},
       {"zh": " "},
-      {"zh": "та", "py": "тот", "gl": "the one"},
-      {"zh": ", "},
-      {"zh": "кото́рая", "py": "кото́рый", "gl": "which"},
+      {"zh": "сказа́но", "py": "сказа́ть", "gl": "said (passive)"},
+      {"zh": "."}
+     ],
+     "start": 318.06,
+     "end": 322.65
+    },
+    {
+     "id": "s095",
+     "zh": "Са́нта вы́летел о́коло шести́ по пекинскому вре́мени.",
+     "en": "Santa took off around six o'clock Beijing time.",
+     "segments": [
+      {"zh": "Са́нта", "py": "Са́нта", "gl": "Santa"},
       {"zh": " "},
-      {"zh": "мне", "py": "я", "gl": "to me (dat.)"},
+      {"zh": "вы́летел", "py": "вы́лететь", "gl": "took off"},
       {"zh": " "},
-      {"zh": "нужна́", "py": "ну́жный", "gl": "needed"},
-      {"zh": "»."}
-     ]
+      {"zh": "о́коло", "py": "о́коло", "gl": "around"},
+      {"zh": " "},
+      {"zh": "шести́", "py": "шесть", "gl": "six (gen.)"},
+      {"zh": " "},
+      {"zh": "по", "py": "по", "gl": "by / according to"},
+      {"zh": " "},
+      {"zh": "пекинскому", "py": "пеки́нский", "gl": "Beijing (adj.)"},
+      {"zh": " "},
+      {"zh": "вре́мени", "py": "вре́мя", "gl": "time (dat.)"},
+      {"zh": "."}
+     ],
+     "start": 323.29,
+     "end": 326.61
+    },
+    {
+     "id": "s096",
+     "zh": "Сти́вен э́то пропусти́л.",
+     "en": "Steven missed it.",
+     "segments": [
+      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
+      {"zh": " "},
+      {"zh": "э́то", "py": "э́то", "gl": "it / this"},
+      {"zh": " "},
+      {"zh": "пропусти́л", "py": "пропусти́ть", "gl": "missed"},
+      {"zh": "."}
+     ],
+     "start": 326.98,
+     "end": 328.87
+    },
+    {
+     "id": "s097",
+     "zh": "Но на YouTube есть запи́сь.",
+     "en": "But there's a recording on YouTube.",
+     "segments": [
+      {"zh": "Но", "py": "но", "gl": "but"},
+      {"zh": " "},
+      {"zh": "на", "py": "на", "gl": "on"},
+      {"zh": " "},
+      {"zh": "YouTube", "py": "YouTube", "gl": "YouTube"},
+      {"zh": " "},
+      {"zh": "есть", "py": "есть", "gl": "there is"},
+      {"zh": " "},
+      {"zh": "запи́сь", "py": "за́пись", "gl": "recording"},
+      {"zh": "."}
+     ],
+     "start": 328.92,
+     "end": 330.95
     }
    ]
   },
   {
    "id": "p24",
-   "type": "para",
+   "type": "heading",
    "sentences": [
     {
-     "id": "s080",
-     "zh": "Он не вырезает э́то из за́писи.",
-     "en": "He doesn't cut this out of the recording.",
+     "id": "s098",
+     "zh": "Злой пекинский ве́тер",
+     "en": "The fierce Beijing wind",
      "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
+      {"zh": "Злой", "py": "злой", "gl": "fierce, harsh"},
       {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "not"},
+      {"zh": "пекинский", "py": "пеки́нский", "gl": "Beijing (adj.)"},
       {"zh": " "},
-      {"zh": "вырезает", "py": "выреза́ть", "gl": "cuts out"},
-      {"zh": " "},
-      {"zh": "э́то", "py": "э́то", "gl": "this"},
-      {"zh": " "},
-      {"zh": "из", "py": "из", "gl": "out of"},
-      {"zh": " "},
-      {"zh": "за́писи", "py": "за́пись", "gl": "recording (gen.)"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s081",
-     "zh": "Пусть все слы́шат настоя́щие по́иски.",
-     "en": "Let everyone hear the real search.",
-     "segments": [
-      {"zh": "Пусть", "py": "пусть", "gl": "let"},
-      {"zh": " "},
-      {"zh": "все", "py": "весь", "gl": "everyone"},
-      {"zh": " "},
-      {"zh": "слы́шат", "py": "слы́шать", "gl": "hear"},
-      {"zh": " "},
-      {"zh": "настоя́щие", "py": "настоя́щий", "gl": "real"},
-      {"zh": " "},
-      {"zh": "по́иски", "py": "по́иски", "gl": "search"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s082",
-     "zh": "Так бывает и в жи́зни: нужная вещь всегда лежи́т в са́мом конце́ ку́чи.",
-     "en": "It's like that in life too: the thing you need is always at the very bottom of the pile.",
-     "segments": [
-      {"zh": "Так", "py": "так", "gl": "so, like that"},
-      {"zh": " "},
-      {"zh": "бывает", "py": "быва́ть", "gl": "happens"},
-      {"zh": " "},
-      {"zh": "и", "py": "и", "gl": "also"},
-      {"zh": " "},
-      {"zh": "в", "py": "в", "gl": "in"},
-      {"zh": " "},
-      {"zh": "жи́зни", "py": "жизнь", "gl": "life (prep.)"},
-      {"zh": ": "},
-      {"zh": "нужная", "py": "ну́жный", "gl": "needed"},
-      {"zh": " "},
-      {"zh": "вещь", "py": "вещь", "gl": "thing"},
-      {"zh": " "},
-      {"zh": "всегда", "py": "всегда́", "gl": "always"},
-      {"zh": " "},
-      {"zh": "лежи́т", "py": "лежа́ть", "gl": "lies"},
-      {"zh": " "},
-      {"zh": "в", "py": "в", "gl": "at"},
-      {"zh": " "},
-      {"zh": "са́мом", "py": "са́мый", "gl": "very"},
-      {"zh": " "},
-      {"zh": "конце́", "py": "коне́ц", "gl": "end"},
-      {"zh": " "},
-      {"zh": "ку́чи", "py": "ку́ча", "gl": "of the pile (gen.)"},
-      {"zh": "."}
-     ]
+      {"zh": "ве́тер", "py": "ве́тер", "gl": "wind"}
+     ],
+     "start": 331.14,
+     "end": 333.37
     }
    ]
   },
@@ -1640,84 +2184,250 @@
    "type": "para",
    "sentences": [
     {
-     "id": "s083",
-     "zh": "Пото́м Сти́вен вдруг ду́мает: «Как же давно́ я не пел э́ти пе́сни!»",
-     "en": "Then Steven suddenly thinks: \"I haven't sung these songs in so long!\"",
+     "id": "s099",
+     "zh": "Сего́дня у́тром бы́ло −4 гра́дуса.",
+     "en": "This morning it was −4 degrees.",
      "segments": [
-      {"zh": "Пото́м", "py": "пото́м", "gl": "then"},
+      {"zh": "Сего́дня", "py": "сего́дня", "gl": "today"},
       {"zh": " "},
-      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
+      {"zh": "у́тром", "py": "у́тром", "gl": "in the morning"},
       {"zh": " "},
-      {"zh": "вдруг", "py": "вдруг", "gl": "suddenly"},
+      {"zh": "бы́ло", "py": "быть", "gl": "it was (past)"},
+      {"zh": " −"},
+      {"zh": "4", "py": "4"},
       {"zh": " "},
-      {"zh": "ду́мает", "py": "ду́мать", "gl": "thinks"},
-      {"zh": ": «"},
-      {"zh": "Как", "py": "как", "gl": "how"},
-      {"zh": " "},
-      {"zh": "же", "py": "же", "gl": "so (emphasis)"},
-      {"zh": " "},
-      {"zh": "давно́", "py": "давно́", "gl": "long ago"},
-      {"zh": " "},
-      {"zh": "я", "py": "я", "gl": "I"},
-      {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "not"},
-      {"zh": " "},
-      {"zh": "пел", "py": "петь", "gl": "sang (past)"},
-      {"zh": " "},
-      {"zh": "э́ти", "py": "э́тот", "gl": "these"},
-      {"zh": " "},
-      {"zh": "пе́сни", "py": "пе́сня", "gl": "songs"},
-      {"zh": "!»"}
-     ]
-    },
-    {
-     "id": "s084",
-     "zh": "Мно́гие пе́сни он зна́ет.",
-     "en": "He knows many of the songs.",
-     "segments": [
-      {"zh": "Мно́гие", "py": "мно́гие", "gl": "many"},
-      {"zh": " "},
-      {"zh": "пе́сни", "py": "пе́сня", "gl": "songs"},
-      {"zh": " "},
-      {"zh": "он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "зна́ет", "py": "знать", "gl": "knows"},
+      {"zh": "гра́дуса", "py": "гра́дус", "gl": "degrees"},
       {"zh": "."}
-     ]
+     ],
+     "start": 333.5,
+     "end": 336.6
     },
     {
-     "id": "s085",
-     "zh": "Но мно́гие совсе́м но́вые.",
-     "en": "But many are completely new.",
+     "id": "s100",
+     "zh": "Но из-за ве́тра каза́лось −15.",
+     "en": "But because of the wind it felt like −15.",
      "segments": [
       {"zh": "Но", "py": "но", "gl": "but"},
       {"zh": " "},
-      {"zh": "мно́гие", "py": "мно́гие", "gl": "many"},
+      {"zh": "из-за", "py": "из-за", "gl": "because of"},
       {"zh": " "},
-      {"zh": "совсе́м", "py": "совсе́м", "gl": "completely"},
+      {"zh": "ве́тра", "py": "ве́тер", "gl": "the wind (gen.)"},
       {"zh": " "},
-      {"zh": "но́вые", "py": "но́вый", "gl": "new"},
+      {"zh": "каза́лось", "py": "каза́ться", "gl": "it seemed, felt"},
+      {"zh": " −"},
+      {"zh": "15", "py": "15"},
       {"zh": "."}
-     ]
+     ],
+     "start": 336.6,
+     "end": 339.47
     },
     {
-     "id": "s086",
-     "zh": "Он говори́т: «Тут их о́чень мно́го».",
-     "en": "He says: \"There are a lot of them here.\"",
+     "id": "s101",
+     "zh": "Сти́вен е́хал на велосипе́де про́тив ве́тра.",
+     "en": "Steven rode his bike against the wind.",
      "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
+      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
       {"zh": " "},
-      {"zh": "говори́т", "py": "говори́ть", "gl": "says"},
+      {"zh": "е́хал", "py": "е́хать", "gl": "rode (past)"},
+      {"zh": " "},
+      {"zh": "на", "py": "на", "gl": "on, by"},
+      {"zh": " "},
+      {"zh": "велосипе́де", "py": "велосипе́д", "gl": "bicycle (prep.)"},
+      {"zh": " "},
+      {"zh": "про́тив", "py": "про́тив", "gl": "against"},
+      {"zh": " "},
+      {"zh": "ве́тра", "py": "ве́тер", "gl": "the wind (gen.)"},
+      {"zh": "."}
+     ],
+     "start": 339.56,
+     "end": 342.59
+    },
+    {
+     "id": "s102",
+     "zh": "Ему́ каза́лось: «Не зна́ю, смогу́ ли дви́гаться».",
+     "en": "It felt to him like: \"I don't know if I'll be able to move.\"",
+     "segments": [
+      {"zh": "Ему́", "py": "он", "gl": "to him (dat.)"},
+      {"zh": " "},
+      {"zh": "каза́лось", "py": "каза́ться", "gl": "it seemed"},
       {"zh": ": «"},
-      {"zh": "Тут", "py": "тут", "gl": "here"},
+      {"zh": "Не", "py": "не", "gl": "not"},
       {"zh": " "},
-      {"zh": "их", "py": "они́", "gl": "of them (gen.)"},
+      {"zh": "зна́ю", "py": "знать", "gl": "I know"},
+      {"zh": ", "},
+      {"zh": "смогу́", "py": "смочь", "gl": "I'll be able"},
       {"zh": " "},
-      {"zh": "о́чень", "py": "о́чень", "gl": "very"},
+      {"zh": "ли", "py": "ли", "gl": "whether, if"},
       {"zh": " "},
-      {"zh": "мно́го", "py": "мно́го", "gl": "many"},
+      {"zh": "дви́гаться", "py": "дви́гаться", "gl": "to move"},
       {"zh": "»."}
-     ]
+     ],
+     "start": 342.72,
+     "end": 345.75
+    },
+    {
+     "id": "s103",
+     "zh": "В Кана́де при −15 ча́сто ти́хо и со́лнечно.",
+     "en": "In Canada at −15 it's often calm and sunny.",
+     "segments": [
+      {"zh": "В", "py": "в", "gl": "in"},
+      {"zh": " "},
+      {"zh": "Кана́де", "py": "Кана́да", "gl": "Canada (prep.)"},
+      {"zh": " "},
+      {"zh": "при", "py": "при", "gl": "at"},
+      {"zh": " −"},
+      {"zh": "15", "py": "15"},
+      {"zh": " "},
+      {"zh": "ча́сто", "py": "ча́сто", "gl": "often"},
+      {"zh": " "},
+      {"zh": "ти́хо", "py": "ти́хо", "gl": "calm, still"},
+      {"zh": " "},
+      {"zh": "и", "py": "и", "gl": "and"},
+      {"zh": " "},
+      {"zh": "со́лнечно", "py": "со́лнечно", "gl": "sunny"},
+      {"zh": "."}
+     ],
+     "start": 345.86,
+     "end": 349.78
+    },
+    {
+     "id": "s104",
+     "zh": "В Пеки́не ве́тер дует со всех сторо́н.",
+     "en": "In Beijing the wind blows from all directions.",
+     "segments": [
+      {"zh": "В", "py": "в", "gl": "in"},
+      {"zh": " "},
+      {"zh": "Пеки́не", "py": "Пеки́н", "gl": "Beijing (prep.)"},
+      {"zh": " "},
+      {"zh": "ве́тер", "py": "ве́тер", "gl": "wind"},
+      {"zh": " "},
+      {"zh": "дует", "py": "дуть", "gl": "blows"},
+      {"zh": " "},
+      {"zh": "со", "py": "со", "gl": "from"},
+      {"zh": " "},
+      {"zh": "всех", "py": "весь", "gl": "all"},
+      {"zh": " "},
+      {"zh": "сторо́н", "py": "сторона́", "gl": "sides, directions (gen.)"},
+      {"zh": "."}
+     ],
+     "start": 349.78,
+     "end": 352.99
+    },
+    {
+     "id": "s105",
+     "zh": "Он забира́ет тепло́ и си́лы.",
+     "en": "It takes away your warmth and strength.",
+     "segments": [
+      {"zh": "Он", "py": "он", "gl": "it"},
+      {"zh": " "},
+      {"zh": "забира́ет", "py": "забира́ть", "gl": "takes away"},
+      {"zh": " "},
+      {"zh": "тепло́", "py": "тепло́", "gl": "warmth"},
+      {"zh": " "},
+      {"zh": "и", "py": "и", "gl": "and"},
+      {"zh": " "},
+      {"zh": "си́лы", "py": "си́ла", "gl": "strength"},
+      {"zh": "."}
+     ],
+     "start": 353.14,
+     "end": 355.23
+    },
+    {
+     "id": "s106",
+     "zh": "Не ве́рьте чи́слам.",
+     "en": "Don't trust the numbers.",
+     "segments": [
+      {"zh": "Не", "py": "не", "gl": "don't"},
+      {"zh": " "},
+      {"zh": "ве́рьте", "py": "ве́рить", "gl": "trust (imper.)"},
+      {"zh": " "},
+      {"zh": "чи́слам", "py": "число́", "gl": "the numbers (dat.)"},
+      {"zh": "."}
+     ],
+     "start": 355.4,
+     "end": 356.97
+    },
+    {
+     "id": "s107",
+     "zh": "Прие́зжайте и почу́вствуйте са́ми!",
+     "en": "Come and feel it for yourselves!",
+     "segments": [
+      {"zh": "Прие́зжайте", "py": "приезжа́ть", "gl": "come (imper.)"},
+      {"zh": " "},
+      {"zh": "и", "py": "и", "gl": "and"},
+      {"zh": " "},
+      {"zh": "почу́вствуйте", "py": "почу́вствовать", "gl": "feel (imper.)"},
+      {"zh": " "},
+      {"zh": "са́ми", "py": "сам", "gl": "yourselves"},
+      {"zh": "!"}
+     ],
+     "start": 357.02,
+     "end": 359.21
+    },
+    {
+     "id": "s108",
+     "zh": "Такой до́лгий хо́лод Сти́вен ещё не по́мнит.",
+     "en": "Steven doesn't remember such a long cold spell.",
+     "segments": [
+      {"zh": "Такой", "py": "тако́й", "gl": "such a"},
+      {"zh": " "},
+      {"zh": "до́лгий", "py": "до́лгий", "gl": "long"},
+      {"zh": " "},
+      {"zh": "хо́лод", "py": "хо́лод", "gl": "cold spell"},
+      {"zh": " "},
+      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
+      {"zh": " "},
+      {"zh": "ещё", "py": "ещё", "gl": "yet, ever"},
+      {"zh": " "},
+      {"zh": "не", "py": "не", "gl": "not"},
+      {"zh": " "},
+      {"zh": "по́мнит", "py": "по́мнить", "gl": "remembers"},
+      {"zh": "."}
+     ],
+     "start": 359.5,
+     "end": 362.73
+    },
+    {
+     "id": "s109",
+     "zh": "В спортза́л он не пошёл.",
+     "en": "He didn't go to the gym.",
+     "segments": [
+      {"zh": "В", "py": "в", "gl": "to"},
+      {"zh": " "},
+      {"zh": "спортза́л", "py": "спортза́л", "gl": "gym"},
+      {"zh": " "},
+      {"zh": "он", "py": "он", "gl": "he"},
+      {"zh": " "},
+      {"zh": "не", "py": "не", "gl": "not"},
+      {"zh": " "},
+      {"zh": "пошёл", "py": "пойти́", "gl": "went (past)"},
+      {"zh": "."}
+     ],
+     "start": 362.9,
+     "end": 364.77
+    },
+    {
+     "id": "s110",
+     "zh": "Со́рок мину́т на велосипе́де — э́то уже́ мно́го.",
+     "en": "Forty minutes on a bike is already a lot.",
+     "segments": [
+      {"zh": "Со́рок", "py": "со́рок", "gl": "forty"},
+      {"zh": " "},
+      {"zh": "мину́т", "py": "мину́та", "gl": "minutes (gen.)"},
+      {"zh": " "},
+      {"zh": "на", "py": "на", "gl": "on"},
+      {"zh": " "},
+      {"zh": "велосипе́де", "py": "велосипе́д", "gl": "bicycle (prep.)"},
+      {"zh": " — "},
+      {"zh": "э́то", "py": "э́то", "gl": "that, this"},
+      {"zh": " "},
+      {"zh": "уже́", "py": "уже́", "gl": "already"},
+      {"zh": " "},
+      {"zh": "мно́го", "py": "мно́го", "gl": "a lot"},
+      {"zh": "."}
+     ],
+     "start": 365.56,
+     "end": 368.15
     }
    ]
   },
@@ -1726,16 +2436,20 @@
    "type": "heading",
    "sentences": [
     {
-     "id": "s087",
-     "zh": "Украи́нский час Сти́вена",
-     "en": "Steven's Ukrainian Hour",
+     "id": "s111",
+     "zh": "Алта́рники и украи́нское Рождество́",
+     "en": "Altar servers and Ukrainian Christmas",
      "segments": [
-      {"zh": "Украи́нский", "py": "украи́нский", "gl": "Ukrainian"},
+      {"zh": "Алта́рники", "py": "алта́рник", "gl": "altar servers"},
       {"zh": " "},
-      {"zh": "час", "py": "час", "gl": "hour"},
+      {"zh": "и", "py": "и", "gl": "and"},
       {"zh": " "},
-      {"zh": "Сти́вена", "py": "Сти́вен", "gl": "Steven's (gen.)"}
-     ]
+      {"zh": "украи́нское", "py": "украи́нский", "gl": "Ukrainian"},
+      {"zh": " "},
+      {"zh": "Рождество́", "py": "Рождество́", "gl": "Christmas"}
+     ],
+     "start": 369.2,
+     "end": 372.08
     }
    ]
   },
@@ -1744,65 +2458,211 @@
    "type": "para",
    "sentences": [
     {
-     "id": "s088",
-     "zh": "Вдруг у э́той за́писи появля́ется назва́ние.",
-     "en": "Suddenly this recording gets a title.",
+     "id": "s112",
+     "zh": "В де́тстве Сти́вен и его́ бра́тья бы́ли алта́рниками.",
+     "en": "As children, Steven and his brothers were altar servers.",
      "segments": [
-      {"zh": "Вдруг", "py": "вдруг", "gl": "suddenly"},
+      {"zh": "В", "py": "в", "gl": "in"},
       {"zh": " "},
-      {"zh": "у", "py": "у", "gl": "at, by (here: has)"},
+      {"zh": "де́тстве", "py": "де́тство", "gl": "childhood (prep.)"},
       {"zh": " "},
-      {"zh": "э́той", "py": "э́тот", "gl": "this"},
-      {"zh": " "},
-      {"zh": "за́писи", "py": "за́пись", "gl": "recording (gen.)"},
-      {"zh": " "},
-      {"zh": "появля́ется", "py": "появля́ться", "gl": "appears"},
-      {"zh": " "},
-      {"zh": "назва́ние", "py": "назва́ние", "gl": "title, name"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s089",
-     "zh": "Сти́вен говори́т: «Украи́нский час Сти́ва».",
-     "en": "Steven says: \"Steve's Ukrainian Hour.\"",
-     "segments": [
       {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
       {"zh": " "},
-      {"zh": "говори́т", "py": "говори́ть", "gl": "says"},
-      {"zh": ": «"},
-      {"zh": "Украи́нский", "py": "украи́нский", "gl": "Ukrainian"},
+      {"zh": "и", "py": "и", "gl": "and"},
       {"zh": " "},
-      {"zh": "час", "py": "час", "gl": "hour"},
+      {"zh": "его́", "py": "его́", "gl": "his"},
       {"zh": " "},
-      {"zh": "Сти́ва", "py": "Стив", "gl": "Steve's (gen.)"},
-      {"zh": "»."}
-     ]
+      {"zh": "бра́тья", "py": "брат", "gl": "brothers"},
+      {"zh": " "},
+      {"zh": "бы́ли", "py": "быть", "gl": "were"},
+      {"zh": " "},
+      {"zh": "алта́рниками", "py": "алта́рник", "gl": "altar servers (instr.)"},
+      {"zh": "."}
+     ],
+     "start": 372.08,
+     "end": 375.99
     },
     {
-     "id": "s090",
-     "zh": "Э́то подхо́дит, ведь тепе́рь весь вы́пуск про украи́нские коля́дки.",
-     "en": "It fits, since the whole episode is now about Ukrainian carols.",
+     "id": "s113",
+     "zh": "Алта́рник — э́то помо́щник свяще́нника в це́ркви.",
+     "en": "An altar server is a priest's helper in church.",
      "segments": [
-      {"zh": "Э́то", "py": "э́то", "gl": "it, this"},
+      {"zh": "Алта́рник", "py": "алта́рник", "gl": "altar server"},
+      {"zh": " — "},
+      {"zh": "э́то", "py": "э́то", "gl": "is"},
       {"zh": " "},
-      {"zh": "подхо́дит", "py": "подходи́ть", "gl": "fits, suits"},
-      {"zh": ", "},
-      {"zh": "ведь", "py": "ведь", "gl": "since, after all"},
+      {"zh": "помо́щник", "py": "помо́щник", "gl": "helper"},
       {"zh": " "},
-      {"zh": "тепе́рь", "py": "тепе́рь", "gl": "now"},
+      {"zh": "свяще́нника", "py": "свяще́нник", "gl": "of the priest"},
       {"zh": " "},
-      {"zh": "весь", "py": "весь", "gl": "whole, entire"},
+      {"zh": "в", "py": "в", "gl": "in"},
       {"zh": " "},
-      {"zh": "вы́пуск", "py": "вы́пуск", "gl": "episode"},
-      {"zh": " "},
-      {"zh": "про", "py": "про", "gl": "about"},
-      {"zh": " "},
-      {"zh": "украи́нские", "py": "украи́нский", "gl": "Ukrainian"},
-      {"zh": " "},
-      {"zh": "коля́дки", "py": "коля́дка", "gl": "carols"},
+      {"zh": "це́ркви", "py": "це́рковь", "gl": "church (prep.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 376.16,
+     "end": 379.67
+    },
+    {
+     "id": "s114",
+     "zh": "Бра́тья разно́сили газе́ты и сра́зу шли на ра́нюю слу́жбу.",
+     "en": "The brothers delivered newspapers and went straight to the early service.",
+     "segments": [
+      {"zh": "Бра́тья", "py": "брат", "gl": "brothers"},
+      {"zh": " "},
+      {"zh": "разно́сили", "py": "разноси́ть", "gl": "delivered"},
+      {"zh": " "},
+      {"zh": "газе́ты", "py": "газе́та", "gl": "newspapers"},
+      {"zh": " "},
+      {"zh": "и", "py": "и", "gl": "and"},
+      {"zh": " "},
+      {"zh": "сра́зу", "py": "сра́зу", "gl": "right away"},
+      {"zh": " "},
+      {"zh": "шли", "py": "идти́", "gl": "went"},
+      {"zh": " "},
+      {"zh": "на", "py": "на", "gl": "to"},
+      {"zh": " "},
+      {"zh": "ра́нюю", "py": "ра́нний", "gl": "early"},
+      {"zh": " "},
+      {"zh": "слу́жбу", "py": "слу́жба", "gl": "service (acc.)"},
+      {"zh": "."}
+     ],
+     "start": 379.88,
+     "end": 384.07
+    },
+    {
+     "id": "s115",
+     "zh": "Два го́да наза́д Сти́вен приезжа́л домо́й.",
+     "en": "Two years ago Steven came home.",
+     "segments": [
+      {"zh": "Два", "py": "два", "gl": "two"},
+      {"zh": " "},
+      {"zh": "го́да", "py": "год", "gl": "years"},
+      {"zh": " "},
+      {"zh": "наза́д", "py": "наза́д", "gl": "ago"},
+      {"zh": " "},
+      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
+      {"zh": " "},
+      {"zh": "приезжа́л", "py": "приезжа́ть", "gl": "came, visited"},
+      {"zh": " "},
+      {"zh": "домо́й", "py": "домо́й", "gl": "home"},
+      {"zh": "."}
+     ],
+     "start": 384.4,
+     "end": 387.55
+    },
+    {
+     "id": "s116",
+     "zh": "Прихожане постаре́ли.",
+     "en": "The parishioners had grown old.",
+     "segments": [
+      {"zh": "Прихожане", "py": "прихожа́нин", "gl": "parishioners"},
+      {"zh": " "},
+      {"zh": "постаре́ли", "py": "постаре́ть", "gl": "grew old"},
+      {"zh": "."}
+     ],
+     "start": 387.8,
+     "end": 389.51
+    },
+    {
+     "id": "s117",
+     "zh": "Молоды́х почти́ не́ было.",
+     "en": "There were almost no young people.",
+     "segments": [
+      {"zh": "Молоды́х", "py": "молодо́й", "gl": "young people (gen.)"},
+      {"zh": " "},
+      {"zh": "почти́", "py": "почти́", "gl": "almost"},
+      {"zh": " "},
+      {"zh": "не́", "py": "не", "gl": "not"},
+      {"zh": " "},
+      {"zh": "было", "py": "быть", "gl": "there were"},
+      {"zh": "."}
+     ],
+     "start": 389.6,
+     "end": 391.41
+    },
+    {
+     "id": "s118",
+     "zh": "Бы́ло то́лько не́сколько семе́й, кото́рые убежа́ли от войны́.",
+     "en": "There were only a few families who had fled the war.",
+     "segments": [
+      {"zh": "Бы́ло", "py": "быть", "gl": "there were"},
+      {"zh": " "},
+      {"zh": "то́лько", "py": "то́лько", "gl": "only"},
+      {"zh": " "},
+      {"zh": "не́сколько", "py": "не́сколько", "gl": "a few"},
+      {"zh": " "},
+      {"zh": "семе́й", "py": "семья́", "gl": "families (gen.)"},
+      {"zh": ", "},
+      {"zh": "кото́рые", "py": "кото́рый", "gl": "who"},
+      {"zh": " "},
+      {"zh": "убежа́ли", "py": "убежа́ть", "gl": "fled"},
+      {"zh": " "},
+      {"zh": "от", "py": "от", "gl": "from"},
+      {"zh": " "},
+      {"zh": "войны́", "py": "война́", "gl": "war (gen.)"},
+      {"zh": "."}
+     ],
+     "start": 391.56,
+     "end": 395.33
+    },
+    {
+     "id": "s119",
+     "zh": "В э́том году́ в це́ркви на Ванфуцзине была́ слу́жба в 6 утра́.",
+     "en": "This year the church on Wangfujing had a service at 6 a.m.",
+     "segments": [
+      {"zh": "В", "py": "в", "gl": "in"},
+      {"zh": " "},
+      {"zh": "э́том", "py": "э́тот", "gl": "this"},
+      {"zh": " "},
+      {"zh": "году́", "py": "год", "gl": "year"},
+      {"zh": " "},
+      {"zh": "в", "py": "в", "gl": "in"},
+      {"zh": " "},
+      {"zh": "це́ркви", "py": "це́рковь", "gl": "church (prep.)"},
+      {"zh": " "},
+      {"zh": "на", "py": "на", "gl": "on"},
+      {"zh": " "},
+      {"zh": "Ванфуцзине", "py": "Ванфуцзин", "gl": "Wangfujing (Beijing street)"},
+      {"zh": " "},
+      {"zh": "была́", "py": "быть", "gl": "was"},
+      {"zh": " "},
+      {"zh": "слу́жба", "py": "слу́жба", "gl": "service"},
+      {"zh": " "},
+      {"zh": "в", "py": "в", "gl": "at"},
+      {"zh": " "},
+      {"zh": "6", "py": "6"},
+      {"zh": " "},
+      {"zh": "утра́", "py": "у́тро", "gl": "in the morning"},
+      {"zh": "."}
+     ],
+     "start": 395.62,
+     "end": 400.07
+    },
+    {
+     "id": "s120",
+     "zh": "Но Сти́вен и его́ подру́га до́лжны бы́ли рабо́тать.",
+     "en": "But Steven and his girlfriend had to work.",
+     "segments": [
+      {"zh": "Но", "py": "но", "gl": "but"},
+      {"zh": " "},
+      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
+      {"zh": " "},
+      {"zh": "и", "py": "и", "gl": "and"},
+      {"zh": " "},
+      {"zh": "его́", "py": "его́", "gl": "his"},
+      {"zh": " "},
+      {"zh": "подру́га", "py": "подру́га", "gl": "girlfriend"},
+      {"zh": " "},
+      {"zh": "до́лжны", "py": "до́лжен", "gl": "had to"},
+      {"zh": " "},
+      {"zh": "бы́ли", "py": "быть", "gl": "were"},
+      {"zh": " "},
+      {"zh": "рабо́тать", "py": "рабо́тать", "gl": "to work"},
+      {"zh": "."}
+     ],
+     "start": 400.2,
+     "end": 403.87
     }
    ]
   },
@@ -1811,148 +2671,125 @@
    "type": "para",
    "sentences": [
     {
-     "id": "s091",
-     "zh": "Он перелистывает страни́цы.",
-     "en": "He flips through the pages.",
+     "id": "s121",
+     "zh": "В эфи́ре Сти́вен пу́тал два по́ста.",
+     "en": "On air, Steven mixed up the two fasts.",
      "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
+      {"zh": "В", "py": "в", "gl": "on"},
       {"zh": " "},
-      {"zh": "перелистывает", "py": "перели́стывать", "gl": "flips through"},
-      {"zh": " "},
-      {"zh": "страни́цы", "py": "страни́ца", "gl": "pages"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s092",
-     "zh": "Он ви́дит назва́ния, кото́рые зна́ет, и назва́ния, кото́рых не зна́ет.",
-     "en": "He sees titles he knows and titles he doesn't know.",
-     "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "ви́дит", "py": "ви́деть", "gl": "sees"},
-      {"zh": " "},
-      {"zh": "назва́ния", "py": "назва́ние", "gl": "titles"},
-      {"zh": ", "},
-      {"zh": "кото́рые", "py": "кото́рый", "gl": "which, that"},
-      {"zh": " "},
-      {"zh": "зна́ет", "py": "знать", "gl": "knows"},
-      {"zh": ", "},
-      {"zh": "и", "py": "и", "gl": "and"},
-      {"zh": " "},
-      {"zh": "назва́ния", "py": "назва́ние", "gl": "titles"},
-      {"zh": ", "},
-      {"zh": "кото́рых", "py": "кото́рый", "gl": "which (gen.)"},
-      {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "not"},
-      {"zh": " "},
-      {"zh": "зна́ет", "py": "знать", "gl": "knows"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s093",
-     "zh": "Одно́ из них — «Па́не Господа́рю».",
-     "en": "One of them is \"Pane Hospodariu.\"",
-     "segments": [
-      {"zh": "Одно́", "py": "оди́н", "gl": "one"},
-      {"zh": " "},
-      {"zh": "из", "py": "из", "gl": "of, out of"},
-      {"zh": " "},
-      {"zh": "них", "py": "они́", "gl": "them (gen.)"},
-      {"zh": " — «"},
-      {"zh": "Па́не", "py": "пан", "gl": "lord, sir (voc., Ukr.)"},
-      {"zh": " "},
-      {"zh": "Господа́рю", "py": "господа́р", "gl": "master, host (voc., Ukr.)"},
-      {"zh": "»."}
-     ]
-    },
-    {
-     "id": "s094",
-     "zh": "Пото́м Сти́вен говори́т: «А, нет, э́то друга́я пе́сня».",
-     "en": "Then Steven says: \"Ah, no, that's a different song.\"",
-     "segments": [
-      {"zh": "Пото́м", "py": "пото́м", "gl": "then"},
+      {"zh": "эфи́ре", "py": "эфи́р", "gl": "air (prep.)"},
       {"zh": " "},
       {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
       {"zh": " "},
-      {"zh": "говори́т", "py": "говори́ть", "gl": "says"},
+      {"zh": "пу́тал", "py": "пу́тать", "gl": "mixed up"},
+      {"zh": " "},
+      {"zh": "два", "py": "два", "gl": "two"},
+      {"zh": " "},
+      {"zh": "по́ста", "py": "пост", "gl": "fasts"},
+      {"zh": "."}
+     ],
+     "start": 404.1,
+     "end": 406.71
+    },
+    {
+     "id": "s122",
+     "zh": "Он сам себе́ сказа́л: «Ну, Сти́вен, ты до́лжен э́то знать!»",
+     "en": "He said to himself: \"Come on, Steven, you should know this!\"",
+     "segments": [
+      {"zh": "Он", "py": "он", "gl": "he"},
+      {"zh": " "},
+      {"zh": "сам", "py": "сам", "gl": "himself"},
+      {"zh": " "},
+      {"zh": "себе́", "py": "себя́", "gl": "to himself"},
+      {"zh": " "},
+      {"zh": "сказа́л", "py": "сказа́ть", "gl": "said"},
       {"zh": ": «"},
-      {"zh": "А", "py": "а", "gl": "ah"},
+      {"zh": "Ну", "py": "ну", "gl": "come on"},
       {"zh": ", "},
-      {"zh": "нет", "py": "нет", "gl": "no"},
+      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
       {"zh": ", "},
-      {"zh": "э́то", "py": "э́то", "gl": "that, this"},
+      {"zh": "ты", "py": "ты", "gl": "you"},
       {"zh": " "},
-      {"zh": "друга́я", "py": "друго́й", "gl": "different, other"},
+      {"zh": "до́лжен", "py": "до́лжен", "gl": "must, should"},
       {"zh": " "},
-      {"zh": "пе́сня", "py": "пе́сня", "gl": "song"},
-      {"zh": "»."}
-     ]
+      {"zh": "э́то", "py": "э́то", "gl": "this"},
+      {"zh": " "},
+      {"zh": "знать", "py": "знать", "gl": "to know"},
+      {"zh": "!»"}
+     ],
+     "start": 406.86,
+     "end": 411.56
+    },
+    {
+     "id": "s123",
+     "zh": "Он по́мнит по́ст, куть́ю, борщ и вареники.",
+     "en": "He remembers the fast, kutia, borscht and varenyky.",
+     "segments": [
+      {"zh": "Он", "py": "он", "gl": "he"},
+      {"zh": " "},
+      {"zh": "по́мнит", "py": "по́мнить", "gl": "remembers"},
+      {"zh": " "},
+      {"zh": "по́ст", "py": "пост", "gl": "fast"},
+      {"zh": ", "},
+      {"zh": "куть́ю", "py": "кутья́", "gl": "kutia (sweet grain dish)"},
+      {"zh": ", "},
+      {"zh": "борщ", "py": "борщ", "gl": "borscht"},
+      {"zh": " "},
+      {"zh": "и", "py": "и", "gl": "and"},
+      {"zh": " "},
+      {"zh": "вареники", "py": "варе́ник", "gl": "varenyky (dumplings)"},
+      {"zh": "."}
+     ],
+     "start": 411.56,
+     "end": 415.91
+    },
+    {
+     "id": "s124",
+     "zh": "А пода́рки от «Са́нты» бы́ли напи́саны по́черком, о́чень похо́жим на ма́мин.",
+     "en": "And the presents from \"Santa\" were written in handwriting very similar to Mom's.",
+     "segments": [
+      {"zh": "А", "py": "а", "gl": "and"},
+      {"zh": " "},
+      {"zh": "пода́рки", "py": "пода́рок", "gl": "presents"},
+      {"zh": " "},
+      {"zh": "от", "py": "от", "gl": "from"},
+      {"zh": " «"},
+      {"zh": "Са́нты", "py": "Са́нта", "gl": "Santa"},
+      {"zh": "» "},
+      {"zh": "бы́ли", "py": "быть", "gl": "were"},
+      {"zh": " "},
+      {"zh": "напи́саны", "py": "написа́ть", "gl": "written"},
+      {"zh": " "},
+      {"zh": "по́черком", "py": "по́черк", "gl": "in handwriting (instr.)"},
+      {"zh": ", "},
+      {"zh": "о́чень", "py": "о́чень", "gl": "very"},
+      {"zh": " "},
+      {"zh": "похо́жим", "py": "похо́жий", "gl": "similar"},
+      {"zh": " "},
+      {"zh": "на", "py": "на", "gl": "to"},
+      {"zh": " "},
+      {"zh": "ма́мин", "py": "ма́мин", "gl": "Mom's"},
+      {"zh": "."}
+     ],
+     "start": 415.92,
+     "end": 420.99
     }
    ]
   },
   {
    "id": "p29",
-   "type": "para",
+   "type": "heading",
    "sentences": [
     {
-     "id": "s095",
-     "zh": "Не́которые пе́сни он зна́ет то́лько по назва́нию.",
-     "en": "Some songs he knows only by their title.",
+     "id": "s125",
+     "zh": "Ко́лядки и Hoosli",
+     "en": "Carols and Hoosli",
      "segments": [
-      {"zh": "Не́которые", "py": "не́который", "gl": "some"},
+      {"zh": "Ко́лядки", "py": "ко́лядка", "gl": "carols"},
       {"zh": " "},
-      {"zh": "пе́сни", "py": "пе́сня", "gl": "songs"},
+      {"zh": "и", "py": "и", "gl": "and"},
       {"zh": " "},
-      {"zh": "он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "зна́ет", "py": "знать", "gl": "knows"},
-      {"zh": " "},
-      {"zh": "то́лько", "py": "то́лько", "gl": "only"},
-      {"zh": " "},
-      {"zh": "по", "py": "по", "gl": "by"},
-      {"zh": " "},
-      {"zh": "назва́нию", "py": "назва́ние", "gl": "title (dat.)"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s096",
-     "zh": "Мело́дию он не по́мнит.",
-     "en": "He doesn't remember the melody.",
-     "segments": [
-      {"zh": "Мело́дию", "py": "мело́дия", "gl": "melody (acc.)"},
-      {"zh": " "},
-      {"zh": "он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "not"},
-      {"zh": " "},
-      {"zh": "по́мнит", "py": "по́мнить", "gl": "remembers"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s097",
-     "zh": "Он говори́т: «Я не зна́ю, как она́ звучи́т».",
-     "en": "He says: \"I don't know how it goes.\"",
-     "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "говори́т", "py": "говори́ть", "gl": "says"},
-      {"zh": ": «"},
-      {"zh": "Я", "py": "я", "gl": "I"},
-      {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "not"},
-      {"zh": " "},
-      {"zh": "зна́ю", "py": "знать", "gl": "know"},
-      {"zh": ", "},
-      {"zh": "как", "py": "как", "gl": "how"},
-      {"zh": " "},
-      {"zh": "она́", "py": "она́", "gl": "it (the song)"},
-      {"zh": " "},
-      {"zh": "звучи́т", "py": "звуча́ть", "gl": "sounds"},
-      {"zh": "»."}
+      {"zh": "Hoosli", "py": "Hoosli", "gl": "the band Hoosli"}
      ]
     }
    ]
@@ -1962,170 +2799,269 @@
    "type": "para",
    "sentences": [
     {
-     "id": "s098",
-     "zh": "Э́то смешно́ в кни́гах с пе́снями.",
-     "en": "That's the funny thing about songbooks.",
+     "id": "s126",
+     "zh": "Для Сти́вена Рождество́ — э́то украи́нские ко́лядки.",
+     "en": "For Steven, Christmas means Ukrainian carols.",
      "segments": [
-      {"zh": "Э́то", "py": "э́то", "gl": "this, that"},
+      {"zh": "Для", "py": "для", "gl": "for"},
       {"zh": " "},
-      {"zh": "смешно́", "py": "смешно́", "gl": "funny"},
+      {"zh": "Сти́вена", "py": "Сти́вен", "gl": "Steven"},
       {"zh": " "},
-      {"zh": "в", "py": "в", "gl": "in"},
+      {"zh": "Рождество́", "py": "Рождество́", "gl": "Christmas"},
+      {"zh": " — "},
+      {"zh": "э́то", "py": "э́то", "gl": "is, means"},
       {"zh": " "},
-      {"zh": "кни́гах", "py": "кни́га", "gl": "books (prep.)"},
+      {"zh": "украи́нские", "py": "украи́нский", "gl": "Ukrainian"},
       {"zh": " "},
-      {"zh": "с", "py": "с", "gl": "with"},
-      {"zh": " "},
-      {"zh": "пе́снями", "py": "пе́сня", "gl": "songs (instr.)"},
+      {"zh": "ко́лядки", "py": "ко́лядка", "gl": "carols"},
       {"zh": "."}
-     ]
+     ],
+     "start": 423.02,
+     "end": 427.01
     },
     {
-     "id": "s099",
-     "zh": "Слова́ лежа́т пе́ред тобо́й.",
-     "en": "The words are right in front of you.",
+     "id": "s127",
+     "zh": "Он спел «До́брий ве́чір тобі́», «Бог предві́чний» и ещё две-три пе́сни.",
+     "en": "He sang \"Dobryi vechir tobi\", \"Boh predvichnyi\" and two or three more songs.",
      "segments": [
-      {"zh": "Слова́", "py": "сло́во", "gl": "words"},
+      {"zh": "Он", "py": "он", "gl": "he"},
       {"zh": " "},
-      {"zh": "лежа́т", "py": "лежа́ть", "gl": "lie"},
+      {"zh": "спел", "py": "спеть", "gl": "sang"},
+      {"zh": " «"},
+      {"zh": "До́брий", "py": "до́брий", "gl": "good (Ukrainian)"},
       {"zh": " "},
-      {"zh": "пе́ред", "py": "пе́ред", "gl": "in front of"},
+      {"zh": "ве́чір", "py": "ве́чір", "gl": "evening (Ukrainian)"},
       {"zh": " "},
-      {"zh": "тобо́й", "py": "ты", "gl": "you (instr.)"},
+      {"zh": "тобі́", "py": "тобі́", "gl": "to you (Ukrainian)"},
+      {"zh": "», «"},
+      {"zh": "Бог", "py": "Бог", "gl": "God"},
+      {"zh": " "},
+      {"zh": "предві́чний", "py": "предві́чний", "gl": "eternal (Ukrainian)"},
+      {"zh": "» "},
+      {"zh": "и", "py": "и", "gl": "and"},
+      {"zh": " "},
+      {"zh": "ещё", "py": "ещё", "gl": "more"},
+      {"zh": " "},
+      {"zh": "две-три", "py": "две-три", "gl": "two or three"},
+      {"zh": " "},
+      {"zh": "пе́сни", "py": "пе́сня", "gl": "songs"},
       {"zh": "."}
-     ]
+     ],
+     "start": 427.06,
+     "end": 432.69
     },
     {
-     "id": "s100",
-     "zh": "Но е́сли не зна́ешь мело́дию, страни́ца не помо́жет.",
-     "en": "But if you don't know the melody, the page won't help.",
+     "id": "s128",
+     "zh": "У него́ нет музыка́льного слу́ха.",
+     "en": "He has no ear for music.",
      "segments": [
-      {"zh": "Но", "py": "но", "gl": "but"},
+      {"zh": "У", "py": "у", "gl": "at, by"},
       {"zh": " "},
-      {"zh": "е́сли", "py": "е́сли", "gl": "if"},
+      {"zh": "него́", "py": "он", "gl": "him"},
       {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "not"},
+      {"zh": "нет", "py": "нет", "gl": "there is no"},
       {"zh": " "},
-      {"zh": "зна́ешь", "py": "знать", "gl": "know"},
+      {"zh": "музыка́льного", "py": "музыка́льный", "gl": "musical"},
       {"zh": " "},
-      {"zh": "мело́дию", "py": "мело́дия", "gl": "melody (acc.)"},
+      {"zh": "слу́ха", "py": "слух", "gl": "ear, hearing"},
+      {"zh": "."}
+     ],
+     "start": 432.98,
+     "end": 435.3
+    },
+    {
+     "id": "s129",
+     "zh": "И нет хо́ра, чтобы спря́таться.",
+     "en": "And there's no choir to hide in.",
+     "segments": [
+      {"zh": "И", "py": "и", "gl": "and"},
+      {"zh": " "},
+      {"zh": "нет", "py": "нет", "gl": "there is no"},
+      {"zh": " "},
+      {"zh": "хо́ра", "py": "хор", "gl": "choir"},
       {"zh": ", "},
-      {"zh": "страни́ца", "py": "страни́ца", "gl": "page"},
+      {"zh": "чтобы", "py": "что́бы", "gl": "in order to"},
       {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "not"},
-      {"zh": " "},
-      {"zh": "помо́жет", "py": "помо́чь", "gl": "will help"},
+      {"zh": "спря́таться", "py": "спря́таться", "gl": "hide"},
       {"zh": "."}
-     ]
+     ],
+     "start": 435.3,
+     "end": 437.69
     },
     {
-     "id": "s101",
-     "zh": "Бу́квы есть, а звуко́в нет.",
-     "en": "The letters are there, but there are no sounds.",
-     "segments": [
-      {"zh": "Бу́квы", "py": "бу́ква", "gl": "letters"},
-      {"zh": " "},
-      {"zh": "есть", "py": "есть", "gl": "there are"},
-      {"zh": ", "},
-      {"zh": "а", "py": "а", "gl": "but"},
-      {"zh": " "},
-      {"zh": "звуко́в", "py": "звук", "gl": "sounds (gen. pl.)"},
-      {"zh": " "},
-      {"zh": "нет", "py": "нет", "gl": "there are no"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s102",
-     "zh": "Сти́вен смо́трит на страни́цу и то́лько вздыха́ет.",
-     "en": "Steven looks at the page and just sighs.",
+     "id": "s130",
+     "zh": "Сти́вен шу́тит: «На́деюсь, поли́ция не придёт и не заберёт меня́!»",
+     "en": "Steven jokes: \"I hope the police don't come and take me away!\"",
      "segments": [
       {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
       {"zh": " "},
-      {"zh": "смо́трит", "py": "смотре́ть", "gl": "looks"},
+      {"zh": "шу́тит", "py": "шути́ть", "gl": "jokes"},
+      {"zh": ": «"},
+      {"zh": "На́деюсь", "py": "наде́яться", "gl": "I hope"},
+      {"zh": ", "},
+      {"zh": "поли́ция", "py": "поли́ция", "gl": "police"},
       {"zh": " "},
-      {"zh": "на", "py": "на", "gl": "at"},
+      {"zh": "не", "py": "не", "gl": "not"},
       {"zh": " "},
-      {"zh": "страни́цу", "py": "страни́ца", "gl": "page (acc.)"},
+      {"zh": "придёт", "py": "прийти́", "gl": "will come"},
       {"zh": " "},
       {"zh": "и", "py": "и", "gl": "and"},
       {"zh": " "},
-      {"zh": "то́лько", "py": "то́лько", "gl": "just, only"},
+      {"zh": "не", "py": "не", "gl": "not"},
       {"zh": " "},
-      {"zh": "вздыха́ет", "py": "вздыха́ть", "gl": "sighs"},
-      {"zh": "."}
-     ]
+      {"zh": "заберёт", "py": "забра́ть", "gl": "will take away"},
+      {"zh": " "},
+      {"zh": "меня́", "py": "я", "gl": "me"},
+      {"zh": "!»"}
+     ],
+     "start": 438.23,
+     "end": 442.51
     }
    ]
   },
   {
    "id": "p31",
-   "type": "heading",
+   "type": "para",
    "sentences": [
     {
-     "id": "s103",
-     "zh": "Что же спеть?",
-     "en": "So what should he sing?",
+     "id": "s131",
+     "zh": "Он сове́тует альбо́м Hoosli с рожде́ственскими пе́снями.",
+     "en": "He recommends Hoosli's album of Christmas songs.",
      "segments": [
-      {"zh": "Что", "py": "что", "gl": "what"},
+      {"zh": "Он", "py": "он", "gl": "he"},
       {"zh": " "},
-      {"zh": "же", "py": "же", "gl": "(emphasis)"},
+      {"zh": "сове́тует", "py": "сове́товать", "gl": "recommends"},
       {"zh": " "},
-      {"zh": "спеть", "py": "спеть", "gl": "to sing"},
-      {"zh": "?"}
+      {"zh": "альбо́м", "py": "альбо́м", "gl": "album"},
+      {"zh": " "},
+      {"zh": "Hoosli", "py": "Hoosli", "gl": "the band Hoosli"},
+      {"zh": " "},
+      {"zh": "с", "py": "с", "gl": "with"},
+      {"zh": " "},
+      {"zh": "рожде́ственскими", "py": "рожде́ственский", "gl": "Christmas"},
+      {"zh": " "},
+      {"zh": "пе́снями", "py": "пе́сня", "gl": "songs (instr.)"},
+      {"zh": "."}
+     ],
+     "start": 442.76,
+     "end": 446.73
+    },
+    {
+     "id": "s132",
+     "zh": "Его́ сто́ит купи́ть и слу́шать ка́ждый год.",
+     "en": "It's worth buying and listening to every year.",
+     "segments": [
+      {"zh": "Его́", "py": "он", "gl": "it"},
+      {"zh": " "},
+      {"zh": "сто́ит", "py": "сто́ить", "gl": "is worth"},
+      {"zh": " "},
+      {"zh": "купи́ть", "py": "купи́ть", "gl": "to buy"},
+      {"zh": " "},
+      {"zh": "и", "py": "и", "gl": "and"},
+      {"zh": " "},
+      {"zh": "слу́шать", "py": "слу́шать", "gl": "to listen to"},
+      {"zh": " "},
+      {"zh": "ка́ждый", "py": "ка́ждый", "gl": "every"},
+      {"zh": " "},
+      {"zh": "год", "py": "год", "gl": "year"},
+      {"zh": "."}
+     ],
+     "start": 446.82,
+     "end": 450.15
+    },
+    {
+     "id": "s133",
+     "zh": "На второ́м ме́сте — Fred Penner.",
+     "en": "In second place is Fred Penner.",
+     "segments": [
+      {"zh": "На", "py": "на", "gl": "in, on"},
+      {"zh": " "},
+      {"zh": "второ́м", "py": "второ́й", "gl": "second"},
+      {"zh": " "},
+      {"zh": "ме́сте", "py": "ме́сто", "gl": "place"},
+      {"zh": " — "},
+      {"zh": "Fred", "py": "Fred", "gl": "Fred (name)"},
+      {"zh": " "},
+      {"zh": "Penner", "py": "Penner", "gl": "the singer Fred Penner"},
+      {"zh": "."}
+     ],
+     "start": 450.54,
+     "end": 451.67
+    },
+    {
+     "id": "s134",
+     "zh": "Он хорош для семе́й.",
+     "en": "He's good for families.",
+     "segments": [
+      {"zh": "Он", "py": "он", "gl": "he"},
+      {"zh": " "},
+      {"zh": "хорош", "py": "хоро́ший", "gl": "good"},
+      {"zh": " "},
+      {"zh": "для", "py": "для", "gl": "for"},
+      {"zh": " "},
+      {"zh": "семе́й", "py": "семья́", "gl": "families"},
+      {"zh": "."}
+     ],
+     "start": 452.86,
+     "end": 454.51
+    },
+    {
+     "id": "s135",
+     "zh": "Ещё Сти́вен немно́го отстал в декабрьских бараба́нных заня́тиях.",
+     "en": "Steven has also fallen a bit behind on his December drum lessons.",
+     "segments": [
+      {"zh": "Ещё", "py": "ещё", "gl": "also"},
+      {"zh": " "},
+      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
+      {"zh": " "},
+      {"zh": "немно́го", "py": "немно́го", "gl": "a little"},
+      {"zh": " "},
+      {"zh": "отстал", "py": "отста́ть", "gl": "fell behind"},
+      {"zh": " "},
+      {"zh": "в", "py": "в", "gl": "in"},
+      {"zh": " "},
+      {"zh": "декабрьских", "py": "дека́брьский", "gl": "December"},
+      {"zh": " "},
+      {"zh": "бараба́нных", "py": "бараба́нный", "gl": "drum"},
+      {"zh": " "},
+      {"zh": "заня́тиях", "py": "заня́тие", "gl": "lessons"},
+      {"zh": "."}
+     ],
+     "start": 454.88,
+     "end": 459.07
+    },
+    {
+     "id": "s136",
+     "zh": "Он хо́чет нагна́ть в выходны́е.",
+     "en": "He wants to catch up over the weekend.",
+     "segments": [
+      {"zh": "Он", "py": "он", "gl": "he"},
+      {"zh": " "},
+      {"zh": "хо́чет", "py": "хоте́ть", "gl": "wants"},
+      {"zh": " "},
+      {"zh": "нагна́ть", "py": "нагна́ть", "gl": "to catch up"},
+      {"zh": " "},
+      {"zh": "в", "py": "в", "gl": "on, over"},
+      {"zh": " "},
+      {"zh": "выходны́е", "py": "выходны́е", "gl": "the weekend"},
+      {"zh": "."}
      ]
     }
    ]
   },
   {
    "id": "p32",
-   "type": "para",
+   "type": "heading",
    "sentences": [
     {
-     "id": "s104",
-     "zh": "Наконе́ц у Сти́вена мно́го пе́сен на вы́бор.",
-     "en": "At last, Steven has lots of songs to choose from.",
+     "id": "s137",
+     "zh": "Гла́вное",
+     "en": "The main thing",
      "segments": [
-      {"zh": "Наконе́ц", "py": "наконе́ц", "gl": "at last"},
-      {"zh": " "},
-      {"zh": "у", "py": "у", "gl": "at, has (with gen.)"},
-      {"zh": " "},
-      {"zh": "Сти́вена", "py": "Сти́вен", "gl": "Steven (gen.)"},
-      {"zh": " "},
-      {"zh": "мно́го", "py": "мно́го", "gl": "many, a lot"},
-      {"zh": " "},
-      {"zh": "пе́сен", "py": "пе́сня", "gl": "songs (gen. pl.)"},
-      {"zh": " "},
-      {"zh": "на", "py": "на", "gl": "for"},
-      {"zh": " "},
-      {"zh": "вы́бор", "py": "вы́бор", "gl": "choice"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s105",
-     "zh": "Он спра́шивает себя́: «Ну что, каки́е мы бу́дем петь?»",
-     "en": "He asks himself, \"Well then, which ones are we going to sing?\"",
-     "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "спра́шивает", "py": "спра́шивать", "gl": "asks"},
-      {"zh": " "},
-      {"zh": "себя́", "py": "себя́", "gl": "himself"},
-      {"zh": ": «"},
-      {"zh": "Ну", "py": "ну", "gl": "well"},
-      {"zh": " "},
-      {"zh": "что", "py": "что", "gl": "then, so"},
-      {"zh": ", "},
-      {"zh": "каки́е", "py": "како́й", "gl": "which ones"},
-      {"zh": " "},
-      {"zh": "мы", "py": "мы", "gl": "we"},
-      {"zh": " "},
-      {"zh": "бу́дем", "py": "быть", "gl": "will (future aux.)"},
-      {"zh": " "},
-      {"zh": "петь", "py": "петь", "gl": "to sing"},
-      {"zh": "?»"}
-     ]
+      {"zh": "Гла́вное", "py": "гла́вное", "gl": "the main thing"}
+     ],
+     "start": 460.2,
+     "end": 461.31
     }
    ]
   },
@@ -2134,687 +3070,136 @@
    "type": "para",
    "sentences": [
     {
-     "id": "s106",
-     "zh": "Он понима́ет, как э́то выглядит со стороны́.",
-     "en": "He realizes how this looks from the outside.",
+     "id": "s138",
+     "zh": "Ёлки убра́ли, ве́тер был злой.",
+     "en": "The Christmas trees were taken down, and the wind was fierce.",
      "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
+      {"zh": "Ёлки", "py": "ёлка", "gl": "Christmas trees"},
       {"zh": " "},
-      {"zh": "понима́ет", "py": "понима́ть", "gl": "realizes"},
+      {"zh": "убра́ли", "py": "убра́ть", "gl": "took down (past)"},
       {"zh": ", "},
-      {"zh": "как", "py": "как", "gl": "how"},
+      {"zh": "ве́тер", "py": "ве́тер", "gl": "wind"},
       {"zh": " "},
-      {"zh": "э́то", "py": "э́то", "gl": "this"},
+      {"zh": "был", "py": "быть", "gl": "was"},
       {"zh": " "},
-      {"zh": "выглядит", "py": "вы́глядеть", "gl": "looks"},
-      {"zh": " "},
-      {"zh": "со", "py": "с", "gl": "from"},
-      {"zh": " "},
-      {"zh": "стороны́", "py": "сторона́", "gl": "side (gen.)"},
+      {"zh": "злой", "py": "злой", "gl": "fierce"},
       {"zh": "."}
-     ]
+     ],
+     "start": 461.44,
+     "end": 464.02
     },
     {
-     "id": "s107",
-     "zh": "Он говори́т: «Хорошо́, что сейча́с никто́ не смо́трит. А то бы́ло бы о́чень нело́вко». (Приве́т всем, кто смо́трит сейча́с!)",
-     "en": "He says, \"It's a good thing nobody's watching right now. Otherwise it would be really awkward.\" (Hi to everyone who's watching right now!)",
-     "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "говори́т", "py": "говори́ть", "gl": "says"},
-      {"zh": ": «"},
-      {"zh": "Хорошо́", "py": "хорошо́", "gl": "it's good"},
-      {"zh": ", "},
-      {"zh": "что", "py": "что", "gl": "that"},
-      {"zh": " "},
-      {"zh": "сейча́с", "py": "сейча́с", "gl": "now"},
-      {"zh": " "},
-      {"zh": "никто́", "py": "никто́", "gl": "nobody"},
-      {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "not"},
-      {"zh": " "},
-      {"zh": "смо́трит", "py": "смотре́ть", "gl": "is watching"},
-      {"zh": ". "},
-      {"zh": "А", "py": "а", "gl": "and, but"},
-      {"zh": " "},
-      {"zh": "то", "py": "то", "gl": "otherwise (а то)"},
-      {"zh": " "},
-      {"zh": "бы́ло", "py": "быть", "gl": "would be (past)"},
-      {"zh": " "},
-      {"zh": "бы", "py": "бы", "gl": "would (conditional)"},
-      {"zh": " "},
-      {"zh": "о́чень", "py": "о́чень", "gl": "very"},
-      {"zh": " "},
-      {"zh": "нело́вко", "py": "нело́вко", "gl": "awkward"},
-      {"zh": "». ("},
-      {"zh": "Приве́т", "py": "приве́т", "gl": "hi"},
-      {"zh": " "},
-      {"zh": "всем", "py": "весь", "gl": "everyone (dat.)"},
-      {"zh": ", "},
-      {"zh": "кто", "py": "кто", "gl": "who"},
-      {"zh": " "},
-      {"zh": "смо́трит", "py": "смотре́ть", "gl": "is watching"},
-      {"zh": " "},
-      {"zh": "сейча́с", "py": "сейча́с", "gl": "now"},
-      {"zh": "!)"}
-     ]
-    }
-   ]
-  },
-  {
-   "id": "p34",
-   "type": "para",
-   "sentences": [
-    {
-     "id": "s108",
-     "zh": "Пото́м он начина́ет выбира́ть.",
-     "en": "Then he starts choosing.",
-     "segments": [
-      {"zh": "Пото́м", "py": "пото́м", "gl": "then"},
-      {"zh": " "},
-      {"zh": "он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "начина́ет", "py": "начина́ть", "gl": "starts"},
-      {"zh": " "},
-      {"zh": "выбира́ть", "py": "выбира́ть", "gl": "to choose"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s109",
-     "zh": "Одну́ пе́сню он называ́ет вслух: «До́брый ве́чер тебе́».",
-     "en": "He says one song's title out loud: \"Good Evening to You.\"",
-     "segments": [
-      {"zh": "Одну́", "py": "оди́н", "gl": "one (acc.)"},
-      {"zh": " "},
-      {"zh": "пе́сню", "py": "пе́сня", "gl": "song (acc.)"},
-      {"zh": " "},
-      {"zh": "он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "называ́ет", "py": "называ́ть", "gl": "names"},
-      {"zh": " "},
-      {"zh": "вслух", "py": "вслух", "gl": "out loud"},
-      {"zh": ": «"},
-      {"zh": "До́брый", "py": "до́брый", "gl": "good"},
-      {"zh": " "},
-      {"zh": "ве́чер", "py": "ве́чер", "gl": "evening"},
-      {"zh": " "},
-      {"zh": "тебе́", "py": "ты", "gl": "to you (dat.)"},
-      {"zh": "»."}
-     ]
-    },
-    {
-     "id": "s110",
-     "zh": "Другие он отклады́вает в сто́рону.",
-     "en": "He sets the others aside.",
-     "segments": [
-      {"zh": "Другие", "py": "друго́й", "gl": "others"},
-      {"zh": " "},
-      {"zh": "он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "отклады́вает", "py": "откла́дывать", "gl": "puts aside"},
-      {"zh": " "},
-      {"zh": "в", "py": "в", "gl": "to"},
-      {"zh": " "},
-      {"zh": "сто́рону", "py": "сторона́", "gl": "side (acc.)"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s111",
-     "zh": "Он говори́т: «Э́ту не на́до. И э́ту не на́до».",
-     "en": "He says, \"Not this one. And not this one.\"",
-     "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "говори́т", "py": "говори́ть", "gl": "says"},
-      {"zh": ": «"},
-      {"zh": "Э́ту", "py": "э́тот", "gl": "this one (acc.)"},
-      {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "not"},
-      {"zh": " "},
-      {"zh": "на́до", "py": "на́до", "gl": "needed"},
-      {"zh": ". "},
-      {"zh": "И", "py": "и", "gl": "and"},
-      {"zh": " "},
-      {"zh": "э́ту", "py": "э́тот", "gl": "this one (acc.)"},
-      {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "not"},
-      {"zh": " "},
-      {"zh": "на́до", "py": "на́до", "gl": "needed"},
-      {"zh": "»."}
-     ]
-    }
-   ]
-  },
-  {
-   "id": "p35",
-   "type": "para",
-   "sentences": [
-    {
-     "id": "s112",
-     "zh": "Пото́м Сти́вен говори́т гла́вное: «Беда́ в том, что я почти́ не уме́ю чита́ть по-украи́нски».",
-     "en": "Then Steven says the main thing: \"The problem is that I can barely read Ukrainian.\"",
-     "segments": [
-      {"zh": "Пото́м", "py": "пото́м", "gl": "then"},
-      {"zh": " "},
-      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
-      {"zh": " "},
-      {"zh": "говори́т", "py": "говори́ть", "gl": "says"},
-      {"zh": " "},
-      {"zh": "гла́вное", "py": "гла́вное", "gl": "the main thing"},
-      {"zh": ": «"},
-      {"zh": "Беда́", "py": "беда́", "gl": "problem, trouble"},
-      {"zh": " "},
-      {"zh": "в", "py": "в", "gl": "in"},
-      {"zh": " "},
-      {"zh": "том", "py": "то", "gl": "that (prep.)"},
-      {"zh": ", "},
-      {"zh": "что", "py": "что", "gl": "that"},
-      {"zh": " "},
-      {"zh": "я", "py": "я", "gl": "I"},
-      {"zh": " "},
-      {"zh": "почти́", "py": "почти́", "gl": "almost"},
-      {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "not"},
-      {"zh": " "},
-      {"zh": "уме́ю", "py": "уме́ть", "gl": "can, know how"},
-      {"zh": " "},
-      {"zh": "чита́ть", "py": "чита́ть", "gl": "to read"},
-      {"zh": " "},
-      {"zh": "по-украи́нски", "py": "по-украи́нски", "gl": "in Ukrainian"},
-      {"zh": "»."}
-     ]
-    },
-    {
-     "id": "s113",
-     "zh": "Э́то язы́к его́ предков.",
-     "en": "It's the language of his ancestors.",
-     "segments": [
-      {"zh": "Э́то", "py": "э́то", "gl": "it, this"},
-      {"zh": " "},
-      {"zh": "язы́к", "py": "язы́к", "gl": "language"},
-      {"zh": " "},
-      {"zh": "его́", "py": "его́", "gl": "his"},
-      {"zh": " "},
-      {"zh": "предков", "py": "пре́док", "gl": "ancestors (gen. pl.)"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s114",
-     "zh": "Предки — э́то давно́ жи́вшие ро́дственники: пра́дедушки и пра́бабушки.",
-     "en": "Ancestors are relatives who lived long ago: great-grandfathers and great-grandmothers.",
-     "segments": [
-      {"zh": "Предки", "py": "пре́док", "gl": "ancestors"},
-      {"zh": " — "},
-      {"zh": "э́то", "py": "э́то", "gl": "are, this is"},
-      {"zh": " "},
-      {"zh": "давно́", "py": "давно́", "gl": "long ago"},
-      {"zh": " "},
-      {"zh": "жи́вшие", "py": "жить", "gl": "who lived (participle)"},
-      {"zh": " "},
-      {"zh": "ро́дственники", "py": "ро́дственник", "gl": "relatives"},
-      {"zh": ": "},
-      {"zh": "пра́дедушки", "py": "пра́дедушка", "gl": "great-grandfathers"},
-      {"zh": " "},
-      {"zh": "и", "py": "и", "gl": "and"},
-      {"zh": " "},
-      {"zh": "пра́бабушки", "py": "пра́бабушка", "gl": "great-grandmothers"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s115",
-     "zh": "Но чита́ть на нём ему́ тру́дно.",
-     "en": "But reading it is hard for him.",
+     "id": "s139",
+     "zh": "Но полугоди́е ко́нчилось, Са́нта вы́летел, и Сти́вен спел не́сколько ко́лядок мимо но́т.",
+     "en": "But the half-year has ended, Santa has taken off, and Steven sang a few carols off-key.",
      "segments": [
       {"zh": "Но", "py": "но", "gl": "but"},
       {"zh": " "},
-      {"zh": "чита́ть", "py": "чита́ть", "gl": "to read"},
+      {"zh": "полугоди́е", "py": "полугоди́е", "gl": "half-year"},
       {"zh": " "},
-      {"zh": "на", "py": "на", "gl": "in"},
+      {"zh": "ко́нчилось", "py": "ко́нчиться", "gl": "ended (past)"},
+      {"zh": ", "},
+      {"zh": "Са́нта", "py": "Са́нта", "gl": "Santa"},
       {"zh": " "},
-      {"zh": "нём", "py": "он", "gl": "it (prep.)"},
+      {"zh": "вы́летел", "py": "вы́лететь", "gl": "took off (past)"},
+      {"zh": ", "},
+      {"zh": "и", "py": "и", "gl": "and"},
       {"zh": " "},
-      {"zh": "ему́", "py": "он", "gl": "for him (dat.)"},
-      {"zh": " "},
-      {"zh": "тру́дно", "py": "тру́дно", "gl": "hard"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s116",
-     "zh": "Поэ́тому вы́бор идёт так до́лго.",
-     "en": "That's why choosing takes so long.",
-     "segments": [
-      {"zh": "Поэ́тому", "py": "поэ́тому", "gl": "that's why"},
-      {"zh": " "},
-      {"zh": "вы́бор", "py": "вы́бор", "gl": "choice, choosing"},
-      {"zh": " "},
-      {"zh": "идёт", "py": "идти́", "gl": "goes on"},
-      {"zh": " "},
-      {"zh": "так", "py": "так", "gl": "so"},
-      {"zh": " "},
-      {"zh": "до́лго", "py": "до́лго", "gl": "long"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s117",
-     "zh": "Сти́вен выбира́ет не са́мые краси́вые пе́сни.",
-     "en": "Steven doesn't pick the most beautiful songs.",
-     "segments": [
       {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
       {"zh": " "},
-      {"zh": "выбира́ет", "py": "выбира́ть", "gl": "chooses"},
+      {"zh": "спел", "py": "спеть", "gl": "sang (past)"},
       {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "not"},
+      {"zh": "не́сколько", "py": "не́сколько", "gl": "a few"},
       {"zh": " "},
-      {"zh": "са́мые", "py": "са́мый", "gl": "the most"},
+      {"zh": "ко́лядок", "py": "коля́дка", "gl": "carols (gen. pl.)"},
       {"zh": " "},
-      {"zh": "краси́вые", "py": "краси́вый", "gl": "beautiful"},
+      {"zh": "мимо", "py": "ми́мо", "gl": "off (missing)"},
       {"zh": " "},
-      {"zh": "пе́сни", "py": "пе́сня", "gl": "songs (acc.)"},
+      {"zh": "но́т", "py": "но́та", "gl": "notes (gen. pl.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 464.02,
+     "end": 470.87
     },
     {
-     "id": "s118",
-     "zh": "Он выбира́ет те, кото́рые смо́жет спеть до конца́.",
-     "en": "He picks the ones he'll be able to sing all the way through.",
-     "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "выбира́ет", "py": "выбира́ть", "gl": "chooses"},
-      {"zh": " "},
-      {"zh": "те", "py": "тот", "gl": "those"},
-      {"zh": ", "},
-      {"zh": "кото́рые", "py": "кото́рый", "gl": "which"},
-      {"zh": " "},
-      {"zh": "смо́жет", "py": "смочь", "gl": "will be able"},
-      {"zh": " "},
-      {"zh": "спеть", "py": "спеть", "gl": "to sing"},
-      {"zh": " "},
-      {"zh": "до", "py": "до", "gl": "until, to"},
-      {"zh": " "},
-      {"zh": "конца́", "py": "коне́ц", "gl": "end (gen.)"},
-      {"zh": "."}
-     ]
-    }
-   ]
-  },
-  {
-   "id": "p36",
-   "type": "heading",
-   "sentences": [
-    {
-     "id": "s119",
-     "zh": "⏱ Вре́мя вышло",
-     "en": "⏱ Time's up",
-     "segments": [
-      {"zh": "⏱ "},
-      {"zh": "Вре́мя", "py": "вре́мя", "gl": "time"},
-      {"zh": " "},
-      {"zh": "вышло", "py": "вы́йти", "gl": "ran out (past)"}
-     ]
-    }
-   ]
-  },
-  {
-   "id": "p37",
-   "type": "para",
-   "sentences": [
-    {
-     "id": "s120",
-     "zh": "Сти́вен почти́ собра́л спи́сок.",
-     "en": "Steven has almost put together the list.",
-     "segments": [
-      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven (name)"},
-      {"zh": " "},
-      {"zh": "почти́", "py": "почти́", "gl": "almost"},
-      {"zh": " "},
-      {"zh": "собра́л", "py": "собра́ть", "gl": "put together (past)"},
-      {"zh": " "},
-      {"zh": "спи́сок", "py": "спи́сок", "gl": "list"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s121",
-     "zh": "Вдруг он смо́трит на часы́.",
-     "en": "Suddenly he looks at the clock.",
-     "segments": [
-      {"zh": "Вдруг", "py": "вдруг", "gl": "suddenly"},
-      {"zh": " "},
-      {"zh": "он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "смо́трит", "py": "смотре́ть", "gl": "looks"},
-      {"zh": " "},
-      {"zh": "на", "py": "на", "gl": "at"},
-      {"zh": " "},
-      {"zh": "часы́", "py": "часы́", "gl": "clock, watch"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s122",
-     "zh": "Он спра́шивает: «У меня́ ещё есть вре́мя? Ско́лько я уже́ пишу́?»",
-     "en": "He asks: \"Do I still have time? How long have I been writing?\"",
-     "segments": [
-      {"zh": "Он", "py": "он", "gl": "he"},
-      {"zh": " "},
-      {"zh": "спра́шивает", "py": "спра́шивать", "gl": "asks"},
-      {"zh": ": «"},
-      {"zh": "У", "py": "у", "gl": "at, by (\"I have\")"},
-      {"zh": " "},
-      {"zh": "меня́", "py": "я", "gl": "me (gen.)"},
-      {"zh": " "},
-      {"zh": "ещё", "py": "ещё", "gl": "still"},
-      {"zh": " "},
-      {"zh": "есть", "py": "есть", "gl": "there is (\"have\")"},
-      {"zh": " "},
-      {"zh": "вре́мя", "py": "вре́мя", "gl": "time"},
-      {"zh": "? "},
-      {"zh": "Ско́лько", "py": "ско́лько", "gl": "how much, how long"},
-      {"zh": " "},
-      {"zh": "я", "py": "я", "gl": "I"},
-      {"zh": " "},
-      {"zh": "уже́", "py": "уже́", "gl": "already"},
-      {"zh": " "},
-      {"zh": "пишу́", "py": "писа́ть", "gl": "have been writing"},
-      {"zh": "?»"}
-     ]
-    }
-   ]
-  },
-  {
-   "id": "p38",
-   "type": "para",
-   "sentences": [
-    {
-     "id": "s123",
-     "zh": "Отве́т: 12 мину́т.",
-     "en": "Answer: 12 minutes.",
-     "segments": [
-      {"zh": "Отве́т", "py": "отве́т", "gl": "answer"},
-      {"zh": ": "},
-      {"zh": "12", "py": "12"},
-      {"zh": " "},
-      {"zh": "мину́т", "py": "мину́та", "gl": "minutes (gen. pl.)"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s124",
-     "zh": "Сти́вен говори́т: «Ой, на́до остановиться».",
-     "en": "Steven says: \"Oh, I need to stop.\"",
-     "segments": [
-      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven (name)"},
-      {"zh": " "},
-      {"zh": "говори́т", "py": "говори́ть", "gl": "says"},
-      {"zh": ": «"},
-      {"zh": "Ой", "py": "ой", "gl": "oh"},
-      {"zh": ", "},
-      {"zh": "на́до", "py": "на́до", "gl": "need to"},
-      {"zh": " "},
-      {"zh": "остановиться", "py": "останови́ться", "gl": "to stop"},
-      {"zh": "»."}
-     ]
-    }
-   ]
-  },
-  {
-   "id": "p39",
-   "type": "para",
-   "sentences": [
-    {
-     "id": "s125",
-     "zh": "Вы́пуск конча́ется про́сто тем, что за́пись остана́вливается.",
-     "en": "The episode ends simply with the recording stopping.",
-     "segments": [
-      {"zh": "Вы́пуск", "py": "вы́пуск", "gl": "episode"},
-      {"zh": " "},
-      {"zh": "конча́ется", "py": "конча́ться", "gl": "ends"},
-      {"zh": " "},
-      {"zh": "про́сто", "py": "про́сто", "gl": "simply"},
-      {"zh": " "},
-      {"zh": "тем", "py": "то", "gl": "with the fact (instr.)"},
-      {"zh": ", "},
-      {"zh": "что", "py": "что", "gl": "that"},
-      {"zh": " "},
-      {"zh": "за́пись", "py": "за́пись", "gl": "recording"},
-      {"zh": " "},
-      {"zh": "остана́вливается", "py": "остана́вливаться", "gl": "stops"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s126",
-     "zh": "Нет ни гро́мкого конца́, ни проща́ния.",
-     "en": "There is no big ending and no goodbye.",
-     "segments": [
-      {"zh": "Нет", "py": "нет", "gl": "there is no"},
-      {"zh": " "},
-      {"zh": "ни", "py": "ни", "gl": "neither, nor"},
-      {"zh": " "},
-      {"zh": "гро́мкого", "py": "гро́мкий", "gl": "loud, big"},
-      {"zh": " "},
-      {"zh": "конца́", "py": "коне́ц", "gl": "ending (gen.)"},
-      {"zh": ", "},
-      {"zh": "ни", "py": "ни", "gl": "nor"},
-      {"zh": " "},
-      {"zh": "проща́ния", "py": "проща́ние", "gl": "goodbye (gen.)"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s127",
-     "zh": "Э́то да́же подхо́дит.",
-     "en": "That even fits.",
-     "segments": [
-      {"zh": "Э́то", "py": "э́то", "gl": "that, this"},
-      {"zh": " "},
-      {"zh": "да́же", "py": "да́же", "gl": "even"},
-      {"zh": " "},
-      {"zh": "подхо́дит", "py": "подходи́ть", "gl": "fits, suits"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s128",
-     "zh": "Ведь весь вы́пуск — про то, как всё де́лается.",
-     "en": "After all, the whole episode is about how everything gets made.",
-     "segments": [
-      {"zh": "Ведь", "py": "ведь", "gl": "after all"},
-      {"zh": " "},
-      {"zh": "весь", "py": "весь", "gl": "whole, entire"},
-      {"zh": " "},
-      {"zh": "вы́пуск", "py": "вы́пуск", "gl": "episode"},
-      {"zh": " — "},
-      {"zh": "про", "py": "про", "gl": "about"},
-      {"zh": " "},
-      {"zh": "то", "py": "то", "gl": "that"},
-      {"zh": ", "},
-      {"zh": "как", "py": "как", "gl": "how"},
-      {"zh": " "},
-      {"zh": "всё", "py": "всё", "gl": "everything"},
-      {"zh": " "},
-      {"zh": "де́лается", "py": "де́латься", "gl": "gets made, is done"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s129",
-     "zh": "Мы слы́шим не гото́вый пода́рок, а то, как его́ упако́вывают.",
-     "en": "We don't hear a finished gift, but rather how it is being wrapped.",
-     "segments": [
-      {"zh": "Мы", "py": "мы", "gl": "we"},
-      {"zh": " "},
-      {"zh": "слы́шим", "py": "слы́шать", "gl": "hear"},
-      {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "not"},
-      {"zh": " "},
-      {"zh": "гото́вый", "py": "гото́вый", "gl": "finished, ready"},
-      {"zh": " "},
-      {"zh": "пода́рок", "py": "пода́рок", "gl": "gift"},
-      {"zh": ", "},
-      {"zh": "а", "py": "а", "gl": "but rather"},
-      {"zh": " "},
-      {"zh": "то", "py": "то", "gl": "that"},
-      {"zh": ", "},
-      {"zh": "как", "py": "как", "gl": "how"},
-      {"zh": " "},
-      {"zh": "его́", "py": "он", "gl": "it (acc.)"},
-      {"zh": " "},
-      {"zh": "упако́вывают", "py": "упако́вывать", "gl": "are wrapping"},
-      {"zh": "."}
-     ]
-    }
-   ]
-  },
-  {
-   "id": "p40",
-   "type": "heading",
-   "sentences": [
-    {
-     "id": "s130",
-     "zh": "Гла́вная мысль",
-     "en": "The main idea",
-     "segments": [
-      {"zh": "Гла́вная", "py": "гла́вный", "gl": "main"},
-      {"zh": " "},
-      {"zh": "мысль", "py": "мысль", "gl": "idea, thought"}
-     ]
-    }
-   ]
-  },
-  {
-   "id": "p41",
-   "type": "para",
-   "sentences": [
-    {
-     "id": "s131",
-     "zh": "Иногда́ са́мое прия́тное в тради́ции — найти́ её сно́ва.",
-     "en": "Sometimes the nicest thing about a tradition is finding it again.",
-     "segments": [
-      {"zh": "Иногда́", "py": "иногда́", "gl": "sometimes"},
-      {"zh": " "},
-      {"zh": "са́мое", "py": "са́мый", "gl": "the most"},
-      {"zh": " "},
-      {"zh": "прия́тное", "py": "прия́тный", "gl": "pleasant (thing)"},
-      {"zh": " "},
-      {"zh": "в", "py": "в", "gl": "in"},
-      {"zh": " "},
-      {"zh": "тради́ции", "py": "тради́ция", "gl": "tradition (prep.)"},
-      {"zh": " — "},
-      {"zh": "найти́", "py": "найти́", "gl": "to find"},
-      {"zh": " "},
-      {"zh": "её", "py": "она́", "gl": "it (acc.)"},
-      {"zh": " "},
-      {"zh": "сно́ва", "py": "сно́ва", "gl": "again"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s132",
-     "zh": "Для э́того нужны́ пыльные кни́ги с пе́снями.",
-     "en": "For that you need dusty songbooks.",
-     "segments": [
-      {"zh": "Для", "py": "для", "gl": "for"},
-      {"zh": " "},
-      {"zh": "э́того", "py": "э́то", "gl": "this (gen.)"},
-      {"zh": " "},
-      {"zh": "нужны́", "py": "ну́жный", "gl": "needed"},
-      {"zh": " "},
-      {"zh": "пыльные", "py": "пы́льный", "gl": "dusty"},
-      {"zh": " "},
-      {"zh": "кни́ги", "py": "кни́га", "gl": "books"},
-      {"zh": " "},
-      {"zh": "с", "py": "с", "gl": "with"},
-      {"zh": " "},
-      {"zh": "пе́снями", "py": "пе́сня", "gl": "songs (instr.)"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s133",
-     "zh": "Нужны́ мело́дии, кото́рые ты почти́ забы́л.",
-     "en": "You need melodies you've almost forgotten.",
-     "segments": [
-      {"zh": "Нужны́", "py": "ну́жный", "gl": "needed"},
-      {"zh": " "},
-      {"zh": "мело́дии", "py": "мело́дия", "gl": "melodies"},
-      {"zh": ", "},
-      {"zh": "кото́рые", "py": "кото́рый", "gl": "which, that"},
-      {"zh": " "},
-      {"zh": "ты", "py": "ты", "gl": "you"},
-      {"zh": " "},
-      {"zh": "почти́", "py": "почти́", "gl": "almost"},
-      {"zh": " "},
-      {"zh": "забы́л", "py": "забы́ть", "gl": "forgot (past)"},
-      {"zh": "."}
-     ]
-    },
-    {
-     "id": "s134",
-     "zh": "Нужен украи́нский язы́к, кото́рый ты чита́ешь с трудо́м.",
-     "en": "You need Ukrainian, which you read with difficulty.",
-     "segments": [
-      {"zh": "Нужен", "py": "ну́жный", "gl": "needed"},
-      {"zh": " "},
-      {"zh": "украи́нский", "py": "украи́нский", "gl": "Ukrainian"},
-      {"zh": " "},
-      {"zh": "язы́к", "py": "язы́к", "gl": "language"},
-      {"zh": ", "},
-      {"zh": "кото́рый", "py": "кото́рый", "gl": "which"},
-      {"zh": " "},
-      {"zh": "ты", "py": "ты", "gl": "you"},
-      {"zh": " "},
-      {"zh": "чита́ешь", "py": "чита́ть", "gl": "read"},
-      {"zh": " "},
-      {"zh": "с", "py": "с", "gl": "with"},
-      {"zh": " "},
-      {"zh": "трудо́м", "py": "труд", "gl": "difficulty (instr.)"},
-      {"zh": "."}
-     ]
-    }
-   ]
-  },
-  {
-   "id": "p42",
-   "type": "para",
-   "sentences": [
-    {
-     "id": "s135",
-     "zh": "С Рождество́м из Пеки́на!",
-     "en": "Merry Christmas from Beijing!",
+     "id": "s140",
+     "zh": "С Рождество́м!",
+     "en": "Merry Christmas!",
      "segments": [
       {"zh": "С", "py": "с", "gl": "with (greeting)"},
       {"zh": " "},
       {"zh": "Рождество́м", "py": "Рождество́", "gl": "Christmas (instr.)"},
-      {"zh": " "},
-      {"zh": "из", "py": "из", "gl": "from"},
-      {"zh": " "},
-      {"zh": "Пеки́на", "py": "Пеки́н", "gl": "Beijing (gen.)"},
       {"zh": "!"}
-     ]
+     ],
+     "start": 470.94,
+     "end": 472.31
+    },
+    {
+     "id": "s141",
+     "zh": "Спаси́бо, что слу́шали.",
+     "en": "Thank you for listening.",
+     "segments": [
+      {"zh": "Спаси́бо", "py": "спаси́бо", "gl": "thank you"},
+      {"zh": ", "},
+      {"zh": "что", "py": "что", "gl": "that / for"},
+      {"zh": " "},
+      {"zh": "слу́шали", "py": "слу́шать", "gl": "listened (past)"},
+      {"zh": "."}
+     ],
+     "start": 472.38,
+     "end": 474.21
+    },
+    {
+     "id": "s142",
+     "zh": "Хоти́те помо́чь переда́че?",
+     "en": "Do you want to help the show?",
+     "segments": [
+      {"zh": "Хоти́те", "py": "хоте́ть", "gl": "want"},
+      {"zh": " "},
+      {"zh": "помо́чь", "py": "помо́чь", "gl": "to help"},
+      {"zh": " "},
+      {"zh": "переда́че", "py": "переда́ча", "gl": "show (dat.)"},
+      {"zh": "?"}
+     ],
+     "start": 474.56,
+     "end": 476.53
+    },
+    {
+     "id": "s143",
+     "zh": "Ссы́лка на PayPal есть в описа́нии.",
+     "en": "There's a PayPal link in the description.",
+     "segments": [
+      {"zh": "Ссы́лка", "py": "ссы́лка", "gl": "link"},
+      {"zh": " "},
+      {"zh": "на", "py": "на", "gl": "to"},
+      {"zh": " "},
+      {"zh": "PayPal", "py": "PayPal", "gl": "the service PayPal"},
+      {"zh": " "},
+      {"zh": "есть", "py": "есть", "gl": "there is"},
+      {"zh": " "},
+      {"zh": "в", "py": "в", "gl": "in"},
+      {"zh": " "},
+      {"zh": "описа́нии", "py": "описа́ние", "gl": "description (prep.)"},
+      {"zh": "."}
+     ],
+     "start": 476.76,
+     "end": 479.71
     }
    ]
   }
  ],
  "vocab": [
-  {"zh": "коля́дка", "en": "a traditional Christmas carol"},
   {"zh": "Рождество́", "en": "Christmas"},
-  {"zh": "за кулиса́ми", "en": "behind the scenes"},
-  {"zh": "диктофо́н", "en": "a recorder"},
-  {"zh": "мело́дия", "en": "a tune"},
-  {"zh": "а́нгел", "en": "an angel"},
-  {"zh": "кни́га", "en": "a book"},
-  {"zh": "сбо́рник", "en": "a collection (of songs or stories)"},
-  {"zh": "наро́дные пе́сни", "en": "folk songs"},
-  {"zh": "шу́тка", "en": "a joke"},
-  {"zh": "по́иски", "en": "a search"},
-  {"zh": "тради́ция", "en": "a tradition"}
+  {"zh": "ёлка", "en": "Christmas tree"},
+  {"zh": "ве́тер", "en": "wind"},
+  {"zh": "студе́нт", "en": "university student"},
+  {"zh": "оце́нка", "en": "grade, mark"},
+  {"zh": "о́блако", "en": "cloud (online storage)"},
+  {"zh": "полугоди́е", "en": "semester, half a year"},
+  {"zh": "колле́га", "en": "coworker"},
+  {"zh": "ко́лядка", "en": "carol"},
+  {"zh": "алта́рник", "en": "altar boy"},
+  {"zh": "по́дарок", "en": "gift"},
+  {"zh": "беспоко́иться", "en": "to worry"}
  ]
 }
