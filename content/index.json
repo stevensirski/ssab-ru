@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-24T18:45",
+ "updated": "2026-12-25T21:13",
  "episodes": [
+  {
+   "id": "ssab-2026-12-25",
+   "date": "2026-12-25",
+   "title": "Steven's Ukrainian Hour",
+   "titleRu": "Украи́нский час Сти́вена",
+   "description": "In this behind-the-scenes Christmas episode, Steven sets up his recording gear, jokes that he looks like Santa, and digs through a pile of old songbooks for Ukrainian carols to sing. He tries out melodies and admits he can barely read Ukrainian, so he picks songs he can actually finish, and then he runs out of time.",
+   "duration": null,
+   "words": 801,
+   "hasAudio": false
+  },
   {
    "id": "ssab-2026-12-24",
    "date": "2026-12-24",
