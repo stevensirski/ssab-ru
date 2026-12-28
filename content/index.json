@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:37",
+ "updated": "2026-12-28T15:26",
  "episodes": [
   {
    "id": "ssab-2026-12-25",
@@ -14,12 +14,12 @@
   {
    "id": "ssab-2026-12-24",
    "date": "2026-12-24",
-   "title": "Borscht, Dumplings, and a Santa Hat",
+   "title": "Borscht, Dumplings and a Santa Hat",
    "titleRu": "Борщ, пельме́ни и ша́пка Са́нты",
-   "description": "Steven spends a quiet Christmas Eve in Beijing. He talks about public places apparently being advised not to celebrate Western holidays, a new family tradition of dumplings in Ukrainian borscht, and his students' final semester video assignment. He also covers Claude's holiday credits, gold and the strong Chinese yuan, and ends with Christmas readings and a disappointing attempt to track Santa on NORAD.",
-   "duration": null,
+   "description": "On Christmas Eve in Beijing, Steven talks about a quiet holiday with advice against celebrating it and a new family tradition of dumplings in Ukrainian borscht. He also covers his students' last assignment, Claude's holiday credits, gold and the yuan, and ends by reading two Christmas stories and trying to track Santa.",
+   "duration": 476,
    "words": 849,
-   "hasAudio": false
+   "hasAudio": true
   },
   {
    "id": "ssab-2026-12-23",
@@ -44,22 +44,22 @@
   {
    "id": "ssab-2026-12-21",
    "date": "2026-12-21",
-   "title": "Borscht, Burgers and Artificial Intelligence",
-   "titleRu": "Борщ, бу́ргеры и иску́сственный интелле́кт",
-   "description": "On the shortest day of the year, Steven talks about Ukrainian Christmas foods like borscht and kutia in Beijing, a strange hospital story from Guangzhou, and Google, Gmail and Wikipedia coming back at some Chinese universities. He also has dinner with former colleagues and explains why he thinks AI won't replace experienced IELTS teachers any time soon.",
-   "duration": null,
+   "title": "Borscht, Burgers and the Fear of AI",
+   "titleRu": "Борщ, бу́ргеры и стра́х пе́ред ИИ",
+   "description": "On the shortest day of the year in Beijing, Steven talks about his Ukrainian Christmas foods (borscht and kutia), an odd news story from Guangzhou, and some Chinese universities getting limited access to Google, Gmail, Wikipedia and GitHub. He also has dinner with former colleagues who fear AI will take their teaching jobs, and explains why he thinks experienced teachers will still matter.",
+   "duration": 491,
    "words": 881,
-   "hasAudio": false
+   "hasAudio": true
   },
   {
    "id": "ssab-2026-12-18",
    "date": "2026-12-18",
-   "title": "Sore Calf, Cheap Gym, and AI",
-   "titleRu": "Больна́я икра́, дешёвый зал и ИИ",
-   "description": "Steven talks about a windy run that left his calf aching, going back to a gym that costs two dollars a visit, and why he keeps students off WeChat. He then adds up four years of spending on software and AI, explains how AI is cutting his costs and changing jobs like video editing and teaching, and mentions NVIDIA's big jump in share price.",
-   "duration": null,
+   "title": "A Two-Dollar Gym and AI",
+   "titleRu": "Спортза́л за два до́ллара и ИИ",
+   "description": "Steven talks about a sore calf on a windy run and going back to a two-dollar gym in Beijing. He also adds up four years of spending on software and AI tools, explains why he's cancelling paid subscriptions, asks what AI means for teachers' jobs, and looks at NVIDIA's big stock jump.",
+   "duration": 459,
    "words": 857,
-   "hasAudio": false
+   "hasAudio": true
   },
   {
    "id": "ssab-2026-12-17",

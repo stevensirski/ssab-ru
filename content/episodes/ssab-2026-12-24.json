@@ -1,11 +1,13 @@
 {
  "id": "ssab-2026-12-24",
  "date": "2026-12-24",
- "title": "Borscht, Dumplings, and a Santa Hat",
+ "title": "Borscht, Dumplings and a Santa Hat",
  "titleRu": "Борщ, пельме́ни и ша́пка Са́нты",
- "description": "Steven spends a quiet Christmas Eve in Beijing. He talks about public places apparently being advised not to celebrate Western holidays, a new family tradition of dumplings in Ukrainian borscht, and his students' final semester video assignment. He also covers Claude's holiday credits, gold and the strong Chinese yuan, and ends with Christmas readings and a disappointing attempt to track Santa on NORAD.",
- "duration": null,
- "audio": null,
+ "description": "On Christmas Eve in Beijing, Steven talks about a quiet holiday with advice against celebrating it and a new family tradition of dumplings in Ukrainian borscht. He also covers his students' last assignment, Claude's holiday credits, gold and the yuan, and ends by reading two Christmas stories and trying to track Santa.",
+ "duration": 476,
+ "audio": {
+  "src": "audio/ssab-2026-12-24.m4a"
+ },
  "paragraphs": [
   {
    "id": "p1",
@@ -14,14 +16,16 @@
     {
      "id": "s001",
      "zh": "Коротко о главном",
-     "en": "In brief",
+     "en": "The main points in brief",
      "segments": [
-      {"zh": "Коротко", "py": "коро́тко", "gl": "briefly"},
+      {"zh": "Коротко", "py": "ко́ротко", "gl": "briefly"},
       {"zh": " "},
       {"zh": "о", "py": "о", "gl": "about"},
       {"zh": " "},
-      {"zh": "главном", "py": "гла́вное", "gl": "the main thing (prep.)"}
-     ]
+      {"zh": "главном", "py": "гла́вный", "gl": "the main thing (prep.)"}
+     ],
+     "start": 11.98,
+     "end": 13.89
     }
    ]
   },
@@ -38,19 +42,21 @@
       {"zh": " "},
       {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven (name)"},
       {"zh": " "},
-      {"zh": "расска́зывает", "py": "расска́зывать", "gl": "talks, tells"},
+      {"zh": "расска́зывает", "py": "расска́зывать", "gl": "tells, talks"},
       {"zh": " "},
       {"zh": "о", "py": "о", "gl": "about"},
       {"zh": " "},
       {"zh": "Рождестве́нском", "py": "рожде́ственский", "gl": "Christmas (adj.)"},
       {"zh": " "},
-      {"zh": "сочельнике", "py": "соче́льник", "gl": "Eve (prep.)"},
+      {"zh": "сочельнике", "py": "соче́льник", "gl": "Christmas Eve"},
       {"zh": " "},
       {"zh": "в", "py": "в", "gl": "in"},
       {"zh": " "},
-      {"zh": "Пеки́не", "py": "Пеки́н", "gl": "Beijing (prep.)"},
+      {"zh": "Пеки́не", "py": "Пеки́н", "gl": "Beijing"},
       {"zh": "."}
-     ]
+     ],
+     "start": 14.12,
+     "end": 19.03
     },
     {
      "id": "s003",
@@ -65,19 +71,21 @@
       {"zh": " "},
       {"zh": "ли", "py": "ли", "gl": "whether"},
       {"zh": " "},
-      {"zh": "ша́пку", "py": "ша́пка", "gl": "hat (acc.)"},
+      {"zh": "ша́пку", "py": "ша́пка", "gl": "hat"},
       {"zh": " "},
       {"zh": "Са́нты", "py": "Са́нта", "gl": "Santa's (gen.)"},
       {"zh": ", "},
-      {"zh": "кото́рую", "py": "кото́рый", "gl": "which (acc.)"},
+      {"zh": "кото́рую", "py": "кото́рый", "gl": "which"},
       {"zh": " "},
       {"zh": "ему́", "py": "он", "gl": "to him (dat.)"},
       {"zh": " "},
-      {"zh": "пода́рили", "py": "подари́ть", "gl": "gave (as gift, past)"},
+      {"zh": "пода́рили", "py": "подари́ть", "gl": "gave (as a gift)"},
       {"zh": " "},
       {"zh": "студе́нты", "py": "студе́нт", "gl": "students"},
       {"zh": "."}
-     ]
+     ],
+     "start": 19.08,
+     "end": 23.79
     },
     {
      "id": "s004",
@@ -92,21 +100,23 @@
       {"zh": " "},
       {"zh": "о", "py": "о", "gl": "about"},
       {"zh": " "},
-      {"zh": "но́вой", "py": "но́вый", "gl": "new (prep.)"},
+      {"zh": "но́вой", "py": "но́вый", "gl": "new"},
       {"zh": " "},
-      {"zh": "семе́йной", "py": "семе́йный", "gl": "family (adj., prep.)"},
+      {"zh": "семе́йной", "py": "семе́йный", "gl": "family (adj.)"},
       {"zh": " "},
-      {"zh": "тради́ции", "py": "тради́ция", "gl": "tradition (prep.)"},
+      {"zh": "тради́ции", "py": "тради́ция", "gl": "tradition"},
       {"zh": ": "},
-      {"zh": "пельме́ни", "py": "пельме́нь", "gl": "dumplings (pl.)"},
+      {"zh": "пельме́ни", "py": "пельме́нь", "gl": "dumplings"},
       {"zh": " "},
       {"zh": "в", "py": "в", "gl": "in"},
       {"zh": " "},
-      {"zh": "укра́инском", "py": "укра́инский", "gl": "Ukrainian (prep.)"},
+      {"zh": "укра́инском", "py": "украи́нский", "gl": "Ukrainian"},
       {"zh": " "},
-      {"zh": "борще́", "py": "борщ", "gl": "borscht (prep.)"},
+      {"zh": "борще́", "py": "борщ", "gl": "borscht"},
       {"zh": "."}
-     ]
+     ],
+     "start": 24.52,
+     "end": 29.05
     },
     {
      "id": "s005",
@@ -117,19 +127,21 @@
       {"zh": " "},
       {"zh": "он", "py": "он", "gl": "he"},
       {"zh": " "},
-      {"zh": "расска́зывает", "py": "расска́зывать", "gl": "talks, tells"},
+      {"zh": "расска́зывает", "py": "расска́зывать", "gl": "tells, talks"},
       {"zh": " "},
       {"zh": "о", "py": "о", "gl": "about"},
       {"zh": " "},
-      {"zh": "после́днем", "py": "после́дний", "gl": "latest (prep.)"},
+      {"zh": "после́днем", "py": "после́дний", "gl": "latest, last"},
       {"zh": " "},
-      {"zh": "зада́нии", "py": "зада́ние", "gl": "assignment (prep.)"},
+      {"zh": "зада́нии", "py": "зада́ние", "gl": "assignment"},
       {"zh": " "},
       {"zh": "для", "py": "для", "gl": "for"},
       {"zh": " "},
       {"zh": "студе́нтов", "py": "студе́нт", "gl": "students (gen.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 29.58,
+     "end": 32.95
     },
     {
      "id": "s006",
@@ -140,17 +152,19 @@
       {"zh": " "},
       {"zh": "спра́шивает", "py": "спра́шивать", "gl": "asks"},
       {"zh": ", "},
-      {"zh": "не", "py": "не", "gl": "(not)"},
+      {"zh": "не", "py": "не", "gl": "not"},
       {"zh": " "},
-      {"zh": "испо́ртил", "py": "испо́ртить", "gl": "ruined (past)"},
+      {"zh": "испо́ртил", "py": "испо́ртить", "gl": "ruined"},
       {"zh": " "},
       {"zh": "ли", "py": "ли", "gl": "whether"},
       {"zh": " "},
       {"zh": "Claude", "py": "Claude", "gl": "the AI Claude"},
       {"zh": " "},
-      {"zh": "Рождество́", "py": "Рождество́", "gl": "Christmas (acc.)"},
+      {"zh": "Рождество́", "py": "Рождество́", "gl": "Christmas"},
       {"zh": "."}
-     ]
+     ],
+     "start": 33.02,
+     "end": 37.33
     },
     {
      "id": "s007",
@@ -163,17 +177,19 @@
       {"zh": " "},
       {"zh": "о", "py": "о", "gl": "about"},
       {"zh": " "},
-      {"zh": "зо́лоте", "py": "зо́лото", "gl": "gold (prep.)"},
+      {"zh": "зо́лоте", "py": "зо́лото", "gl": "gold"},
       {"zh": ", "},
-      {"zh": "до́ллаpе", "py": "до́ллар", "gl": "dollar (prep.)"},
+      {"zh": "до́ллаpе", "py": "до́ллар", "gl": "dollar"},
       {"zh": " "},
       {"zh": "и", "py": "и", "gl": "and"},
       {"zh": " "},
-      {"zh": "кита́йском", "py": "кита́йский", "gl": "Chinese (prep.)"},
+      {"zh": "кита́йском", "py": "кита́йский", "gl": "Chinese"},
       {"zh": " "},
-      {"zh": "ю́ане", "py": "юа́нь", "gl": "yuan (prep.)"},
+      {"zh": "ю́ане", "py": "ю́ань", "gl": "yuan"},
       {"zh": "."}
-     ]
+     ],
+     "start": 37.5,
+     "end": 41.51
     },
     {
      "id": "s008",
@@ -182,7 +198,7 @@
      "segments": [
       {"zh": "В", "py": "в", "gl": "at"},
       {"zh": " "},
-      {"zh": "конце́", "py": "коне́ц", "gl": "end (prep.)"},
+      {"zh": "конце́", "py": "коне́ц", "gl": "end"},
       {"zh": " "},
       {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven (name)"},
       {"zh": " "},
@@ -190,11 +206,11 @@
       {"zh": " "},
       {"zh": "два", "py": "два", "gl": "two"},
       {"zh": " "},
-      {"zh": "расска́за", "py": "расска́з", "gl": "stories (gen.)"},
+      {"zh": "расска́за", "py": "расска́з", "gl": "stories"},
       {"zh": " "},
       {"zh": "о", "py": "о", "gl": "about"},
       {"zh": " "},
-      {"zh": "Рождестве́", "py": "Рождество́", "gl": "Christmas (prep.)"},
+      {"zh": "Рождестве́", "py": "Рождество́", "gl": "Christmas"},
       {"zh": " "},
       {"zh": "и", "py": "и", "gl": "and"},
       {"zh": " "},
@@ -206,11 +222,13 @@
       {"zh": " "},
       {"zh": "лети́т", "py": "лете́ть", "gl": "flies"},
       {"zh": " "},
-      {"zh": "по", "py": "по", "gl": "across"},
+      {"zh": "по", "py": "по", "gl": "across, along"},
       {"zh": " "},
-      {"zh": "ка́рте", "py": "ка́рта", "gl": "map (dat.)"},
+      {"zh": "ка́рте", "py": "ка́рта", "gl": "map"},
       {"zh": "."}
-     ]
+     ],
+     "start": 41.68,
+     "end": 47.65
     }
    ]
   },
@@ -223,12 +241,14 @@
      "zh": "Сочельник в Китае",
      "en": "Christmas Eve in China",
      "segments": [
-      {"zh": "Сочельник", "py": "сочéльник", "gl": "Christmas Eve"},
+      {"zh": "Сочельник", "py": "Соче́льник", "gl": "Christmas Eve"},
       {"zh": " "},
       {"zh": "в", "py": "в", "gl": "in"},
       {"zh": " "},
       {"zh": "Китае", "py": "Кита́й", "gl": "China (prep.)"}
-     ]
+     ],
+     "start": 47.94,
+     "end": 49.87
     }
    ]
   },
@@ -239,7 +259,7 @@
     {
      "id": "s010",
      "zh": "Вчера́ студе́нты подари́ли Сти́вену шапку Са́нта-Кла́уса.",
-     "en": "Yesterday the students gave Steven a Santa Claus hat.",
+     "en": "Yesterday, students gave Steven a Santa Claus hat.",
      "segments": [
       {"zh": "Вчера́", "py": "вчера́", "gl": "yesterday"},
       {"zh": " "},
@@ -253,7 +273,9 @@
       {"zh": " "},
       {"zh": "Са́нта-Кла́уса", "py": "Са́нта-Кла́ус", "gl": "Santa Claus (gen.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 50.18,
+     "end": 54.27
     },
     {
      "id": "s011",
@@ -266,7 +288,7 @@
       {"zh": " "},
       {"zh": "зна́ет", "py": "знать", "gl": "knows"},
       {"zh": ", "},
-      {"zh": "оде́нет", "py": "оде́ть", "gl": "will put on"},
+      {"zh": "оде́нет", "py": "оде́ть", "gl": "will put on, wear"},
       {"zh": " "},
       {"zh": "ли", "py": "ли", "gl": "whether"},
       {"zh": " "},
@@ -276,7 +298,9 @@
       {"zh": " "},
       {"zh": "уро́к", "py": "уро́к", "gl": "class, lesson"},
       {"zh": "."}
-     ]
+     ],
+     "start": 54.3,
+     "end": 57.55
     },
     {
      "id": "s012",
@@ -293,9 +317,11 @@
       {"zh": " "},
       {"zh": "не", "py": "не", "gl": "not"},
       {"zh": " «"},
-      {"zh": "Xmas", "py": "Xmas", "gl": "abbreviation for Christmas"},
+      {"zh": "Xmas", "py": "Xmas", "gl": "Xmas (English)"},
       {"zh": "»."}
-     ]
+     ],
+     "start": 58.22,
+     "end": 60.83
     },
     {
      "id": "s013",
@@ -306,7 +332,7 @@
       {"zh": " "},
       {"zh": "шу́тит", "py": "шути́ть", "gl": "jokes"},
       {"zh": ": «"},
-      {"zh": "Это", "py": "э́то", "gl": "this, that"},
+      {"zh": "Это", "py": "э́то", "gl": "that, this"},
       {"zh": " "},
       {"zh": "ведь", "py": "ведь", "gl": "after all"},
       {"zh": " "},
@@ -316,7 +342,9 @@
       {"zh": " "},
       {"zh": "пра́здника", "py": "пра́здник", "gl": "holiday (gen.)"},
       {"zh": "»."}
-     ]
+     ],
+     "start": 61.7,
+     "end": 65.61
     }
    ]
   },
@@ -327,13 +355,13 @@
     {
      "id": "s014",
      "zh": "В Кита́е есть ре́лигия, но ни одна́ не гла́вная.",
-     "en": "There is religion in China, but no single one is the main one.",
+     "en": "There is religion in China, but none is the main one.",
      "segments": [
       {"zh": "В", "py": "в", "gl": "in"},
       {"zh": " "},
       {"zh": "Кита́е", "py": "Кита́й", "gl": "China (prep.)"},
       {"zh": " "},
-      {"zh": "есть", "py": "быть", "gl": "there is"},
+      {"zh": "есть", "py": "есть", "gl": "there is"},
       {"zh": " "},
       {"zh": "ре́лигия", "py": "рели́гия", "gl": "religion"},
       {"zh": ", "},
@@ -347,7 +375,9 @@
       {"zh": " "},
       {"zh": "гла́вная", "py": "гла́вный", "gl": "main"},
       {"zh": "."}
-     ]
+     ],
+     "start": 65.72,
+     "end": 70.19
     },
     {
      "id": "s015",
@@ -358,16 +388,18 @@
       {"zh": " "},
       {"zh": "Пеки́не", "py": "Пеки́н", "gl": "Beijing (prep.)"},
       {"zh": " "},
-      {"zh": "есть", "py": "быть", "gl": "there are"},
+      {"zh": "есть", "py": "есть", "gl": "there are"},
       {"zh": " "},
       {"zh": "це́кви", "py": "це́рковь", "gl": "churches"},
       {"zh": "."}
-     ]
+     ],
+     "start": 70.32,
+     "end": 72.67
     },
     {
      "id": "s016",
      "zh": "Но узна́ть, когда́ там слу́жба, о́чень тру́дно.",
-     "en": "But finding out when the services are is very difficult.",
+     "en": "But it's very hard to find out when the services are.",
      "segments": [
       {"zh": "Но", "py": "но", "gl": "but"},
       {"zh": " "},
@@ -377,13 +409,15 @@
       {"zh": " "},
       {"zh": "там", "py": "там", "gl": "there"},
       {"zh": " "},
-      {"zh": "слу́жба", "py": "слу́жба", "gl": "(church) service"},
+      {"zh": "слу́жба", "py": "слу́жба", "gl": "church service"},
       {"zh": ", "},
       {"zh": "о́чень", "py": "о́чень", "gl": "very"},
       {"zh": " "},
-      {"zh": "тру́дно", "py": "тру́дно", "gl": "difficult"},
+      {"zh": "тру́дно", "py": "тру́дно", "gl": "hard, difficult"},
       {"zh": "."}
-     ]
+     ],
+     "start": 72.72,
+     "end": 76.05
     }
    ]
   },
@@ -394,17 +428,17 @@
     {
      "id": "s017",
      "zh": "Ра́ньше Стивен с подру́гой хо́дили на ночну́ю слу́жбу.",
-     "en": "In the past, Steven and his girlfriend went to the midnight service.",
+     "en": "Steven and a friend used to go to the midnight service.",
      "segments": [
-      {"zh": "Ра́ньше", "py": "ра́ньше", "gl": "in the past"},
+      {"zh": "Ра́ньше", "py": "ра́ньше", "gl": "before, used to"},
       {"zh": " "},
       {"zh": "Стивен", "py": "Сти́вен", "gl": "Steven"},
       {"zh": " "},
       {"zh": "с", "py": "с", "gl": "with"},
       {"zh": " "},
-      {"zh": "подру́гой", "py": "подру́га", "gl": "girlfriend (instr.)"},
+      {"zh": "подру́гой", "py": "подру́га", "gl": "(female) friend (instr.)"},
       {"zh": " "},
-      {"zh": "хо́дили", "py": "ходи́ть", "gl": "used to go"},
+      {"zh": "хо́дили", "py": "ходи́ть", "gl": "went (regularly)"},
       {"zh": " "},
       {"zh": "на", "py": "на", "gl": "to"},
       {"zh": " "},
@@ -412,12 +446,14 @@
       {"zh": " "},
       {"zh": "слу́жбу", "py": "слу́жба", "gl": "service (acc.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 76.26,
+     "end": 79.85
     },
     {
      "id": "s018",
      "zh": "В э́том году́ они́ о́ба рабо́тают за́втра.",
-     "en": "This year they both work tomorrow.",
+     "en": "This year they're both working tomorrow.",
      "segments": [
       {"zh": "В", "py": "в", "gl": "in"},
       {"zh": " "},
@@ -433,7 +469,9 @@
       {"zh": " "},
       {"zh": "за́втра", "py": "за́втра", "gl": "tomorrow"},
       {"zh": "."}
-     ]
+     ],
+     "start": 79.96,
+     "end": 82.89
     },
     {
      "id": "s019",
@@ -448,7 +486,9 @@
       {"zh": " "},
       {"zh": "пойду́т", "py": "пойти́", "gl": "will go"},
       {"zh": "."}
-     ]
+     ],
+     "start": 82.98,
+     "end": 84.69
     }
    ]
   },
@@ -467,7 +507,9 @@
       {"zh": " "},
       {"zh": "запретом", "py": "запре́т", "gl": "ban (instr.)"},
       {"zh": "?"}
-     ]
+     ],
+     "start": 85.08,
+     "end": 87.19
     }
    ]
   },
@@ -478,13 +520,13 @@
     {
      "id": "s021",
      "zh": "Как и на Хэ́ллоуин, в э́том году́ обще́ственным места́м, ка́жется, посове́товали не пра́здновать за́падные пра́здники.",
-     "en": "As with Halloween, this year public places were apparently advised not to celebrate Western holidays.",
+     "en": "Just like with Halloween, this year public places were apparently advised not to celebrate Western holidays.",
      "segments": [
-      {"zh": "Как", "py": "как", "gl": "as"},
+      {"zh": "Как", "py": "как", "gl": "as, like"},
       {"zh": " "},
       {"zh": "и", "py": "и", "gl": "also"},
       {"zh": " "},
-      {"zh": "на", "py": "на", "gl": "on, for"},
+      {"zh": "на", "py": "на", "gl": "on, at"},
       {"zh": " "},
       {"zh": "Хэ́ллоуин", "py": "Хэ́ллоуин", "gl": "Halloween"},
       {"zh": ", "},
@@ -492,7 +534,7 @@
       {"zh": " "},
       {"zh": "э́том", "py": "э́тот", "gl": "this"},
       {"zh": " "},
-      {"zh": "году́", "py": "год", "gl": "year (prep.)"},
+      {"zh": "году́", "py": "год", "gl": "year"},
       {"zh": " "},
       {"zh": "обще́ственным", "py": "обще́ственный", "gl": "public"},
       {"zh": " "},
@@ -500,7 +542,7 @@
       {"zh": ", "},
       {"zh": "ка́жется", "py": "каза́ться", "gl": "it seems"},
       {"zh": ", "},
-      {"zh": "посове́товали", "py": "посове́товать", "gl": "advised (past)"},
+      {"zh": "посове́товали", "py": "посове́товать", "gl": "advised"},
       {"zh": " "},
       {"zh": "не", "py": "не", "gl": "not"},
       {"zh": " "},
@@ -510,12 +552,14 @@
       {"zh": " "},
       {"zh": "пра́здники", "py": "пра́здник", "gl": "holidays"},
       {"zh": "."}
-     ]
+     ],
+     "start": 87.3,
+     "end": 95.65
     },
     {
      "id": "s022",
      "zh": "В одно́й чат-гру́ппе показа́ли сни́мок экра́на.",
-     "en": "Someone in a group chat shared a screenshot.",
+     "en": "Someone posted a screenshot in a group chat.",
      "segments": [
       {"zh": "В", "py": "в", "gl": "in"},
       {"zh": " "},
@@ -525,20 +569,22 @@
       {"zh": " "},
       {"zh": "показа́ли", "py": "показа́ть", "gl": "showed"},
       {"zh": " "},
-      {"zh": "сни́мок", "py": "сни́мок", "gl": "shot, image"},
+      {"zh": "сни́мок", "py": "сни́мок", "gl": "shot, picture"},
       {"zh": " "},
-      {"zh": "экра́на", "py": "экра́н", "gl": "screen (gen.)"},
+      {"zh": "экра́на", "py": "экра́н", "gl": "of the screen"},
       {"zh": "."}
-     ]
+     ],
+     "start": 95.76,
+     "end": 98.71
     },
     {
      "id": "s023",
      "zh": "Там сказа́но: поли́ция забра́ла ёлку в ирла́ндском ба́ре.",
-     "en": "It says the police took away a Christmas tree at an Irish bar.",
+     "en": "It says the police took away the Christmas tree in an Irish bar.",
      "segments": [
       {"zh": "Там", "py": "там", "gl": "there"},
       {"zh": " "},
-      {"zh": "сказа́но", "py": "сказа́ть", "gl": "it is said"},
+      {"zh": "сказа́но", "py": "сказа́ть", "gl": "it says (lit. is said)"},
       {"zh": ": "},
       {"zh": "поли́ция", "py": "поли́ция", "gl": "police"},
       {"zh": " "},
@@ -546,20 +592,22 @@
       {"zh": " "},
       {"zh": "ёлку", "py": "ёлка", "gl": "Christmas tree"},
       {"zh": " "},
-      {"zh": "в", "py": "в", "gl": "in, at"},
+      {"zh": "в", "py": "в", "gl": "in"},
       {"zh": " "},
       {"zh": "ирла́ндском", "py": "ирла́ндский", "gl": "Irish"},
       {"zh": " "},
-      {"zh": "ба́ре", "py": "бар", "gl": "bar (prep.)"},
+      {"zh": "ба́ре", "py": "бар", "gl": "bar"},
       {"zh": "."}
-     ]
+     ],
+     "start": 98.82,
+     "end": 102.81
     },
     {
      "id": "s024",
      "zh": "Сти́вен не мо́жет э́то дока́зать.",
      "en": "Steven can't prove it.",
      "segments": [
-      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven (name)"},
+      {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
       {"zh": " "},
       {"zh": "не", "py": "не", "gl": "not"},
       {"zh": " "},
@@ -569,12 +617,14 @@
       {"zh": " "},
       {"zh": "дока́зать", "py": "доказа́ть", "gl": "to prove"},
       {"zh": "."}
-     ]
+     ],
+     "start": 103.16,
+     "end": 105.14
     },
     {
      "id": "s025",
      "zh": "Он шу́тит: «Вы про́бовали фотографи́ровать поли́цию в Кита́е? Обы́чно э́то ко́нчается пло́хо».",
-     "en": "He jokes: \"Have you ever tried photographing the police in China? It usually ends badly.\"",
+     "en": "He jokes: \"Have you tried photographing the police in China? It usually ends badly.\"",
      "segments": [
       {"zh": "Он", "py": "он", "gl": "he"},
       {"zh": " "},
@@ -594,13 +644,15 @@
       {"zh": "? "},
       {"zh": "Обы́чно", "py": "обы́чно", "gl": "usually"},
       {"zh": " "},
-      {"zh": "э́то", "py": "э́то", "gl": "this, it"},
+      {"zh": "э́то", "py": "э́то", "gl": "it"},
       {"zh": " "},
       {"zh": "ко́нчается", "py": "конча́ться", "gl": "ends"},
       {"zh": " "},
       {"zh": "пло́хо", "py": "пло́хо", "gl": "badly"},
       {"zh": "»."}
-     ]
+     ],
+     "start": 105.14,
+     "end": 111.27
     }
    ]
   },
@@ -625,14 +677,16 @@
       {"zh": " "},
       {"zh": "день", "py": "день", "gl": "day"},
       {"zh": "."}
-     ]
+     ],
+     "start": 111.6,
+     "end": 114.4
     },
     {
      "id": "s027",
      "zh": "В университе́те нет ёлки и нет пра́здника.",
      "en": "At the university there's no Christmas tree and no celebration.",
      "segments": [
-      {"zh": "В", "py": "в", "gl": "at"},
+      {"zh": "В", "py": "в", "gl": "at, in"},
       {"zh": " "},
       {"zh": "университе́те", "py": "университе́т", "gl": "university"},
       {"zh": " "},
@@ -644,16 +698,18 @@
       {"zh": " "},
       {"zh": "нет", "py": "нет", "gl": "there is no"},
       {"zh": " "},
-      {"zh": "пра́здника", "py": "пра́здник", "gl": "celebration (gen.)"},
+      {"zh": "пра́здника", "py": "пра́здник", "gl": "holiday, celebration (gen.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 114.4,
+     "end": 117.77
     },
     {
      "id": "s028",
      "zh": "Стивен придёт в свое́й обы́чной кра́сной ку́ртке и в шапке Са́нты.",
-     "en": "Steven will show up in his usual red jacket and a Santa hat.",
+     "en": "Steven will come in his usual red jacket and a Santa hat.",
      "segments": [
-      {"zh": "Стивен", "py": "Сти́вен", "gl": "Steven (name)"},
+      {"zh": "Стивен", "py": "Сти́вен", "gl": "Steven"},
       {"zh": " "},
       {"zh": "придёт", "py": "прийти́", "gl": "will come"},
       {"zh": " "},
@@ -673,20 +729,22 @@
       {"zh": " "},
       {"zh": "шапке", "py": "ша́пка", "gl": "hat"},
       {"zh": " "},
-      {"zh": "Са́нты", "py": "Са́нта", "gl": "Santa (gen.)"},
+      {"zh": "Са́нты", "py": "Са́нта", "gl": "Santa's (gen.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 117.84,
+     "end": 121.87
     },
     {
      "id": "s029",
      "zh": "Е́сли кто́-то спро́сит, он отве́тит: «Мне бы́ло хо́лодно. А моя́ тёплая ша́пка была́ в сти́рке».",
-     "en": "If anyone asks, he'll say: \"I was cold. And my warm hat was in the wash.\"",
+     "en": "If anyone asks, he'll answer: \"I was cold. And my warm hat was in the wash.\"",
      "segments": [
       {"zh": "Е́сли", "py": "е́сли", "gl": "if"},
       {"zh": " "},
       {"zh": "кто́-то", "py": "кто́-то", "gl": "someone"},
       {"zh": " "},
-      {"zh": "спро́сит", "py": "спроси́ть", "gl": "asks (fut.)"},
+      {"zh": "спро́сит", "py": "спроси́ть", "gl": "asks"},
       {"zh": ", "},
       {"zh": "он", "py": "он", "gl": "he"},
       {"zh": " "},
@@ -698,7 +756,7 @@
       {"zh": " "},
       {"zh": "хо́лодно", "py": "хо́лодно", "gl": "cold"},
       {"zh": ". "},
-      {"zh": "А", "py": "а", "gl": "and"},
+      {"zh": "А", "py": "а", "gl": "and, but"},
       {"zh": " "},
       {"zh": "моя́", "py": "мой", "gl": "my"},
       {"zh": " "},
@@ -712,7 +770,9 @@
       {"zh": " "},
       {"zh": "сти́рке", "py": "сти́рка", "gl": "the wash"},
       {"zh": "»."}
-     ]
+     ],
+     "start": 121.88,
+     "end": 128.12
     }
    ]
   },
@@ -729,8 +789,10 @@
       {"zh": " "},
       {"zh": "и", "py": "и", "gl": "and"},
       {"zh": " "},
-      {"zh": "пельмени", "py": "пельме́нь", "gl": "pelmeni (dumplings)"}
-     ]
+      {"zh": "пельмени", "py": "пельме́нь", "gl": "dumplings (pelmeni)"}
+     ],
+     "start": 128.12,
+     "end": 129.97
     }
    ]
   },
@@ -749,11 +811,13 @@
       {"zh": " "},
       {"zh": "Сти́вена", "py": "Сти́вен", "gl": "Steven's (gen.)"},
       {"zh": " "},
-      {"zh": "свари́ла", "py": "свари́ть", "gl": "cooked"},
+      {"zh": "свари́ла", "py": "свари́ть", "gl": "cooked (past)"},
       {"zh": " "},
       {"zh": "борщ", "py": "борщ", "gl": "borscht"},
       {"zh": "."}
-     ]
+     ],
+     "start": 130.8,
+     "end": 133.67
     },
     {
      "id": "s032",
@@ -770,7 +834,9 @@
       {"zh": " "},
       {"zh": "свёклой", "py": "свёкла", "gl": "beets (instr.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 133.82,
+     "end": 136.47
     },
     {
      "id": "s033",
@@ -789,7 +855,9 @@
       {"zh": " "},
       {"zh": "отли́чно", "py": "отли́чно", "gl": "great"},
       {"zh": "!»"}
-     ]
+     ],
+     "start": 136.82,
+     "end": 140.07
     },
     {
      "id": "s034",
@@ -798,7 +866,7 @@
      "segments": [
       {"zh": "Она́", "py": "она́", "gl": "she"},
       {"zh": " "},
-      {"zh": "ре́зала", "py": "ре́зать", "gl": "chopped"},
+      {"zh": "ре́зала", "py": "ре́зать", "gl": "cut, chopped (past)"},
       {"zh": " "},
       {"zh": "о́вощи", "py": "о́вощ", "gl": "vegetables"},
       {"zh": " "},
@@ -806,7 +874,9 @@
       {"zh": " "},
       {"zh": "часа́", "py": "час", "gl": "hours (gen.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 140.82,
+     "end": 142.98
     },
     {
      "id": "s035",
@@ -827,11 +897,13 @@
       {"zh": " "},
       {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
       {"zh": " "},
-      {"zh": "его́", "py": "он", "gl": "it (gen.)"},
+      {"zh": "его́", "py": "он", "gl": "it (acc.)"},
       {"zh": " "},
       {"zh": "бои́тся", "py": "боя́ться", "gl": "is afraid of"},
       {"zh": "."}
-     ]
+     ],
+     "start": 142.98,
+     "end": 146.69
     },
     {
      "id": "s036",
@@ -842,9 +914,9 @@
       {"zh": " "},
       {"zh": "ма́ма", "py": "ма́ма", "gl": "mom"},
       {"zh": " "},
-      {"zh": "про́сто", "py": "про́сто", "gl": "just"},
+      {"zh": "про́сто", "py": "про́сто", "gl": "just, simply"},
       {"zh": " "},
-      {"zh": "тёрла", "py": "тере́ть", "gl": "grated"},
+      {"zh": "тёрла", "py": "тере́ть", "gl": "grated (past)"},
       {"zh": " "},
       {"zh": "всё", "py": "всё", "gl": "everything"},
       {"zh": " "},
@@ -852,7 +924,9 @@
       {"zh": " "},
       {"zh": "тёрке", "py": "тёрка", "gl": "grater (prep.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 147.36,
+     "end": 149.75
     }
    ]
   },
@@ -875,16 +949,18 @@
       {"zh": " "},
       {"zh": "Дунчжи́", "py": "Дунчжи́", "gl": "Dongzhi (winter solstice festival)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 150.46,
+     "end": 152.79
     },
     {
      "id": "s038",
      "zh": "Это пра́здник са́мой дли́нной но́чи в году́.",
      "en": "It's the festival of the longest night of the year.",
      "segments": [
-      {"zh": "Это", "py": "э́то", "gl": "this is"},
+      {"zh": "Это", "py": "э́то", "gl": "it is"},
       {"zh": " "},
-      {"zh": "пра́здник", "py": "пра́здник", "gl": "festival"},
+      {"zh": "пра́здник", "py": "пра́здник", "gl": "holiday, festival"},
       {"zh": " "},
       {"zh": "са́мой", "py": "са́мый", "gl": "the most"},
       {"zh": " "},
@@ -896,12 +972,14 @@
       {"zh": " "},
       {"zh": "году́", "py": "год", "gl": "year (prep.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 153.18,
+     "end": 155.79
     },
     {
      "id": "s039",
      "zh": "Ма́ма подру́ги сде́лала им коро́бку пельме́ней.",
-     "en": "His girlfriend's mom made them a box of pelmeni.",
+     "en": "His girlfriend's mom made them a box of dumplings.",
      "segments": [
       {"zh": "Ма́ма", "py": "ма́ма", "gl": "mom"},
       {"zh": " "},
@@ -913,28 +991,32 @@
       {"zh": " "},
       {"zh": "коро́бку", "py": "коро́бка", "gl": "box (acc.)"},
       {"zh": " "},
-      {"zh": "пельме́ней", "py": "пельме́нь", "gl": "pelmeni (gen. pl.)"},
+      {"zh": "пельме́ней", "py": "пельме́нь", "gl": "of dumplings (gen.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 156.26,
+     "end": 159.23
     },
     {
      "id": "s040",
      "zh": "И они́ положи́ли пельме́ни в борщ!",
-     "en": "And they put the pelmeni in the borscht!",
+     "en": "And they put the dumplings in the borscht!",
      "segments": [
       {"zh": "И", "py": "и", "gl": "and"},
       {"zh": " "},
       {"zh": "они́", "py": "они́", "gl": "they"},
       {"zh": " "},
-      {"zh": "положи́ли", "py": "положи́ть", "gl": "put"},
+      {"zh": "положи́ли", "py": "положи́ть", "gl": "put (past)"},
       {"zh": " "},
-      {"zh": "пельме́ни", "py": "пельме́нь", "gl": "pelmeni"},
+      {"zh": "пельме́ни", "py": "пельме́нь", "gl": "dumplings"},
       {"zh": " "},
       {"zh": "в", "py": "в", "gl": "into"},
       {"zh": " "},
       {"zh": "борщ", "py": "борщ", "gl": "borscht"},
       {"zh": "!"}
-     ]
+     ],
+     "start": 159.6,
+     "end": 162.57
     },
     {
      "id": "s041",
@@ -945,17 +1027,19 @@
       {"zh": " "},
       {"zh": "спра́шивает", "py": "спра́шивать", "gl": "asks"},
       {"zh": ": «"},
-      {"zh": "Так", "py": "так", "gl": "that's how"},
+      {"zh": "Так", "py": "так", "gl": "this way"},
       {"zh": ", "},
       {"zh": "наве́рное", "py": "наве́рное", "gl": "probably"},
       {"zh": ", "},
-      {"zh": "и", "py": "и", "gl": "indeed"},
+      {"zh": "и", "py": "и", "gl": "(that's) just"},
       {"zh": " "},
-      {"zh": "появля́ются", "py": "появля́ться", "gl": "appear"},
+      {"zh": "появля́ются", "py": "появля́ться", "gl": "appear, arise"},
       {"zh": " "},
       {"zh": "тради́ции", "py": "тради́ция", "gl": "traditions"},
       {"zh": "?»"}
-     ]
+     ],
+     "start": 163.02,
+     "end": 167.09
     },
     {
      "id": "s042",
@@ -970,7 +1054,9 @@
       {"zh": " "},
       {"zh": "тради́ция", "py": "тради́ция", "gl": "tradition"},
       {"zh": "."}
-     ]
+     ],
+     "start": 167.4,
+     "end": 170.25
     }
    ]
   },
@@ -983,7 +1069,7 @@
      "zh": "Совет про свёклу: она́ кра́сит бле́ндер.",
      "en": "A tip about beets: they stain the blender.",
      "segments": [
-      {"zh": "Совет", "py": "сове́т", "gl": "tip"},
+      {"zh": "Совет", "py": "сове́т", "gl": "tip, advice"},
       {"zh": " "},
       {"zh": "про", "py": "про", "gl": "about"},
       {"zh": " "},
@@ -991,11 +1077,13 @@
       {"zh": ": "},
       {"zh": "она́", "py": "она́", "gl": "it"},
       {"zh": " "},
-      {"zh": "кра́сит", "py": "кра́сить", "gl": "stains"},
+      {"zh": "кра́сит", "py": "кра́сить", "gl": "stains, dyes"},
       {"zh": " "},
       {"zh": "бле́ндер", "py": "бле́ндер", "gl": "blender"},
       {"zh": "."}
-     ]
+     ],
+     "start": 170.68,
+     "end": 173.87
     },
     {
      "id": "s044",
@@ -1024,7 +1112,9 @@
       {"zh": " "},
       {"zh": "кровь", "py": "кровь", "gl": "blood"},
       {"zh": "?»"}
-     ]
+     ],
+     "start": 174.14,
+     "end": 178.17
     }
    ]
   },
@@ -1047,7 +1137,9 @@
       {"zh": " "},
       {"zh": "да́льше", "py": "да́льше", "gl": "next"},
       {"zh": ":"}
-     ]
+     ],
+     "start": 178.96,
+     "end": 181.23
     }
    ]
   },
@@ -1062,7 +1154,9 @@
      "segments": [
       {"zh": "Варе́ники", "py": "варе́ник", "gl": "varenyky (dumplings)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 181.76,
+     "end": 182.89
     },
     {
      "id": "s047",
@@ -1075,32 +1169,36 @@
       {"zh": " "},
       {"zh": "воскресе́нье", "py": "воскресе́нье", "gl": "Sunday"},
       {"zh": "."}
-     ]
+     ],
+     "start": 183.1,
+     "end": 184.81
     },
     {
      "id": "s048",
      "zh": "До́ма, в Кана́де, их покупа́ют у ба́бушек из це́ркви.",
      "en": "Back home in Canada, people buy them from the grannies at church.",
      "segments": [
-      {"zh": "До́ма", "py": "до́ма", "gl": "back home"},
+      {"zh": "До́ма", "py": "до́ма", "gl": "at home"},
       {"zh": ", "},
       {"zh": "в", "py": "в", "gl": "in"},
       {"zh": " "},
-      {"zh": "Кана́де", "py": "Кана́да", "gl": "Canada (prep.)"},
+      {"zh": "Кана́де", "py": "Кана́да", "gl": "Canada"},
       {"zh": ", "},
-      {"zh": "их", "py": "они́", "gl": "them (acc.)"},
+      {"zh": "их", "py": "они́", "gl": "them"},
       {"zh": " "},
       {"zh": "покупа́ют", "py": "покупа́ть", "gl": "(people) buy"},
       {"zh": " "},
       {"zh": "у", "py": "у", "gl": "from"},
       {"zh": " "},
-      {"zh": "ба́бушек", "py": "ба́бушка", "gl": "grannies (gen. pl.)"},
+      {"zh": "ба́бушек", "py": "ба́бушка", "gl": "grannies (gen.)"},
       {"zh": " "},
       {"zh": "из", "py": "из", "gl": "from"},
       {"zh": " "},
       {"zh": "це́ркви", "py": "це́рковь", "gl": "church (gen.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 185.1,
+     "end": 188.27
     }
    ]
   },
@@ -1115,18 +1213,20 @@
      "segments": [
       {"zh": "Кутья́", "py": "кутья́", "gl": "kutia (wheat dish)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 188.96,
+     "end": 189.71
     },
     {
      "id": "s050",
      "zh": "Для неё ну́жна пшени́ца, и Сти́вен её зака́жет.",
-     "en": "You need wheat for it, and Steven will order some.",
+     "en": "It needs wheat, and Steven will order it.",
      "segments": [
       {"zh": "Для", "py": "для", "gl": "for"},
       {"zh": " "},
       {"zh": "неё", "py": "она́", "gl": "it (gen.)"},
       {"zh": " "},
-      {"zh": "ну́жна", "py": "ну́жный", "gl": "is needed"},
+      {"zh": "ну́жна", "py": "ну́жный", "gl": "needed"},
       {"zh": " "},
       {"zh": "пшени́ца", "py": "пшени́ца", "gl": "wheat"},
       {"zh": ", "},
@@ -1138,12 +1238,14 @@
       {"zh": " "},
       {"zh": "зака́жет", "py": "заказа́ть", "gl": "will order"},
       {"zh": "."}
-     ]
+     ],
+     "start": 190.04,
+     "end": 193.67
     },
     {
      "id": "s051",
      "zh": "С рисо́м получи́тся про́сто ри́совая ка́ша.",
-     "en": "With rice, it just turns out to be rice porridge.",
+     "en": "With rice it just turns out to be rice porridge.",
      "segments": [
       {"zh": "С", "py": "с", "gl": "with"},
       {"zh": " "},
@@ -1157,7 +1259,9 @@
       {"zh": " "},
       {"zh": "ка́ша", "py": "ка́ша", "gl": "porridge"},
       {"zh": "."}
-     ]
+     ],
+     "start": 194.0,
+     "end": 196.99
     }
    ]
   },
@@ -1173,7 +1277,9 @@
       {"zh": "Последнее", "py": "после́дний", "gl": "last"},
       {"zh": " "},
       {"zh": "задание", "py": "зада́ние", "gl": "assignment"}
-     ]
+     ],
+     "start": 197.08,
+     "end": 198.79
     }
    ]
   },
@@ -1190,12 +1296,14 @@
       {"zh": " "},
       {"zh": "Рождество́", "py": "Рождество́", "gl": "Christmas"},
       {"zh": "."}
-     ]
+     ],
+     "start": 199.36,
+     "end": 201.31
     },
     {
      "id": "s054",
      "zh": "Поэ́тому после́дний пода́рок Сти́вена студе́нтам — ещё одно́ зада́ние.",
-     "en": "So Steven's last gift to his students is one more assignment.",
+     "en": "So Steven's last gift to the students is one more assignment.",
      "segments": [
       {"zh": "Поэ́тому", "py": "поэ́тому", "gl": "so, therefore"},
       {"zh": " "},
@@ -1203,32 +1311,36 @@
       {"zh": " "},
       {"zh": "пода́рок", "py": "пода́рок", "gl": "gift"},
       {"zh": " "},
-      {"zh": "Сти́вена", "py": "Сти́вен", "gl": "Steven (gen.)"},
+      {"zh": "Сти́вена", "py": "Сти́вен", "gl": "Steven's (gen.)"},
       {"zh": " "},
       {"zh": "студе́нтам", "py": "студе́нт", "gl": "to students (dat.)"},
       {"zh": " — "},
-      {"zh": "ещё", "py": "ещё", "gl": "another, more"},
+      {"zh": "ещё", "py": "ещё", "gl": "more"},
       {"zh": " "},
       {"zh": "одно́", "py": "оди́н", "gl": "one"},
       {"zh": " "},
       {"zh": "зада́ние", "py": "зада́ние", "gl": "assignment"},
       {"zh": "."}
-     ]
+     ],
+     "start": 201.75,
+     "end": 206.25
     },
     {
      "id": "s055",
      "zh": "Вот как ста́вят оце́нки:",
-     "en": "Here's how the grades are given:",
+     "en": "This is how grades are given:",
      "segments": [
-      {"zh": "Вот", "py": "вот", "gl": "here's"},
+      {"zh": "Вот", "py": "вот", "gl": "here is"},
       {"zh": " "},
       {"zh": "как", "py": "как", "gl": "how"},
       {"zh": " "},
-      {"zh": "ста́вят", "py": "ста́вить", "gl": "they give (grades)"},
+      {"zh": "ста́вят", "py": "ста́вить", "gl": "give (grades)"},
       {"zh": " "},
       {"zh": "оце́нки", "py": "оце́нка", "gl": "grades"},
       {"zh": ":"}
-     ]
+     ],
+     "start": 206.46,
+     "end": 208.27
     }
    ]
   },
@@ -1239,7 +1351,7 @@
     {
      "id": "s056",
      "zh": "Рабо́та на уро́ках и контро́льные: четы́ре ба́лла.",
-     "en": "Class work and tests: four points.",
+     "en": "Classwork and tests: four points.",
      "segments": [
       {"zh": "Рабо́та", "py": "рабо́та", "gl": "work"},
       {"zh": " "},
@@ -1255,7 +1367,9 @@
       {"zh": " "},
       {"zh": "ба́лла", "py": "балл", "gl": "points"},
       {"zh": "."}
-     ]
+     ],
+     "start": 209.06,
+     "end": 212.39
     }
    ]
   },
@@ -1276,12 +1390,14 @@
       {"zh": " "},
       {"zh": "ба́лла", "py": "балл", "gl": "points"},
       {"zh": "."}
-     ]
+     ],
+     "start": 212.8,
+     "end": 215.65
     },
     {
      "id": "s058",
      "zh": "Е́сли рабо́ты нет, балла́ нет.",
-     "en": "If there's no work, there are no points.",
+     "en": "If there's no work, there's no point.",
      "segments": [
       {"zh": "Е́сли", "py": "е́сли", "gl": "if"},
       {"zh": " "},
@@ -1293,7 +1409,9 @@
       {"zh": " "},
       {"zh": "нет", "py": "нет", "gl": "there is no"},
       {"zh": "."}
-     ]
+     ],
+     "start": 215.84,
+     "end": 218.39
     }
    ]
   },
@@ -1316,7 +1434,9 @@
       {"zh": " "},
       {"zh": "ба́лла", "py": "балл", "gl": "points"},
       {"zh": "."}
-     ]
+     ],
+     "start": 218.86,
+     "end": 221.61
     },
     {
      "id": "s060",
@@ -1331,7 +1451,9 @@
       {"zh": " "},
       {"zh": "мину́ты", "py": "мину́та", "gl": "minutes"},
       {"zh": "."}
-     ]
+     ],
+     "start": 221.84,
+     "end": 223.85
     },
     {
      "id": "s061",
@@ -1344,38 +1466,42 @@
       {"zh": " "},
       {"zh": "в", "py": "в", "gl": "in"},
       {"zh": " "},
-      {"zh": "нём", "py": "оно́", "gl": "it (prep.)"},
+      {"zh": "нём", "py": "он", "gl": "it (prep.)"},
       {"zh": " "},
-      {"zh": "свои́м", "py": "свой", "gl": "their own"},
+      {"zh": "свои́м", "py": "свой", "gl": "their own (instr.)"},
       {"zh": " "},
       {"zh": "го́лосом", "py": "го́лос", "gl": "voice (instr.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 224.22,
+     "end": 226.67
     },
     {
      "id": "s062",
      "zh": "Искусственный интелле́кт мо́жно взять для те́кста и для монта́жа.",
-     "en": "You can use artificial intelligence for the script and for editing.",
+     "en": "AI can be used for the script and for the editing.",
      "segments": [
       {"zh": "Искусственный", "py": "иску́сственный", "gl": "artificial"},
       {"zh": " "},
       {"zh": "интелле́кт", "py": "интелле́кт", "gl": "intelligence"},
       {"zh": " "},
-      {"zh": "мо́жно", "py": "мо́жно", "gl": "one can"},
+      {"zh": "мо́жно", "py": "мо́жно", "gl": "can, may"},
       {"zh": " "},
-      {"zh": "взять", "py": "взять", "gl": "to use, take"},
+      {"zh": "взять", "py": "взять", "gl": "use (lit. take)"},
       {"zh": " "},
       {"zh": "для", "py": "для", "gl": "for"},
       {"zh": " "},
-      {"zh": "те́кста", "py": "текст", "gl": "text, script"},
+      {"zh": "те́кста", "py": "текст", "gl": "text (gen.)"},
       {"zh": " "},
       {"zh": "и", "py": "и", "gl": "and"},
       {"zh": " "},
       {"zh": "для", "py": "для", "gl": "for"},
       {"zh": " "},
-      {"zh": "монта́жа", "py": "монта́ж", "gl": "editing"},
+      {"zh": "монта́жа", "py": "монта́ж", "gl": "editing (gen.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 226.82,
+     "end": 230.45
     }
    ]
   },
@@ -1386,15 +1512,15 @@
     {
      "id": "s063",
      "zh": "В ви́део мо́жно рассказа́ть о пе́рвом семе́стре в университе́те.",
-     "en": "In the video, you can talk about your first semester at university.",
+     "en": "In the video, they can talk about their first semester at university.",
      "segments": [
       {"zh": "В", "py": "в", "gl": "in"},
       {"zh": " "},
       {"zh": "ви́део", "py": "ви́део", "gl": "video"},
       {"zh": " "},
-      {"zh": "мо́жно", "py": "мо́жно", "gl": "one can"},
+      {"zh": "мо́жно", "py": "мо́жно", "gl": "can, may"},
       {"zh": " "},
-      {"zh": "рассказа́ть", "py": "рассказа́ть", "gl": "to tell"},
+      {"zh": "рассказа́ть", "py": "рассказа́ть", "gl": "tell, talk"},
       {"zh": " "},
       {"zh": "о", "py": "о", "gl": "about"},
       {"zh": " "},
@@ -1406,12 +1532,14 @@
       {"zh": " "},
       {"zh": "университе́те", "py": "университе́т", "gl": "university (prep.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 231.06,
+     "end": 234.79
     },
     {
      "id": "s064",
      "zh": "Наприме́р, о снегови́ке, кото́рого они́ сле́пили, о еде́ в столо́вой, о но́вых друзья́х.",
-     "en": "For example, about the snowman they built, about the food in the cafeteria, about new friends.",
+     "en": "For example, about the snowman they made, the food in the cafeteria, or their new friends.",
      "segments": [
       {"zh": "Наприме́р", "py": "наприме́р", "gl": "for example"},
       {"zh": ", "},
@@ -1419,11 +1547,11 @@
       {"zh": " "},
       {"zh": "снегови́ке", "py": "снегови́к", "gl": "snowman (prep.)"},
       {"zh": ", "},
-      {"zh": "кото́рого", "py": "кото́рый", "gl": "which, that"},
+      {"zh": "кото́рого", "py": "кото́рый", "gl": "that, which"},
       {"zh": " "},
       {"zh": "они́", "py": "они́", "gl": "they"},
       {"zh": " "},
-      {"zh": "сле́пили", "py": "слепи́ть", "gl": "built (past)"},
+      {"zh": "сле́пили", "py": "слепи́ть", "gl": "made, built"},
       {"zh": ", "},
       {"zh": "о", "py": "о", "gl": "about"},
       {"zh": " "},
@@ -1431,7 +1559,7 @@
       {"zh": " "},
       {"zh": "в", "py": "в", "gl": "in"},
       {"zh": " "},
-      {"zh": "столо́вой", "py": "столо́вая", "gl": "cafeteria"},
+      {"zh": "столо́вой", "py": "столо́вая", "gl": "cafeteria (prep.)"},
       {"zh": ", "},
       {"zh": "о", "py": "о", "gl": "about"},
       {"zh": " "},
@@ -1439,7 +1567,9 @@
       {"zh": " "},
       {"zh": "друзья́х", "py": "друг", "gl": "friends (prep.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 234.8,
+     "end": 241.25
     },
     {
      "id": "s065",
@@ -1456,7 +1586,9 @@
       {"zh": " "},
       {"zh": "о́чень", "py": "о́чень", "gl": "very"},
       {"zh": "."}
-     ]
+     ],
+     "start": 241.34,
+     "end": 244.09
     }
    ]
   },
@@ -1471,15 +1603,17 @@
      "segments": [
       {"zh": "Са́мое", "py": "са́мый", "gl": "the most"},
       {"zh": " "},
-      {"zh": "тру́дное", "py": "тру́дный", "gl": "difficult (thing)"},
+      {"zh": "тру́дное", "py": "тру́дный", "gl": "difficult"},
       {"zh": " — "},
       {"zh": "как", "py": "как", "gl": "how"},
       {"zh": " "},
-      {"zh": "получи́ть", "py": "получи́ть", "gl": "to receive"},
+      {"zh": "получи́ть", "py": "получи́ть", "gl": "get, collect"},
       {"zh": " "},
       {"zh": "рабо́ты", "py": "рабо́та", "gl": "assignments"},
       {"zh": "."}
-     ]
+     ],
+     "start": 244.5,
+     "end": 247.67
     },
     {
      "id": "s067",
@@ -1490,9 +1624,9 @@
       {"zh": " "},
       {"zh": "не", "py": "не", "gl": "not"},
       {"zh": " "},
-      {"zh": "уме́ет", "py": "уме́ть", "gl": "knows how"},
+      {"zh": "уме́ет", "py": "уме́ть", "gl": "know how"},
       {"zh": " "},
-      {"zh": "рабо́тать", "py": "рабо́тать", "gl": "to work"},
+      {"zh": "рабо́тать", "py": "рабо́тать", "gl": "work, use"},
       {"zh": " "},
       {"zh": "с", "py": "с", "gl": "with"},
       {"zh": " "},
@@ -1500,11 +1634,13 @@
       {"zh": " "},
       {"zh": "и", "py": "и", "gl": "and"},
       {"zh": " "},
-      {"zh": "Google", "py": "Google", "gl": "Google (company)"},
+      {"zh": "Google", "py": "Google", "gl": "Google"},
       {"zh": " "},
       {"zh": "Drive", "py": "Drive", "gl": "Drive (Google Drive)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 248.0,
+     "end": 251.27
     },
     {
      "id": "s068",
@@ -1515,19 +1651,21 @@
       {"zh": ", "},
       {"zh": "ви́део", "py": "ви́део", "gl": "videos"},
       {"zh": " "},
-      {"zh": "переда́дут", "py": "переда́ть", "gl": "they'll send"},
+      {"zh": "переда́дут", "py": "переда́ть", "gl": "will send"},
       {"zh": " "},
-      {"zh": "по", "py": "по", "gl": "via"},
+      {"zh": "по", "py": "по", "gl": "via, by"},
       {"zh": " "},
-      {"zh": "AirDrop", "py": "AirDrop", "gl": "AirDrop (file sharing)"},
+      {"zh": "AirDrop", "py": "AirDrop", "gl": "Apple's AirDrop"},
       {"zh": " "},
-      {"zh": "прямо́", "py": "пря́мо", "gl": "right"},
+      {"zh": "прямо́", "py": "пря́мо", "gl": "right, directly"},
       {"zh": " "},
       {"zh": "на", "py": "на", "gl": "in, at"},
       {"zh": " "},
       {"zh": "уро́ке", "py": "уро́к", "gl": "class (prep.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 251.46,
+     "end": 255.09
     }
    ]
   },
@@ -1540,12 +1678,14 @@
      "zh": "Устал от сочинений",
      "en": "Tired of essays",
      "segments": [
-      {"zh": "Устал", "py": "уста́ть", "gl": "got tired (past)"},
+      {"zh": "Устал", "py": "уста́ть", "gl": "tired (past, masc.)"},
       {"zh": " "},
       {"zh": "от", "py": "от", "gl": "of, from"},
       {"zh": " "},
       {"zh": "сочинений", "py": "сочине́ние", "gl": "essays (gen. pl.)"}
-     ]
+     ],
+     "start": 255.26,
+     "end": 257.25
     }
    ]
   },
@@ -1556,15 +1696,15 @@
     {
      "id": "s070",
      "zh": "Стивен не хо́чет дава́ть ещё одно́ сочине́ние.",
-     "en": "Steven doesn't want to assign another essay.",
+     "en": "Steven doesn't want to give another essay.",
      "segments": [
-      {"zh": "Стивен", "py": "Сти́вен", "gl": "Steven"},
+      {"zh": "Стивен", "py": "Стивен", "gl": "Steven"},
       {"zh": " "},
       {"zh": "не", "py": "не", "gl": "not"},
       {"zh": " "},
       {"zh": "хо́чет", "py": "хоте́ть", "gl": "wants"},
       {"zh": " "},
-      {"zh": "дава́ть", "py": "дава́ть", "gl": "to give, assign"},
+      {"zh": "дава́ть", "py": "дава́ть", "gl": "to give"},
       {"zh": " "},
       {"zh": "ещё", "py": "ещё", "gl": "another, more"},
       {"zh": " "},
@@ -1572,7 +1712,9 @@
       {"zh": " "},
       {"zh": "сочине́ние", "py": "сочине́ние", "gl": "essay"},
       {"zh": "."}
-     ]
+     ],
+     "start": 258.06,
+     "end": 261.29
     },
     {
      "id": "s071",
@@ -1591,22 +1733,24 @@
       {"zh": " "},
       {"zh": "до", "py": "до", "gl": "until"},
       {"zh": " "},
-      {"zh": "са́мого", "py": "са́мый", "gl": "the very"},
+      {"zh": "са́мого", "py": "са́мый", "gl": "the very (gen.)"},
       {"zh": " "},
       {"zh": "экза́мена", "py": "экза́мен", "gl": "exam (gen.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 261.64,
+     "end": 265.11
     },
     {
      "id": "s072",
      "zh": "Он отпра́вит студе́нтов к DeepSeek и даст им крите́рии.",
-     "en": "He'll send the students to DeepSeek and give them the criteria.",
+     "en": "He will send the students to DeepSeek and give them the criteria.",
      "segments": [
       {"zh": "Он", "py": "он", "gl": "he"},
       {"zh": " "},
       {"zh": "отпра́вит", "py": "отпра́вить", "gl": "will send"},
       {"zh": " "},
-      {"zh": "студе́нтов", "py": "студе́нт", "gl": "students (acc. pl.)"},
+      {"zh": "студе́нтов", "py": "студе́нт", "gl": "students (acc.)"},
       {"zh": " "},
       {"zh": "к", "py": "к", "gl": "to"},
       {"zh": " "},
@@ -1618,9 +1762,11 @@
       {"zh": " "},
       {"zh": "им", "py": "они́", "gl": "them (dat.)"},
       {"zh": " "},
-      {"zh": "крите́рии", "py": "крите́рий", "gl": "criteria (pl.)"},
+      {"zh": "крите́рии", "py": "крите́рий", "gl": "criteria"},
       {"zh": "."}
-     ]
+     ],
+     "start": 265.4,
+     "end": 269.33
     }
    ]
   },
@@ -1631,38 +1777,40 @@
     {
      "id": "s073",
      "zh": "Два ме́сяца в приёмные часы́ студе́нты в основно́м тренирова́ли речь для IELTS.",
-     "en": "For two months, during office hours, students mostly practiced speaking for IELTS.",
+     "en": "For two months, during office hours the students mainly practised speaking for IELTS.",
      "segments": [
       {"zh": "Два", "py": "два", "gl": "two"},
       {"zh": " "},
       {"zh": "ме́сяца", "py": "ме́сяц", "gl": "months (gen.)"},
       {"zh": " "},
-      {"zh": "в", "py": "в", "gl": "during, in"},
+      {"zh": "в", "py": "в", "gl": "in, during"},
       {"zh": " "},
-      {"zh": "приёмные", "py": "приёмный", "gl": "office (reception)"},
+      {"zh": "приёмные", "py": "приёмный", "gl": "office (hours)"},
       {"zh": " "},
-      {"zh": "часы́", "py": "час", "gl": "hours (pl.)"},
+      {"zh": "часы́", "py": "час", "gl": "hours"},
       {"zh": " "},
       {"zh": "студе́нты", "py": "студе́нт", "gl": "students"},
       {"zh": " "},
       {"zh": "в", "py": "в", "gl": "in"},
       {"zh": " "},
-      {"zh": "основно́м", "py": "основно́й", "gl": "mostly (в основном)"},
+      {"zh": "основно́м", "py": "основно́й", "gl": "mainly (в основно́м)"},
       {"zh": " "},
-      {"zh": "тренирова́ли", "py": "тренирова́ть", "gl": "practiced (past)"},
+      {"zh": "тренирова́ли", "py": "тренирова́ть", "gl": "practised"},
       {"zh": " "},
-      {"zh": "речь", "py": "речь", "gl": "speech, speaking"},
+      {"zh": "речь", "py": "речь", "gl": "speaking, speech"},
       {"zh": " "},
       {"zh": "для", "py": "для", "gl": "for"},
       {"zh": " "},
       {"zh": "IELTS", "py": "IELTS", "gl": "the IELTS exam"},
       {"zh": "."}
-     ]
+     ],
+     "start": 269.94,
+     "end": 275.23
     },
     {
      "id": "s074",
      "zh": "А после́дние две неде́ли вопро́сы о сочине́ниях о́чень утоми́ли Сти́вена.",
-     "en": "But for the last two weeks, questions about essays have really worn Steven out.",
+     "en": "But in the last two weeks, questions about essays have really worn Steven out.",
      "segments": [
       {"zh": "А", "py": "а", "gl": "but"},
       {"zh": " "},
@@ -1678,13 +1826,15 @@
       {"zh": " "},
       {"zh": "сочине́ниях", "py": "сочине́ние", "gl": "essays (prep. pl.)"},
       {"zh": " "},
-      {"zh": "о́чень", "py": "о́чень", "gl": "very, really"},
+      {"zh": "о́чень", "py": "о́чень", "gl": "very much"},
       {"zh": " "},
       {"zh": "утоми́ли", "py": "утоми́ть", "gl": "wore out (past)"},
       {"zh": " "},
       {"zh": "Сти́вена", "py": "Сти́вен", "gl": "Steven (acc.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 275.46,
+     "end": 280.35
     }
    ]
   },
@@ -1699,11 +1849,13 @@
      "segments": [
       {"zh": "Claude", "py": "Claude", "gl": "the AI Claude"},
       {"zh": " "},
-      {"zh": "испортил", "py": "испо́ртить", "gl": "ruined (past)"},
+      {"zh": "испортил", "py": "испо́ртить", "gl": "ruined"},
       {"zh": " "},
       {"zh": "Рождество", "py": "Рождество́", "gl": "Christmas"},
       {"zh": "?"}
-     ]
+     ],
+     "start": 281.04,
+     "end": 282.65
     }
    ]
   },
@@ -1718,7 +1870,7 @@
      "segments": [
       {"zh": "Claude", "py": "Claude", "gl": "the AI Claude"},
       {"zh": " "},
-      {"zh": "дал", "py": "дать", "gl": "gave (past)"},
+      {"zh": "дал", "py": "дать", "gl": "gave"},
       {"zh": " "},
       {"zh": "Сти́вену", "py": "Сти́вен", "gl": "to Steven (dat.)"},
       {"zh": " "},
@@ -1728,7 +1880,9 @@
       {"zh": " "},
       {"zh": "ли́мита", "py": "ли́мит", "gl": "of the limit (gen.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 284.14,
+     "end": 286.73
     },
     {
      "id": "s077",
@@ -1737,13 +1891,13 @@
      "segments": [
       {"zh": "И", "py": "и", "gl": "and"},
       {"zh": " "},
-      {"zh": "ещё", "py": "ещё", "gl": "also, on top"},
+      {"zh": "ещё", "py": "ещё", "gl": "also, on top of that"},
       {"zh": " "},
       {"zh": "до", "py": "до", "gl": "until"},
       {"zh": " "},
       {"zh": "4", "py": "4"},
       {"zh": " "},
-      {"zh": "января́", "py": "янва́рь", "gl": "January (gen.)"},
+      {"zh": "января́", "py": "янва́рь", "gl": "of January (gen.)"},
       {"zh": " "},
       {"zh": "да́ют", "py": "дава́ть", "gl": "they give"},
       {"zh": " "},
@@ -1751,7 +1905,9 @@
       {"zh": " "},
       {"zh": "креди́ты", "py": "креди́т", "gl": "credits"},
       {"zh": "."}
-     ]
+     ],
+     "start": 286.86,
+     "end": 290.25
     },
     {
      "id": "s078",
@@ -1764,15 +1920,17 @@
       {"zh": ", "},
       {"zh": "почему́", "py": "почему́", "gl": "why"},
       {"zh": " "},
-      {"zh": "так", "py": "так", "gl": "this way"},
+      {"zh": "так", "py": "так", "gl": "this way, so"},
       {"zh": " "},
       {"zh": "де́лают", "py": "де́лать", "gl": "they do"},
       {"zh": " "},
-      {"zh": "в", "py": "в", "gl": "during"},
+      {"zh": "в", "py": "в", "gl": "during, in"},
       {"zh": " "},
       {"zh": "пра́здники", "py": "пра́здник", "gl": "holidays"},
       {"zh": "."}
-     ]
+     ],
+     "start": 290.88,
+     "end": 293.55
     },
     {
      "id": "s079",
@@ -1781,7 +1939,7 @@
      "segments": [
       {"zh": "Но", "py": "но", "gl": "but"},
       {"zh": " "},
-      {"zh": "от", "py": "от", "gl": "from, because of"},
+      {"zh": "от", "py": "от", "gl": "because of, from"},
       {"zh": " "},
       {"zh": "э́того", "py": "э́то", "gl": "this (gen.)"},
       {"zh": " "},
@@ -1801,12 +1959,14 @@
       {"zh": " "},
       {"zh": "семьёй", "py": "семья́", "gl": "family (instr.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 293.74,
+     "end": 297.91
     },
     {
      "id": "s080",
      "zh": "Стивен спра́шивает: «Что ва́жнее — ваши робо́ты или ваши лю́ди?»",
-     "en": "Steven asks: \"What matters more — your robots or your people?\"",
+     "en": "Steven asks: \"What's more important — your robots or your people?\"",
      "segments": [
       {"zh": "Стивен", "py": "Сти́вен", "gl": "Steven"},
       {"zh": " "},
@@ -1814,7 +1974,7 @@
       {"zh": ": «"},
       {"zh": "Что", "py": "что", "gl": "what"},
       {"zh": " "},
-      {"zh": "ва́жнее", "py": "ва́жный", "gl": "more important (comp.)"},
+      {"zh": "ва́жнее", "py": "ва́жный", "gl": "more important"},
       {"zh": " — "},
       {"zh": "ваши", "py": "ваш", "gl": "your"},
       {"zh": " "},
@@ -1824,9 +1984,11 @@
       {"zh": " "},
       {"zh": "ваши", "py": "ваш", "gl": "your"},
       {"zh": " "},
-      {"zh": "лю́ди", "py": "лю́ди", "gl": "people"},
+      {"zh": "лю́ди", "py": "челове́к", "gl": "people"},
       {"zh": "?»"}
-     ]
+     ],
+     "start": 298.2,
+     "end": 302.55
     }
    ]
   },
@@ -1839,9 +2001,9 @@
      "zh": "Всё равно́ он стара́ется потра́тить всё.",
      "en": "Still, he tries to use it all up.",
      "segments": [
-      {"zh": "Всё", "py": "всё", "gl": "still (всё равно́)"},
+      {"zh": "Всё", "py": "всё", "gl": "all (in всё равно́)"},
       {"zh": " "},
-      {"zh": "равно́", "py": "равно́", "gl": "anyway (всё равно́)"},
+      {"zh": "равно́", "py": "равно́", "gl": "still, anyway"},
       {"zh": " "},
       {"zh": "он", "py": "он", "gl": "he"},
       {"zh": " "},
@@ -1849,16 +2011,18 @@
       {"zh": " "},
       {"zh": "потра́тить", "py": "потра́тить", "gl": "to spend, use up"},
       {"zh": " "},
-      {"zh": "всё", "py": "весь", "gl": "everything (всё)"},
+      {"zh": "всё", "py": "всё", "gl": "everything"},
       {"zh": "."}
-     ]
+     ],
+     "start": 303.02,
+     "end": 305.6
     },
     {
      "id": "s082",
      "zh": "У него́ потраче́но то́лько 25% неде́льного ли́мита.",
      "en": "He has used only 25% of his weekly limit.",
      "segments": [
-      {"zh": "У", "py": "у", "gl": "at, by (possession)"},
+      {"zh": "У", "py": "у", "gl": "at (у него́ = he has)"},
       {"zh": " "},
       {"zh": "него́", "py": "он", "gl": "him (gen.)"},
       {"zh": " "},
@@ -1872,7 +2036,9 @@
       {"zh": " "},
       {"zh": "ли́мита", "py": "ли́мит", "gl": "of the limit (gen.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 305.6,
+     "end": 309.27
     },
     {
      "id": "s083",
@@ -1893,7 +2059,9 @@
       {"zh": " "},
       {"zh": "фо́то", "py": "фо́то", "gl": "photos"},
       {"zh": "."}
-     ]
+     ],
+     "start": 309.98,
+     "end": 312.83
     }
    ]
   },
@@ -1906,14 +2074,16 @@
      "zh": "Тренировка и шоколадные пирожки",
      "en": "A workout and chocolate pies",
      "segments": [
-      {"zh": "Тренировка", "py": "трениро́вка", "gl": "workout"},
+      {"zh": "Тренировка", "py": "тренировка", "gl": "workout"},
       {"zh": " "},
       {"zh": "и", "py": "и", "gl": "and"},
       {"zh": " "},
       {"zh": "шоколадные", "py": "шокола́дный", "gl": "chocolate"},
       {"zh": " "},
       {"zh": "пирожки", "py": "пирожо́к", "gl": "little pies"}
-     ]
+     ],
+     "start": 313.2,
+     "end": 316.05
     }
    ]
   },
@@ -1924,7 +2094,7 @@
     {
      "id": "s085",
      "zh": "Сего́дня Сти́вен не бе́гал.",
-     "en": "Today Steven didn't run.",
+     "en": "Today Steven didn't go running.",
      "segments": [
       {"zh": "Сего́дня", "py": "сего́дня", "gl": "today"},
       {"zh": " "},
@@ -1934,12 +2104,14 @@
       {"zh": " "},
       {"zh": "бе́гал", "py": "бе́гать", "gl": "ran (past)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 317.46,
+     "end": 319.28
     },
     {
      "id": "s086",
      "zh": "Он сде́лал си́ловую тренирова́ку: махи́ ги́рей, пры́жки со ска́чущей верёвкой и броски́ мяча́ об пол.",
-     "en": "He did a strength workout: kettlebell swings, jump rope and medicine ball slams.",
+     "en": "He did a strength workout: kettlebell swings, jump rope and ball slams on the floor.",
      "segments": [
       {"zh": "Он", "py": "он", "gl": "he"},
       {"zh": " "},
@@ -1947,7 +2119,7 @@
       {"zh": " "},
       {"zh": "си́ловую", "py": "си́ловой", "gl": "strength"},
       {"zh": " "},
-      {"zh": "тренирова́ку", "py": "трениро́вка", "gl": "workout"},
+      {"zh": "тренирова́ку", "py": "тренировка", "gl": "workout (acc.)"},
       {"zh": ": "},
       {"zh": "махи́", "py": "мах", "gl": "swings"},
       {"zh": " "},
@@ -1957,7 +2129,7 @@
       {"zh": " "},
       {"zh": "со", "py": "с", "gl": "with"},
       {"zh": " "},
-      {"zh": "ска́чущей", "py": "ска́чущий", "gl": "jumping"},
+      {"zh": "ска́чущей", "py": "ска́чущий", "gl": "skipping"},
       {"zh": " "},
       {"zh": "верёвкой", "py": "верёвка", "gl": "rope (instr.)"},
       {"zh": " "},
@@ -1965,22 +2137,24 @@
       {"zh": " "},
       {"zh": "броски́", "py": "бросо́к", "gl": "throws"},
       {"zh": " "},
-      {"zh": "мяча́", "py": "мяч", "gl": "of a ball (gen.)"},
+      {"zh": "мяча́", "py": "мяч", "gl": "ball (gen.)"},
       {"zh": " "},
       {"zh": "об", "py": "об", "gl": "against"},
       {"zh": " "},
       {"zh": "пол", "py": "пол", "gl": "floor"},
       {"zh": "."}
-     ]
+     ],
+     "start": 319.28,
+     "end": 328.27
     },
     {
      "id": "s087",
      "zh": "Он броса́л пы́льный мяч в подва́льном за́ле.",
-     "en": "He threw a dusty ball in a basement gym.",
+     "en": "He was throwing a dusty ball in the basement gym.",
      "segments": [
       {"zh": "Он", "py": "он", "gl": "he"},
       {"zh": " "},
-      {"zh": "броса́л", "py": "броса́ть", "gl": "threw (past)"},
+      {"zh": "броса́л", "py": "броса́ть", "gl": "was throwing"},
       {"zh": " "},
       {"zh": "пы́льный", "py": "пы́льный", "gl": "dusty"},
       {"zh": " "},
@@ -1992,7 +2166,9 @@
       {"zh": " "},
       {"zh": "за́ле", "py": "зал", "gl": "gym (prep.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 329.11,
+     "end": 332.35
     },
     {
      "id": "s088",
@@ -2015,7 +2191,9 @@
       {"zh": " "},
       {"zh": "ка́шель", "py": "ка́шель", "gl": "cough"},
       {"zh": "?»"}
-     ]
+     ],
+     "start": 332.93,
+     "end": 337.55
     },
     {
      "id": "s089",
@@ -2028,26 +2206,28 @@
       {"zh": ": «"},
       {"zh": "Тогда́", "py": "тогда́", "gl": "then"},
       {"zh": " "},
-      {"zh": "не", "py": "не", "gl": "don't"},
+      {"zh": "не", "py": "не", "gl": "not"},
       {"zh": " "},
-      {"zh": "ходи́", "py": "ходи́ть", "gl": "go (imperative)"},
+      {"zh": "ходи́", "py": "ходи́ть", "gl": "go (imper.)"},
       {"zh": " "},
       {"zh": "в", "py": "в", "gl": "to"},
       {"zh": " "},
       {"zh": "зал", "py": "зал", "gl": "gym"},
       {"zh": "»."}
-     ]
+     ],
+     "start": 338.39,
+     "end": 341.55
     },
     {
      "id": "s090",
      "zh": "Стивен отве́тил: «Дорога́я, я не э́то хоте́л сказа́ть!»",
-     "en": "Steven replied: \"Darling, that's not what I meant!\"",
+     "en": "Steven replied: \"Dear, that's not what I meant!\"",
      "segments": [
       {"zh": "Стивен", "py": "Сти́вен", "gl": "Steven"},
       {"zh": " "},
       {"zh": "отве́тил", "py": "отве́тить", "gl": "replied (past)"},
       {"zh": ": «"},
-      {"zh": "Дорога́я", "py": "дорого́й", "gl": "darling"},
+      {"zh": "Дорога́я", "py": "дорого́й", "gl": "dear"},
       {"zh": ", "},
       {"zh": "я", "py": "я", "gl": "I"},
       {"zh": " "},
@@ -2059,7 +2239,9 @@
       {"zh": " "},
       {"zh": "сказа́ть", "py": "сказа́ть", "gl": "to say"},
       {"zh": "!»"}
-     ]
+     ],
+     "start": 342.16,
+     "end": 347.06
     }
    ]
   },
@@ -2072,13 +2254,15 @@
      "zh": "Приве́зли «Чо́ко Пай».",
      "en": "They delivered Choco Pies.",
      "segments": [
-      {"zh": "Приве́зли", "py": "привезти́", "gl": "brought, delivered"},
+      {"zh": "Приве́зли", "py": "привезти́", "gl": "brought, delivered (past)"},
       {"zh": " «"},
       {"zh": "Чо́ко", "py": "Чо́ко", "gl": "Choco (brand)"},
       {"zh": " "},
       {"zh": "Пай", "py": "Пай", "gl": "Pie (brand)"},
       {"zh": "»."}
-     ]
+     ],
+     "start": 347.06,
+     "end": 349.96
     },
     {
      "id": "s092",
@@ -2097,14 +2281,16 @@
       {"zh": " "},
       {"zh": "студе́нтов", "py": "студе́нт", "gl": "students (gen. pl.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 349.96,
+     "end": 354.46
     },
     {
      "id": "s093",
      "zh": "Одну́ Сти́вен дал подру́ге, а две съел сам.",
      "en": "Steven gave one to his girlfriend and ate two himself.",
      "segments": [
-      {"zh": "Одну́", "py": "оди́н", "gl": "one (acc. fem.)"},
+      {"zh": "Одну́", "py": "оди́н", "gl": "one (fem. acc.)"},
       {"zh": " "},
       {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
       {"zh": " "},
@@ -2114,13 +2300,15 @@
       {"zh": ", "},
       {"zh": "а", "py": "а", "gl": "and, while"},
       {"zh": " "},
-      {"zh": "две", "py": "два", "gl": "two"},
+      {"zh": "две", "py": "два", "gl": "two (fem.)"},
       {"zh": " "},
       {"zh": "съел", "py": "съесть", "gl": "ate (past)"},
       {"zh": " "},
       {"zh": "сам", "py": "сам", "gl": "himself"},
       {"zh": "."}
-     ]
+     ],
+     "start": 354.46,
+     "end": 359.3
     },
     {
      "id": "s094",
@@ -2137,7 +2325,9 @@
       {"zh": " "},
       {"zh": "Рождество́", "py": "Рождество́", "gl": "Christmas"},
       {"zh": "."}
-     ]
+     ],
+     "start": 359.3,
+     "end": 363.12
     },
     {
      "id": "s095",
@@ -2162,7 +2352,9 @@
       {"zh": " "},
       {"zh": "ку́ртка", "py": "ку́ртка", "gl": "jacket"},
       {"zh": "."}
-     ]
+     ],
+     "start": 363.12,
+     "end": 369.3
     },
     {
      "id": "s096",
@@ -2177,11 +2369,13 @@
       {"zh": " "},
       {"zh": "мо́жет", "py": "мочь", "gl": "can"},
       {"zh": " "},
-      {"zh": "сыгра́ть", "py": "сыгра́ть", "gl": "to play (a role)"},
+      {"zh": "сыгра́ть", "py": "сыгра́ть", "gl": "to play"},
       {"zh": " "},
       {"zh": "Са́нту", "py": "Са́нта", "gl": "Santa (acc.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 369.3,
+     "end": 371.4
     }
    ]
   },
@@ -2201,7 +2395,9 @@
       {"zh": "и", "py": "и", "gl": "and"},
       {"zh": " "},
       {"zh": "юань", "py": "ю́ань", "gl": "yuan"}
-     ]
+     ],
+     "start": 371.4,
+     "end": 375.1
     }
    ]
   },
@@ -2226,7 +2422,9 @@
       {"zh": " "},
       {"zh": "де́ньги", "py": "де́ньги", "gl": "money"},
       {"zh": "."}
-     ]
+     ],
+     "start": 375.1,
+     "end": 378.94
     },
     {
      "id": "s099",
@@ -2243,14 +2441,16 @@
       {"zh": " "},
       {"zh": "дорого́й", "py": "дорого́й", "gl": "expensive"},
       {"zh": "."}
-     ]
+     ],
+     "start": 378.94,
+     "end": 382.72
     },
     {
      "id": "s100",
      "zh": "А зо́лото и биткойн де́шевле.",
-     "en": "And gold and bitcoin are cheaper.",
+     "en": "But gold and bitcoin are cheaper.",
      "segments": [
-      {"zh": "А", "py": "а", "gl": "and, while"},
+      {"zh": "А", "py": "а", "gl": "but"},
       {"zh": " "},
       {"zh": "зо́лото", "py": "зо́лото", "gl": "gold"},
       {"zh": " "},
@@ -2258,9 +2458,11 @@
       {"zh": " "},
       {"zh": "биткойн", "py": "битко́йн", "gl": "bitcoin"},
       {"zh": " "},
-      {"zh": "де́шевле", "py": "дешёвый", "gl": "cheaper (compar.)"},
+      {"zh": "де́шевле", "py": "дешёвый", "gl": "cheaper"},
       {"zh": "."}
-     ]
+     ],
+     "start": 382.72,
+     "end": 385.0
     },
     {
      "id": "s101",
@@ -2281,9 +2483,11 @@
       {"zh": " "},
       {"zh": "ра́зные", "py": "ра́зный", "gl": "different, opposite"},
       {"zh": " "},
-      {"zh": "сто́роны", "py": "сторона́", "gl": "directions (pl.)"},
+      {"zh": "сто́роны", "py": "сторона́", "gl": "directions (acc. pl.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 385.0,
+     "end": 388.3
     },
     {
      "id": "s102",
@@ -2294,19 +2498,21 @@
       {"zh": " "},
       {"zh": "до́ллар", "py": "до́ллар", "gl": "dollar"},
       {"zh": " "},
-      {"zh": "ста́нет", "py": "стать", "gl": "will become"},
+      {"zh": "ста́нет", "py": "стать", "gl": "becomes (future)"},
       {"zh": " "},
-      {"zh": "сла́бее", "py": "сла́бый", "gl": "weaker (compar.)"},
+      {"zh": "сла́бее", "py": "сла́бый", "gl": "weaker"},
       {"zh": ", "},
       {"zh": "зо́лото", "py": "зо́лото", "gl": "gold"},
       {"zh": " "},
       {"zh": "снова", "py": "сно́ва", "gl": "again"},
       {"zh": " "},
-      {"zh": "пойдёт", "py": "пойти́", "gl": "will go"},
+      {"zh": "пойдёт", "py": "пойти́", "gl": "will go (future)"},
       {"zh": " "},
       {"zh": "вверх", "py": "вверх", "gl": "up"},
       {"zh": "."}
-     ]
+     ],
+     "start": 388.3,
+     "end": 393.16
     }
    ]
   },
@@ -2327,7 +2533,9 @@
       {"zh": " "},
       {"zh": "си́льный", "py": "си́льный", "gl": "strong"},
       {"zh": "."}
-     ]
+     ],
+     "start": 393.16,
+     "end": 396.3
     },
     {
      "id": "s104",
@@ -2346,7 +2554,9 @@
       {"zh": " "},
       {"zh": "домо́й", "py": "домо́й", "gl": "home"},
       {"zh": "."}
-     ]
+     ],
+     "start": 396.3,
+     "end": 399.32
     },
     {
      "id": "s105",
@@ -2367,7 +2577,9 @@
       {"zh": " "},
       {"zh": "юа́ня", "py": "ю́ань", "gl": "yuan (gen.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 399.32,
+     "end": 406.01
     },
     {
      "id": "s106",
@@ -2376,7 +2588,7 @@
      "segments": [
       {"zh": "Банк", "py": "банк", "gl": "bank"},
       {"zh": " "},
-      {"zh": "Кита́я", "py": "Кита́й", "gl": "of China (gen.)"},
+      {"zh": "Кита́я", "py": "Кита́й", "gl": "China (gen.)"},
       {"zh": " "},
       {"zh": "де́лает", "py": "де́лать", "gl": "makes"},
       {"zh": " "},
@@ -2386,32 +2598,36 @@
       {"zh": " "},
       {"zh": "наро́чно", "py": "наро́чно", "gl": "on purpose"},
       {"zh": "?"}
-     ]
+     ],
+     "start": 406.18,
+     "end": 409.65
     },
     {
      "id": "s107",
      "zh": "Об э́том есть страни́ца China Policy Watch на GitHub.",
-     "en": "There is a China Policy Watch page about this on GitHub.",
+     "en": "There is a page about this called China Policy Watch on GitHub.",
      "segments": [
       {"zh": "Об", "py": "о", "gl": "about"},
       {"zh": " "},
       {"zh": "э́том", "py": "э́то", "gl": "this (prep.)"},
       {"zh": " "},
-      {"zh": "есть", "py": "есть", "gl": "there is"},
+      {"zh": "есть", "py": "быть", "gl": "there is"},
       {"zh": " "},
       {"zh": "страни́ца", "py": "страни́ца", "gl": "page"},
       {"zh": " "},
-      {"zh": "China", "py": "China", "gl": "part of page name"},
+      {"zh": "China", "py": "China", "gl": "China (page name)"},
       {"zh": " "},
-      {"zh": "Policy", "py": "Policy", "gl": "part of page name"},
+      {"zh": "Policy", "py": "Policy", "gl": "policy (page name)"},
       {"zh": " "},
-      {"zh": "Watch", "py": "Watch", "gl": "part of page name"},
+      {"zh": "Watch", "py": "Watch", "gl": "watch (page name)"},
       {"zh": " "},
       {"zh": "на", "py": "на", "gl": "on"},
       {"zh": " "},
       {"zh": "GitHub", "py": "GitHub", "gl": "the site GitHub"},
       {"zh": "."}
-     ]
+     ],
+     "start": 409.76,
+     "end": 413.67
     }
    ]
   },
@@ -2431,7 +2647,9 @@
       {"zh": "грустный", "py": "гру́стный", "gl": "sad"},
       {"zh": " "},
       {"zh": "Санта", "py": "Са́нта", "gl": "Santa"}
-     ]
+     ],
+     "start": 413.86,
+     "end": 416.35
     }
    ]
   },
@@ -2446,9 +2664,9 @@
      "segments": [
       {"zh": "В", "py": "в", "gl": "at"},
       {"zh": " "},
-      {"zh": "конце́", "py": "коне́ц", "gl": "end (prep.)"},
+      {"zh": "конце́", "py": "коне́ц", "gl": "end"},
       {"zh": " "},
-      {"zh": "сочельника", "py": "соче́льник", "gl": "Christmas Eve (gen.)"},
+      {"zh": "сочельника", "py": "соче́льник", "gl": "of Christmas Eve"},
       {"zh": " "},
       {"zh": "Сти́вен", "py": "Сти́вен", "gl": "Steven"},
       {"zh": " "},
@@ -2458,16 +2676,18 @@
       {"zh": " «"},
       {"zh": "Визи́т", "py": "визи́т", "gl": "visit"},
       {"zh": " "},
-      {"zh": "свято́го", "py": "свято́й", "gl": "saint (gen.)"},
+      {"zh": "свято́го", "py": "свято́й", "gl": "of Saint"},
       {"zh": " "},
-      {"zh": "Никола́я", "py": "Никола́й", "gl": "Nicholas (gen.)"},
+      {"zh": "Никола́я", "py": "Никола́й", "gl": "Nicholas"},
       {"zh": "»."}
-     ]
+     ],
+     "start": 416.62,
+     "end": 422.42
     },
     {
      "id": "s110",
      "zh": "Пото́м он прочита́л Ева́нгелие от Луки́, глава́ 2, в англи́йской Библии короля́ Якова.",
-     "en": "Then he read the Gospel of Luke, chapter 2, in the King James Bible.",
+     "en": "Then he read the Gospel of Luke, chapter 2, in the English King James Bible.",
      "segments": [
       {"zh": "Пото́м", "py": "пото́м", "gl": "then"},
       {"zh": " "},
@@ -2477,9 +2697,9 @@
       {"zh": " "},
       {"zh": "Ева́нгелие", "py": "Ева́нгелие", "gl": "Gospel"},
       {"zh": " "},
-      {"zh": "от", "py": "от", "gl": "according to"},
+      {"zh": "от", "py": "от", "gl": "of, according to"},
       {"zh": " "},
-      {"zh": "Луки́", "py": "Лука́", "gl": "Luke (gen.)"},
+      {"zh": "Луки́", "py": "Лука́", "gl": "Luke"},
       {"zh": ", "},
       {"zh": "глава́", "py": "глава́", "gl": "chapter"},
       {"zh": " "},
@@ -2489,13 +2709,15 @@
       {"zh": " "},
       {"zh": "англи́йской", "py": "англи́йский", "gl": "English"},
       {"zh": " "},
-      {"zh": "Библии", "py": "Би́блия", "gl": "Bible (prep.)"},
+      {"zh": "Библии", "py": "Би́блия", "gl": "Bible"},
       {"zh": " "},
-      {"zh": "короля́", "py": "коро́ль", "gl": "king (gen.)"},
+      {"zh": "короля́", "py": "коро́ль", "gl": "of King"},
       {"zh": " "},
-      {"zh": "Якова", "py": "Я́ков", "gl": "James (gen.)"},
+      {"zh": "Якова", "py": "Я́ков", "gl": "James"},
       {"zh": "."}
-     ]
+     ],
+     "start": 422.42,
+     "end": 428.33
     }
    ]
   },
@@ -2508,25 +2730,27 @@
      "zh": "А ещё он следи́л за Са́нтой на са́йте NORAD.",
      "en": "He also tracked Santa on the NORAD website.",
      "segments": [
-      {"zh": "А", "py": "а", "gl": "and"},
+      {"zh": "А", "py": "а", "gl": "and, also"},
       {"zh": " "},
-      {"zh": "ещё", "py": "ещё", "gl": "also"},
+      {"zh": "ещё", "py": "ещё", "gl": "also, in addition"},
       {"zh": " "},
       {"zh": "он", "py": "он", "gl": "he"},
       {"zh": " "},
       {"zh": "следи́л", "py": "следи́ть", "gl": "tracked, followed"},
       {"zh": " "},
-      {"zh": "за", "py": "за", "gl": "(after следить)"},
+      {"zh": "за", "py": "за", "gl": "after (+ instr.)"},
       {"zh": " "},
       {"zh": "Са́нтой", "py": "Са́нта", "gl": "Santa (instr.)"},
       {"zh": " "},
       {"zh": "на", "py": "на", "gl": "on"},
       {"zh": " "},
-      {"zh": "са́йте", "py": "сайт", "gl": "website (prep.)"},
+      {"zh": "са́йте", "py": "сайт", "gl": "website"},
       {"zh": " "},
-      {"zh": "NORAD", "py": "NORAD", "gl": "the agency NORAD"},
+      {"zh": "NORAD", "py": "NORAD", "gl": "NORAD (US-Canada air defense)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 428.42,
+     "end": 430.91
     },
     {
      "id": "s112",
@@ -2535,7 +2759,7 @@
      "segments": [
       {"zh": "Санта", "py": "Са́нта", "gl": "Santa"},
       {"zh": " "},
-      {"zh": "вы́летел", "py": "вы́лететь", "gl": "took off"},
+      {"zh": "вы́летел", "py": "вы́лететь", "gl": "took off, flew out"},
       {"zh": " "},
       {"zh": "в", "py": "в", "gl": "at"},
       {"zh": " "},
@@ -2543,15 +2767,17 @@
       {"zh": " "},
       {"zh": "часо́в", "py": "час", "gl": "o'clock (gen. pl.)"},
       {"zh": " "},
-      {"zh": "ве́чера", "py": "ве́чер", "gl": "in the evening (gen.)"},
+      {"zh": "ве́чера", "py": "ве́чер", "gl": "in the evening"},
       {"zh": " "},
-      {"zh": "по", "py": "по", "gl": "according to"},
+      {"zh": "по", "py": "по", "gl": "by, according to"},
       {"zh": " "},
       {"zh": "пеки́нскому", "py": "пеки́нский", "gl": "Beijing"},
       {"zh": " "},
-      {"zh": "вре́мени", "py": "вре́мя", "gl": "time (dat.)"},
+      {"zh": "вре́мени", "py": "вре́мя", "gl": "time"},
       {"zh": "."}
-     ]
+     ],
+     "start": 431.66,
+     "end": 435.51
     },
     {
      "id": "s113",
@@ -2562,9 +2788,11 @@
       {"zh": " "},
       {"zh": "счита́л", "py": "счита́ть", "gl": "counted"},
       {"zh": " "},
-      {"zh": "секу́нды", "py": "секу́нда", "gl": "seconds (acc. pl.)"},
+      {"zh": "секу́нды", "py": "секу́нда", "gl": "seconds"},
       {"zh": "."}
-     ]
+     ],
+     "start": 435.86,
+     "end": 437.63
     },
     {
      "id": "s114",
@@ -2577,12 +2805,14 @@
       {"zh": " "},
       {"zh": "гру́зилась", "py": "грузи́ться", "gl": "was loading"},
       {"zh": "."}
-     ]
+     ],
+     "start": 437.82,
+     "end": 440.0
     },
     {
      "id": "s115",
      "zh": "А пото́м он уви́дел то́лько карти́нку: Са́нта в мастерско́й.",
-     "en": "And then all he saw was a picture: Santa in his workshop.",
+     "en": "And then he saw only a picture: Santa in his workshop.",
      "segments": [
       {"zh": "А", "py": "а", "gl": "and"},
       {"zh": " "},
@@ -2594,15 +2824,17 @@
       {"zh": " "},
       {"zh": "то́лько", "py": "то́лько", "gl": "only"},
       {"zh": " "},
-      {"zh": "карти́нку", "py": "карти́нка", "gl": "picture (acc.)"},
+      {"zh": "карти́нку", "py": "карти́нка", "gl": "picture"},
       {"zh": ": "},
       {"zh": "Са́нта", "py": "Са́нта", "gl": "Santa"},
       {"zh": " "},
       {"zh": "в", "py": "в", "gl": "in"},
       {"zh": " "},
-      {"zh": "мастерско́й", "py": "мастерска́я", "gl": "workshop (prep.)"},
+      {"zh": "мастерско́й", "py": "мастерска́я", "gl": "workshop"},
       {"zh": "."}
-     ]
+     ],
+     "start": 440.0,
+     "end": 443.1
     },
     {
      "id": "s116",
@@ -2611,32 +2843,36 @@
      "segments": [
       {"zh": "И", "py": "и", "gl": "and"},
       {"zh": " "},
-      {"zh": "слова́", "py": "сло́во", "gl": "words (pl.)"},
+      {"zh": "слова́", "py": "сло́во", "gl": "words"},
       {"zh": ": «"},
-      {"zh": "Приходи́те", "py": "приходи́ть", "gl": "come (imper.)"},
+      {"zh": "Приходи́те", "py": "приходи́ть", "gl": "come (imperative)"},
       {"zh": " "},
       {"zh": "1", "py": "1"},
       {"zh": " "},
-      {"zh": "декабря́", "py": "дека́брь", "gl": "December (gen.)"},
+      {"zh": "декабря́", "py": "дека́брь", "gl": "of December"},
       {"zh": "»."}
-     ]
+     ],
+     "start": 443.1,
+     "end": 446.53
     },
     {
      "id": "s117",
      "zh": "Стивен сказа́л: «Немно́го разочарова́ние, да?»",
-     "en": "Steven said, \"A bit of a letdown, huh?\"",
+     "en": "Steven said, \"A bit of a disappointment, huh?\"",
      "segments": [
       {"zh": "Стивен", "py": "Сти́вен", "gl": "Steven"},
       {"zh": " "},
       {"zh": "сказа́л", "py": "сказа́ть", "gl": "said"},
       {"zh": ": «"},
-      {"zh": "Немно́го", "py": "немно́го", "gl": "a bit"},
+      {"zh": "Немно́го", "py": "немно́го", "gl": "a little, a bit"},
       {"zh": " "},
       {"zh": "разочарова́ние", "py": "разочарова́ние", "gl": "disappointment"},
       {"zh": ", "},
       {"zh": "да", "py": "да", "gl": "right?, huh?"},
       {"zh": "?»"}
-     ]
+     ],
+     "start": 446.86,
+     "end": 449.93
     },
     {
      "id": "s118",
@@ -2651,9 +2887,11 @@
       {"zh": " "},
       {"zh": "его́", "py": "его́", "gl": "his"},
       {"zh": " "},
-      {"zh": "трансля́цию", "py": "трансля́ция", "gl": "livestream (acc.)"},
+      {"zh": "трансля́цию", "py": "трансля́ция", "gl": "livestream, broadcast"},
       {"zh": "."}
-     ]
+     ],
+     "start": 450.54,
+     "end": 453.09
     }
    ]
   },
@@ -2664,10 +2902,12 @@
     {
      "id": "s119",
      "zh": "Главное",
-     "en": "The gist",
+     "en": "The main thing",
      "segments": [
       {"zh": "Главное", "py": "гла́вное", "gl": "the main thing"}
-     ]
+     ],
+     "start": 453.36,
+     "end": 454.06
     }
    ]
   },
@@ -2678,13 +2918,13 @@
     {
      "id": "s120",
      "zh": "В э́том году́ Рождество́ в Пеки́не бы́ло ти́хим.",
-     "en": "This year, Christmas in Beijing was quiet.",
+     "en": "This year Christmas in Beijing was quiet.",
      "segments": [
       {"zh": "В", "py": "в", "gl": "in"},
       {"zh": " "},
       {"zh": "э́том", "py": "э́тот", "gl": "this"},
       {"zh": " "},
-      {"zh": "году́", "py": "год", "gl": "year (prep.)"},
+      {"zh": "году́", "py": "год", "gl": "year"},
       {"zh": " "},
       {"zh": "Рождество́", "py": "Рождество́", "gl": "Christmas"},
       {"zh": " "},
@@ -2692,18 +2932,20 @@
       {"zh": " "},
       {"zh": "Пеки́не", "py": "Пеки́н", "gl": "Beijing"},
       {"zh": " "},
-      {"zh": "бы́ло", "py": "быть", "gl": "was (past)"},
+      {"zh": "бы́ло", "py": "быть", "gl": "was"},
       {"zh": " "},
-      {"zh": "ти́хим", "py": "ти́хий", "gl": "quiet (instr.)"},
+      {"zh": "ти́хим", "py": "ти́хий", "gl": "quiet"},
       {"zh": "."}
-     ]
+     ],
+     "start": 454.06,
+     "end": 457.91
     },
     {
      "id": "s121",
      "zh": "Сове́ты не пра́здновать и ни одно́й ёлки на рабо́те.",
      "en": "Advice not to celebrate, and not a single Christmas tree at work.",
      "segments": [
-      {"zh": "Сове́ты", "py": "сове́т", "gl": "advice (pl.)"},
+      {"zh": "Сове́ты", "py": "сове́т", "gl": "advice"},
       {"zh": " "},
       {"zh": "не", "py": "не", "gl": "not"},
       {"zh": " "},
@@ -2711,22 +2953,24 @@
       {"zh": " "},
       {"zh": "и", "py": "и", "gl": "and"},
       {"zh": " "},
-      {"zh": "ни", "py": "ни", "gl": "not a single"},
+      {"zh": "ни", "py": "ни", "gl": "not (a single)"},
       {"zh": " "},
-      {"zh": "одно́й", "py": "оди́н", "gl": "one (gen.)"},
+      {"zh": "одно́й", "py": "оди́н", "gl": "a single"},
       {"zh": " "},
       {"zh": "ёлки", "py": "ёлка", "gl": "Christmas tree (gen.)"},
       {"zh": " "},
       {"zh": "на", "py": "на", "gl": "at"},
       {"zh": " "},
-      {"zh": "рабо́те", "py": "рабо́та", "gl": "work (prep.)"},
+      {"zh": "рабо́те", "py": "рабо́та", "gl": "work"},
       {"zh": "."}
-     ]
+     ],
+     "start": 458.0,
+     "end": 461.51
     },
     {
      "id": "s122",
      "zh": "Но был и борщ с пельме́нями, и шапка Са́нты, и два хоро́ших чте́ния.",
-     "en": "But there was also borscht with pelmeni, a Santa hat, and two good reads.",
+     "en": "But there was also borscht with pelmeni, a Santa hat, and two good readings.",
      "segments": [
       {"zh": "Но", "py": "но", "gl": "but"},
       {"zh": " "},
@@ -2738,23 +2982,25 @@
       {"zh": " "},
       {"zh": "с", "py": "с", "gl": "with"},
       {"zh": " "},
-      {"zh": "пельме́нями", "py": "пельме́нь", "gl": "dumplings (instr. pl.)"},
+      {"zh": "пельме́нями", "py": "пельме́нь", "gl": "pelmeni dumplings (instr.)"},
       {"zh": ", "},
       {"zh": "и", "py": "и", "gl": "and"},
       {"zh": " "},
       {"zh": "шапка", "py": "ша́пка", "gl": "hat"},
       {"zh": " "},
-      {"zh": "Са́нты", "py": "Са́нта", "gl": "Santa (gen.)"},
+      {"zh": "Са́нты", "py": "Са́нта", "gl": "Santa's"},
       {"zh": ", "},
       {"zh": "и", "py": "и", "gl": "and"},
       {"zh": " "},
       {"zh": "два", "py": "два", "gl": "two"},
       {"zh": " "},
-      {"zh": "хоро́ших", "py": "хоро́ший", "gl": "good (gen. pl.)"},
+      {"zh": "хоро́ших", "py": "хоро́ший", "gl": "good"},
       {"zh": " "},
-      {"zh": "чте́ния", "py": "чте́ние", "gl": "reads (gen.)"},
+      {"zh": "чте́ния", "py": "чте́ние", "gl": "readings"},
       {"zh": "."}
-     ]
+     ],
+     "start": 461.72,
+     "end": 467.41
     },
     {
      "id": "s123",
@@ -2765,7 +3011,9 @@
       {"zh": " "},
       {"zh": "Рождество́м", "py": "Рождество́", "gl": "Christmas (instr.)"},
       {"zh": "!"}
-     ]
+     ],
+     "start": 467.66,
+     "end": 469.05
     },
     {
      "id": "s124",
@@ -2774,13 +3022,13 @@
      "segments": [
       {"zh": "И", "py": "и", "gl": "and"},
       {"zh": ", "},
-      {"zh": "мо́жет", "py": "мочь", "gl": "may (part of 'maybe')"},
+      {"zh": "мо́жет", "py": "мочь", "gl": "maybe (with быть)"},
       {"zh": " "},
-      {"zh": "быть", "py": "быть", "gl": "be (part of 'maybe')"},
+      {"zh": "быть", "py": "быть", "gl": "be"},
       {"zh": ", "},
       {"zh": "пусть", "py": "пусть", "gl": "let"},
       {"zh": " "},
-      {"zh": "бу́дет", "py": "быть", "gl": "there will be"},
+      {"zh": "бу́дет", "py": "быть", "gl": "there be (fut.)"},
       {"zh": " "},
       {"zh": "ме́ньше", "py": "ме́ньше", "gl": "less"},
       {"zh": " "},
@@ -2788,7 +3036,7 @@
       {"zh": " "},
       {"zh": "с", "py": "с", "gl": "with"},
       {"zh": " "},
-      {"zh": "робо́тами", "py": "робо́т", "gl": "robots (instr. pl.)"},
+      {"zh": "робо́тами", "py": "робо́т", "gl": "robots (instr.)"},
       {"zh": " "},
       {"zh": "и", "py": "и", "gl": "and"},
       {"zh": " "},
@@ -2796,11 +3044,13 @@
       {"zh": " "},
       {"zh": "с", "py": "с", "gl": "with"},
       {"zh": " "},
-      {"zh": "ва́шими", "py": "ваш", "gl": "your (instr. pl.)"},
+      {"zh": "ва́шими", "py": "ваш", "gl": "your"},
       {"zh": " "},
       {"zh": "людьми́", "py": "лю́ди", "gl": "people (instr.)"},
       {"zh": "."}
-     ]
+     ],
+     "start": 469.64,
+     "end": 475.21
     }
    ]
   }
