@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-28T15:26",
+ "updated": "2026-12-28T17:16",
  "episodes": [
+  {
+   "id": "ssab-2026-12-28",
+   "date": "2026-12-28",
+   "title": "AI, Drums, and Real Teachers",
+   "titleRu": "ИИ, бараба́ны и живы́е учителя́",
+   "description": "Steven talks about using AI to make his December Drums tracks and whether that counts as cheating, his yearly creative marathons, and his plans for math rock and animation. He also covers wasting his Claude gift credits, his idea for a private AI for his university department, and whether italki and AI still leave room for human language teachers.",
+   "duration": 501,
+   "words": 850,
+   "hasAudio": true
+  },
   {
    "id": "ssab-2026-12-25",
    "date": "2026-12-25",
