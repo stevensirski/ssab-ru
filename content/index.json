@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-28T17:16",
+ "updated": "2026-12-29T18:44",
  "episodes": [
+  {
+   "id": "ssab-2026-12-29",
+   "date": "2026-12-29",
+   "title": "AI Won't Run for You",
+   "titleRu": "ИИ не бе́гает за вас",
+   "description": "Stephen wraps up the year: grading end-of-semester essays, a student's breakthrough in independent thinking, his failed dream of making games, and why AI can fix grammar and write code but can't think for you. He also covers his language-learning website, his December Drumming project, and a surprisingly slow 7 km run.",
+   "duration": 490,
+   "words": 932,
+   "hasAudio": true
+  },
   {
    "id": "ssab-2026-12-28",
    "date": "2026-12-28",
