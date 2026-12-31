@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-30T18:05",
+ "updated": "2026-12-31T19:08",
  "episodes": [
+  {
+   "id": "ssab-2026-12-31",
+   "date": "2026-12-31",
+   "title": "Goodbye, Very Fast 2026",
+   "titleRu": "Прощай, о́чень бы́стрый 2026 год",
+   "description": "On New Year's Eve in Beijing, Steven looks back on 2026: visa trouble, a wedding question, a year-in-numbers table and 12 top episodes made with his AI assistant Claude. He also shares what a year of AI tools taught him and memories of New Year's Eve as a child in Winnipeg.",
+   "duration": 478,
+   "words": 848,
+   "hasAudio": true
+  },
   {
    "id": "ssab-2026-12-30",
    "date": "2026-12-30",
