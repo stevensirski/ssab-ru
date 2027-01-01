@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-31T19:08",
+ "updated": "2027-01-01T18:43",
  "episodes": [
+  {
+   "id": "ssab-2027-01-01",
+   "date": "2027-01-01",
+   "title": "T-Shirts, Robots and a New Year's Wish",
+   "titleRu": "Футбо́лки, ро́боты и нового́днее пожела́ние",
+   "description": "On New Year's Day 2027, Steven talks about his travel T-shirts, his plan to put the podcast's video on YouTube with AI help, delivery riders and a hotel robot in China, and the end of his December Drumming project. He also shares a Ukrainian New Year's wish and thinks about Trump's \"China (Taiwan)\" post on chips.",
+   "duration": 476,
+   "words": 829,
+   "hasAudio": true
+  },
   {
    "id": "ssab-2026-12-31",
    "date": "2026-12-31",
